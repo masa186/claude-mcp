@@ -1,0 +1,362 @@
+{
+ "g6bqO6PSwRQ": {
+  "summary": "マインクラフトのキャラクターたちが協力して、有名な公式アートワークの構図を再現する動画です。",
+  "ordinary": "マインクラフトのキャラクター（ゾンビ、クリーパー、スティーブなど）が洞窟の前に集まっています。",
+  "extreme": "敵対するはずのモブたちが、まるでお互いに協力してポーズをとっているかのように整列します。",
+  "payoff": "全員が配置につき、カメラが引いて実際の公式アートワークと重なる瞬間です。",
+  "payoff_sec": 12,
+  "duration_sec": 15,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "ゾンビが洞窟の入り口に移動する"
+   },
+   {
+    "t": 1,
+    "what": "スケルトンが配置につく"
+   },
+   {
+    "t": 2,
+    "what": "クリーパーが移動する"
+   },
+   {
+    "t": 3,
+    "what": "スティーブとオオカミが配置につく"
+   },
+   {
+    "t": 4,
+    "what": "羊が移動する"
+   },
+   {
+    "t": 5,
+    "what": "王冠を被った豚が移動する"
+   },
+   {
+    "t": 6,
+    "what": "ニワトリが崖の上に移動する"
+   },
+   {
+    "t": 9,
+    "what": "全員が揃い、カメラが後退し始める"
+   },
+   {
+    "t": 12,
+    "what": "実際の公式アートワークが表示される"
+   }
+  ],
+  "speech": "なし",
+  "on_screen_text": "Do you remember? 🥺 💫",
+  "needs_context": true,
+  "one_image": true,
+  "is_ad": false,
+  "music": "アラビア語の歌（しっとりとしたメロディ）",
+  "_model": "gemini-3-flash-preview"
+ },
+ "Mrt-owhnDP0": {
+  "summary": "マインクラフトの古いバージョンに存在した建物やアイテム、都市伝説の儀式などを次々と映し出し、プレイヤーの郷愁を誘う動画です。",
+  "ordinary": "マインクラフトのゲーム画面、家、ベッド、鉱石、松明。",
+  "extreme": "現在のバージョンでは見られない古いデザインや、実際には機能しなかった天界ポータル、都市伝説のヘロブライン召喚の儀式などが次々と登場する。",
+  "payoff": "最後に最もシンプルで象徴的な2種類の松明だけが残るシーン。",
+  "payoff_sec": 11,
+  "duration_sec": 13,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "旧デザインの村人の家。"
+   },
+   {
+    "t": 1,
+    "what": "16色のベッドが並んでいる。"
+   },
+   {
+    "t": 3,
+    "what": "旧デザインの鉱石ブロック。"
+   },
+   {
+    "t": 5,
+    "what": "都市伝説「ヘロブライン」を召喚するためのトーテム。"
+   },
+   {
+    "t": 7,
+    "what": "実際には行けなかった「天界（Aether）」へのポータル。"
+   },
+   {
+    "t": 9,
+    "what": "焚き火とランタン。"
+   },
+   {
+    "t": 11,
+    "what": "レッドストーン松明と普通の松明。"
+   }
+  ],
+  "speech": "なし",
+  "on_screen_text": "No, I'm not the one crying... you are...\nitmosuminecraft",
+  "needs_context": true,
+  "one_image": false,
+  "is_ad": false,
+  "music": "郷愁を誘うピアノの旋律",
+  "_model": "gemini-3-flash-preview"
+ },
+ "--VnQ3YaPaw": {
+  "summary": "プレイヤーが放置していた古い拠点を見つけ、そこでずっと待っていた愛犬と再会する感動的な動画。",
+  "ordinary": "マインクラフトの古い家、ペットの犬。",
+  "extreme": "家がクモの巣だらけでボロボロになっているのに、犬がずっと同じ場所で待っていたこと。",
+  "payoff": "昔の愛犬「バディ」を見つけ、一緒に新しい家へ帰るシーン。",
+  "payoff_sec": 12,
+  "duration_sec": 23,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "拠点を求めて飛行中。"
+   },
+   {
+    "t": 2,
+    "what": "古い拠点を発見。"
+   },
+   {
+    "t": 6,
+    "what": "拠点に到着し、中に入る。"
+   },
+   {
+    "t": 10,
+    "what": "荒れ果てた室内で犬を見つける。"
+   },
+   {
+    "t": 12,
+    "what": "犬のバディとの再会に感動する。"
+   },
+   {
+    "t": 19,
+    "what": "犬を連れて拠点を出る。"
+   }
+  ],
+  "speech": "I think I'm almost back to my base. I don't even know where the hell I am. Wait, what is that? Wait, I recognize this. What? Wait, is this... this is my old base! This is my first house! Oh my god, it's so run down and... Buddy? Buddy! Is that you? You've been waiting for me? Buddy! No, you've been waiting for me all along! Oh my god, you're coming home with me!",
+  "on_screen_text": "you FOUND your OLD base... 😱\n@midmysticx",
+  "needs_context": false,
+  "one_image": true,
+  "is_ad": false,
+  "music": "悲しげで感動的なピアノ曲。",
+  "_model": "gemini-3-flash-preview"
+ },
+ "AZ5BcRRBRAU": {
+  "summary": "マインクラフトのブロック配置とカメラの視点を巧みに操り、驚きの錯視（オプティカル・イリュージョン）を見せる動画。",
+  "ordinary": "マインクラフトのブロック（土、草、木材）。",
+  "extreme": "視点が変わることで、バラバラのブロックが完璧な立方体や巨大な象に見える。",
+  "payoff": "最後に1つの草ブロックだと思っていたものが、実は遠く離れた複数のブロックで構成されていたことが判明するシーン。",
+  "payoff_sec": 13,
+  "duration_sec": 18,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "土ブロックを積み上げ始める"
+   },
+   {
+    "t": 4,
+    "what": "最初の錯視（立方体）が完成する"
+   },
+   {
+    "t": 6,
+    "what": "カメラが回り、ブロックが実は離れていることがわかる"
+   },
+   {
+    "t": 8,
+    "what": "巨大な象の形をしたブロック群が表示される"
+   },
+   {
+    "t": 11,
+    "what": "砂ブロックを使った別の錯視が表示される"
+   },
+   {
+    "t": 13,
+    "what": "1つの草ブロックに見えるが、カメラが引き始める"
+   },
+   {
+    "t": 16,
+    "what": "実は巨大な空間に配置された複数のブロックだったことが明かされる"
+   }
+  ],
+  "speech": "なし",
+  "on_screen_text": "Bro, they're just some simple blocks... wait... 🥺\nFlight Speed: 15%\nminecraftbynick",
+  "needs_context": false,
+  "one_image": true,
+  "is_ad": false,
+  "music": "幻想的でゆったりとしたピアノとシンセサイザーのBGM",
+  "_model": "gemini-3-flash-preview"
+ },
+ "3zxriE0FlIE": {
+  "summary": "マインクラフトのモブの頭やブロックが円を描いて回転し、それぞれの鳴き声や音でリズムを刻む動画です。",
+  "ordinary": "マインクラフトのキャラクター（村人、スライム、スケルトン、ニワトリ、ブタ、スティーブ、クリーパー）やブロック（音符ブロック、鐘、ピストン）です。",
+  "extreme": "それらが完璧に同期して回転し、それぞれの効果音を組み合わせて音楽を奏でている点です。",
+  "payoff": "様々なキャラクターの鳴き声やブロックの音が重なり合い、心地よいリズムが生まれる様子です。",
+  "payoff_sec": 0,
+  "duration_sec": 26,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "村人の頭が回転し、鳴き声でリズムを刻む"
+   },
+   {
+    "t": 2,
+    "what": "音符ブロックと村人の頭が登場"
+   },
+   {
+    "t": 3,
+    "what": "ブタとスケルトンの頭が登場"
+   },
+   {
+    "t": 4,
+    "what": "スティーブ、鐘、村人、ブタ、ニワトリが混ざる"
+   },
+   {
+    "t": 5,
+    "what": "ニワトリ、スケルトン、スライムが登場"
+   },
+   {
+    "t": 8,
+    "what": "鐘とスケルトンの頭が回転"
+   },
+   {
+    "t": 9,
+    "what": "スライム、ニワトリ、スケルトンが登場"
+   },
+   {
+    "t": 12,
+    "what": "スティーブと鐘が登場"
+   },
+   {
+    "t": 16,
+    "what": "クリーパー、音符ブロック、ピストンが登場"
+   },
+   {
+    "t": 22,
+    "what": "全ての要素が混ざり合い、フィナーレに向かう"
+   }
+  ],
+  "speech": "なし",
+  "on_screen_text": "なし",
+  "needs_context": true,
+  "one_image": false,
+  "is_ad": false,
+  "music": "マインクラフトのSE（効果音）を組み合わせたリズム音楽",
+  "_model": "gemini-3-flash-preview"
+ },
+ "EW5t4ggbWyU": {
+  "summary": "マインクラフトで、計算は苦手でも「コモンセンス（感覚）」があれば、これほど壮大で美しい収納部屋が作れるという動画です。",
+  "ordinary": "マインクラフトのチェスト、樽、地下の収納スペース。",
+  "extreme": "どこまでも続くかのような、あまりにも巨大で幾何学的な収納トンネルの規模。",
+  "payoff": "カメラが引き、無限に続くかのようなチェストの回廊が映し出されるシーン。",
+  "payoff_sec": 10,
+  "duration_sec": 26,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "銅のチェストを設置し始める。"
+   },
+   {
+    "t": 3,
+    "what": "壁一面に並んだチェストを見せる。"
+   },
+   {
+    "t": 10,
+    "what": "カメラが引き、巨大なトンネル状の部屋の全貌が公開される。"
+   },
+   {
+    "t": 15,
+    "what": "チェストの間に樽を設置してデザインを微調整する。"
+   },
+   {
+    "t": 21,
+    "what": "完成した、より装飾的な巨大トンネルの全景が映る。"
+   }
+  ],
+  "speech": "なし",
+  "on_screen_text": "POV: You might be bad at math but you have common sense",
+  "needs_context": false,
+  "one_image": true,
+  "is_ad": false,
+  "music": "Kate Bushの「Running Up That Hill」の音源",
+  "_model": "gemini-3-flash-preview"
+ },
+ "DrfFk80BpSA": {
+  "summary": "マインクラフトで高い場所から色とりどりのブロックを落として虹のような演出を見せた後、最後に不気味な顔の村人が現れる動画です。",
+  "ordinary": "マインクラフトのゲーム画面、ブロックを積み上げて落とす動作、村人のキャラクター。",
+  "extreme": "ブロックがクモの巣をゆっくり通り抜ける様子と、最後に現れる村人の顔が極端に歪んでいて不気味です。",
+  "payoff": "プレイヤーが振り返った瞬間に、不気味な顔をした村人が目の前に立っているシーン。",
+  "payoff_sec": 13,
+  "duration_sec": 14,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "高い場所からコンクリートパウダーを落とし始める。"
+   },
+   {
+    "t": 3,
+    "what": "地上に降りて、クモの巣を通り抜けて落ちてくるブロックを眺める。"
+   },
+   {
+    "t": 7,
+    "what": "ブロックが次々と重なり、虹のようなグラデーションができる。"
+   },
+   {
+    "t": 13,
+    "what": "プレイヤーが振り返ると、不気味な顔の村人がアップで映る。"
+   }
+  ],
+  "speech": "I'm about to show you the craziest optical illusion. Okay, so we go down and then all we have to do is break this powdered concrete and all the concrete will come down and it'll make like this cool little rainbow effect. It's gonna be freaking awesome. Okay, ready? Ready? One...",
+  "on_screen_text": "insane OPTICAL illusion... 🤯",
+  "needs_context": false,
+  "one_image": true,
+  "is_ad": false,
+  "music": "軽快なBGMから、最後に不気味で歪んだ効果音に変わります。",
+  "_model": "gemini-3-flash-preview"
+ },
+ "GDHIFQCAQd8": {
+  "summary": "マインクラフトの様々な効果音やアクションを、人気曲「Heat Waves」のリズムに合わせて編集したミュージックビデオ風の動画です。",
+  "ordinary": "マインクラフトの動物（猫、狼）、ブロック（音符ブロック、アメジスト）、キャラクターのスキン。",
+  "extreme": "ゲーム内のあらゆる動作音が完璧に楽曲のリズムと同期しており、視覚的にも音的にも心地よい構成になっている点。",
+  "payoff": "最後に亡き有名配信者Technobladeのスキンが登場し、ヤギの角笛の音で曲を締めくくるシーン。",
+  "payoff_sec": 29,
+  "duration_sec": 31,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "猫の鳴き声でリズムを刻む"
+   },
+   {
+    "t": 4,
+    "what": "狼の遠吠えでリズムを刻む"
+   },
+   {
+    "t": 8,
+    "what": "エンドポータルにエンダーアイをはめる"
+   },
+   {
+    "t": 12,
+    "what": "音符ブロックを叩いてメロディを奏でる"
+   },
+   {
+    "t": 16,
+    "what": "アメジストブロックを設置してリズムを刻む"
+   },
+   {
+    "t": 20,
+    "what": "チャンネル登録者数が100万人に達する演出"
+   },
+   {
+    "t": 24,
+    "what": "リスポーンアンカーにグロウストーンを補充する"
+   },
+   {
+    "t": 29,
+    "what": "Technobladeが登場し、角笛を吹いて終わる"
+   }
+  ],
+  "speech": "なし",
+  "on_screen_text": "Nostalgia, 6/12, Pls it's 2016, 5/12, Technoblade Never Dies, 8/12, 5/12, 9/12, 999 999 SUBSCRIBE, 1 000 000, 10/12, 11/12, oops tvM",
+  "needs_context": true,
+  "one_image": false,
+  "is_ad": false,
+  "music": "Glass Animalsの「Heat Waves」をマインクラフトの効果音で再現したBGM",
+  "_model": "gemini-3-flash-preview"
+ }
+}
