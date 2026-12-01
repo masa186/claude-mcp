@@ -1,0 +1,129 @@
+{
+ "arL4kCYC-lw": {
+  "summary": "マインクラフトで貴重なアイテムが入ったシュルカーボックスを盗まれた子供が、絶叫しながら泣き叫ぶ様子を配信者がリアクションする動画です。",
+  "ordinary": "マインクラフトのゲーム画面、アイテムボックス、ボート、泣いている子供の声。",
+  "extreme": "アイテムを盗まれた子供の泣き声が、耳を突き刺すような異常な絶叫である点。",
+  "payoff": "子供が激しく泣き叫びながらボートに乗って水上を漂うシュールな光景。",
+  "payoff_sec": 6,
+  "duration_sec": 13,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "プレイヤーがエンダーパールで移動する"
+   },
+   {
+    "t": 1,
+    "what": "貴重なアイテムが詰まったシュルカーボックスを回収する"
+   },
+   {
+    "t": 2,
+    "what": "子供の激しい泣き声が聞こえ始める"
+   },
+   {
+    "t": 6,
+    "what": "泣き叫ぶ子供がボートに乗っている映像が流れる"
+   },
+   {
+    "t": 12,
+    "what": "配信者が「それは大金だ」と驚く"
+   }
+  ],
+  "speech": "Hey! No! [Crying sounds] Oh bro, that's worth so much money!",
+  "on_screen_text": "Making This Kid Cry 💀\nNetherite Pickaxe\nLime Shulker Box\nOak Boat\nPress Left Shift to Dismount",
+  "needs_context": false,
+  "one_image": true,
+  "is_ad": false,
+  "music": "マインクラフトの環境音と子供の激しい泣き声",
+  "_model": "gemini-3-flash-preview"
+ },
+ "2pipIrz2IdE": {
+  "summary": "5年間作り込んだマインクラフトのハードコアワールドで、完成直後に飛行ミスで死亡し、全てを失う悲劇の瞬間です。",
+  "ordinary": "マインクラフトでの巨大な建築物の完成と、雨の中での飛行。",
+  "extreme": "5年間という膨大な時間を費やしたワールドが、一瞬の操作ミスによる激突死で二度とプレイできなくなる絶望感。",
+  "payoff": "高速飛行中に壁に激突し、ハードコアモード特有の「You died!（リスポーン不可）」画面が表示される瞬間。",
+  "payoff_sec": 25,
+  "duration_sec": 27,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "5年かけて作った巨大な白い城を紹介する。"
+   },
+   {
+    "t": 12,
+    "what": "雨が降り始め、トライデントを使って飛ぶ準備をする。"
+   },
+   {
+    "t": 17,
+    "what": "エリトラとトライデントを組み合わせた高速飛行を楽しむ。"
+   },
+   {
+    "t": 25,
+    "what": "建物の壁に猛スピードで激突する。"
+   },
+   {
+    "t": 26,
+    "what": "死亡画面が表示され、5年間の努力が水の泡になる。"
+   }
+  ],
+  "speech": "How I lost my 5 year hardcore world.. Oh my goodness, oh my goodness. Yo, the build is finally finished bro. Wait, I missed a spot. Oh shoot. This is about to be so dope. Oh my goodness, it started raining. Okay, let me get my trident. I can finally try my trident out bro. Alright, let me put on my elytra, here we go. Oh, oh my god. Yo, this is fast. Holy crap. Oh...",
+  "on_screen_text": "How I lost my 5 year hardcore world..\nDeepslate\nNetherite Chestplate\nTrident\nYou died!\nunreal experienced kinetic energy\nScore: 531\nRespawn\nTitle Screen",
+  "needs_context": false,
+  "one_image": true,
+  "is_ad": false,
+  "music": "ゲーム内の雨音とトライデントの飛行音、そして死亡時の静寂。",
+  "_model": "gemini-3-flash-preview"
+ },
+ "-m2GlUS4_DI": {
+  "summary": "マインクラフトで鏡のブロックを使い、無限に反射する幻想的な空間を作る動画です。",
+  "ordinary": "マインクラフトでのブロック配置（エメラルド、ダイヤモンドなど）。",
+  "extreme": "ブロックが無限に反射し、バニラのマインクラフトではありえない万華鏡のような視覚効果を生んでいる。",
+  "payoff": "鏡の構造物の中に入り、視点を動かして無限に続く反射を楽しむシーン。",
+  "payoff_sec": 24,
+  "duration_sec": 46,
+  "timeline": [
+   {
+    "t": 0,
+    "what": "鏡ブロックを設置し始める"
+   },
+   {
+    "t": 2,
+    "what": "エメラルドブロックを置く"
+   },
+   {
+    "t": 4,
+    "what": "ダイヤモンドブロックを置く"
+   },
+   {
+    "t": 6,
+    "what": "ラピスラズリブロックを置く"
+   },
+   {
+    "t": 10,
+    "what": "鏡ブロックで囲いを作る"
+   },
+   {
+    "t": 18,
+    "what": "鏡の穴を覗き込む"
+   },
+   {
+    "t": 24,
+    "what": "鏡の中に入り、無限の反射が広がる"
+   },
+   {
+    "t": 34,
+    "what": "中のブロックをダイヤモンドやラピスラズリに入れ替える"
+   },
+   {
+    "t": 42,
+    "what": "エメラルドブロックに変えて終了"
+   }
+  ],
+  "speech": "What is that? Is that a mirror? Oh, that is a mirror. Wait, that's cool. How does he do this? Whoa. Whoa. Wait a second. Okay, just go inside, bro. Oh my... Yo, just look around, I want to see it. Oh wait, no, that was better. No, put it back! What are you doing? Oh yeah. Oh yeah, baby. Nice.",
+  "on_screen_text": "Minecraft Infinite Mirror\nBlock of Emerald\nBlock of Diamond\nLapis Lazuli Block\nRed Nether Brick",
+  "needs_context": false,
+  "one_image": true,
+  "is_ad": false,
+  "music": "ブロックを置く音とマインクラフト風の環境音",
+  "_model": "gemini-3-flash-preview"
+ }
+}
