@@ -59,7 +59,8 @@ def png(name, draw_fn):
 
 def put(d, y, s, size, col, stroke):
     f = ImageFont.truetype(FONT, size)
-    if d.textlength(s, font=f) > W - 40 and '、' in s[:-1]:
+    # 「\n」で行を決めてある字幕はそのまま。決めていない長い字幕だけ「、」で割る
+    if '\n' not in s and d.textlength(s, font=f) > W - 40 and '、' in s[:-1]:
         # 長い字幕は「、」で2行に分ける
         k = s.index('、') + 1
         s = s[:k] + '\n' + s[k:]
