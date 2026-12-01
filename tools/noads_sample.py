@@ -38,10 +38,15 @@ for kind, orig, new, text in noads_cut.LINES:
     if kind == 'ナレーション':
         continue
     s, e = noads_cut.to_new(orig[0]), noads_cut.to_new(orig[1])
-    texts.append(('head' if kind == '見出し' else 'verity', s, e, text, 'red' if kind == '見出し' else 'yellow'))
+    if kind == '見出し':
+        texts.append(('head', s, e, text, 'red'))
+    elif kind == 'ドーナツ':   # ドクタードーナツの言葉の字幕は水色（ユーザーの完成版と同じ）
+        texts.append(('verity', s, e, text, 'cyan'))
+    else:
+        texts.append(('verity', s, e, text, 'yellow'))
 if noads_cut.END:
     texts.append(('quote', total, total + FREEZE, noads_cut.END, 'red'))
-COL = {'white': '#FFFFFF', 'red': '#FF2D2D', 'yellow': '#FFE600'}
+COL = {'white': '#FFFFFF', 'red': '#FF2D2D', 'yellow': '#FFE600', 'cyan': '#3DE8FF'}
 
 
 def png(name, draw_fn):
