@@ -80,7 +80,9 @@ def top(d):
 
 overlays = [(png('top.png', top), 0, total + FREEZE)]
 for i, (kind, s, e, text, col) in enumerate(texts):
-    y, size = {'narr': (900, 64), 'verity': (900, 52), 'head': (430, 48), 'quote': (700, 64)}[kind]
+    # 赤文字の高さは HEAD_Y で変えられる（顔の小窓に重なる時は下げる）
+    y, size = {'narr': (900, 64), 'verity': (900, 52), 'head': (getattr(noads_cut, 'HEAD_Y', 430), 48),
+               'quote': (700, 64)}[kind]
     overlays.append((png('t%02d.png' % i, lambda d, t=text, y=y, z=size, c=col: put(d, y, t, z, COL[c], 7)), s, e))
 
 # 映像と音をつなぐ
