@@ -34,10 +34,14 @@ FREEZE = noads_cut.FREEZE
 texts, t0 = [], 0.0
 for text, frac, col in getattr(noads_cut, 'NARR_CHUNKS', [('3秒後、', 0.36, 'white'), ('世界が消えます', 0.64, 'red')]):
     texts.append(('narr', t0, t0 + narr_dur * frac, text, col)); t0 += narr_dur * frac
-for kind, orig, new, text in noads_cut.LINES:
+HEAD_AT = {}   # 見出しごとの高さ（LINES の5つ目に書いた時だけ）
+for row in noads_cut.LINES:
+    kind, orig, new, text = row[:4]
     if kind == 'ナレーション':
         continue
     s, e = noads_cut.to_new(orig[0]), noads_cut.to_new(orig[1])
+    if len(row) > 4:
+        HEAD_AT[len(texts)] = row[4]
     if kind == '見出し':
         texts.append(('head', s, e, text, 'red'))
     elif kind == 'ドーナツ':   # ドクタードーナツの言葉の字幕は水色（ユーザーの完成版と同じ）
@@ -84,6 +88,7 @@ for i, (kind, s, e, text, col) in enumerate(texts):
     # 赤文字の高さは HEAD_Y で変えられる（顔の小窓に重なる時は下げる）
     y, size = {'narr': (900, 64), 'verity': (900, 52), 'head': (getattr(noads_cut, 'HEAD_Y', 430), 48),
                'quote': (700, 64)}[kind]
+    y = HEAD_AT.get(i, y)
     overlays.append((png('t%02d.png' % i, lambda d, t=text, y=y, z=size, c=col: put(d, y, t, z, COL[c], 7)), s, e))
 
 # 映像と音をつなぐ
