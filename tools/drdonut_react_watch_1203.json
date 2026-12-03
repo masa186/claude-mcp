@@ -1,0 +1,519 @@
+{
+ "0XQaIbAKdxI": {
+  "duration_sec": 37,
+  "layout": "top half webcam, visible the whole time",
+  "content": "DrDonut watches a Minecraft clip where a player's death screen transitions into an Undertale-style boss fight against Sans.",
+  "drdonut_lines": [
+   {
+    "start": 2,
+    "end": 3,
+    "text": "Oh!"
+   },
+   {
+    "start": 34,
+    "end": 37,
+    "text": "Yeah, I feel like this is not even in Minecraft."
+   }
+  ],
+  "other_audio": "Minecraft sound effects, Undertale music (Megalovania), and Undertale sound effects.",
+  "expressions": [
+   {
+    "start": 0,
+    "end": 2,
+    "face": "neutral watching"
+   },
+   {
+    "start": 2,
+    "end": 5,
+    "face": "surprised mouth open"
+   },
+   {
+    "start": 5,
+    "end": 21,
+    "face": "neutral watching"
+   },
+   {
+    "start": 22,
+    "end": 33,
+    "face": "smiling and laughing"
+   },
+   {
+    "start": 34,
+    "end": 37,
+    "face": "talking and smiling"
+   }
+  ],
+  "content_specific_words": "Minecraft",
+  "best_generic_reaction": [
+   {
+    "start": 2,
+    "end": 5,
+    "why": "He reacts with surprise and an open mouth when the unexpected event occurs in the video."
+   }
+  ],
+  "_model": "gemini-3-flash-preview"
+ },
+ "uY_vyEJ4Dao": {
+  "duration_sec": 37,
+  "layout": "top half webcam, visible the whole time",
+  "content": "DrDonut watches a Minecraft clip that unexpectedly turns into an Undertale boss fight on the death screen.",
+  "drdonut_lines": [
+   {
+    "start": 34,
+    "end": 37,
+    "text": "Yeah, I feel like this is not even in Minecraft."
+   }
+  ],
+  "other_audio": "Minecraft sound effects, Undertale music (Megalovania), and Undertale sound effects.",
+  "expressions": [
+   {
+    "start": 0,
+    "end": 2,
+    "face": "neutral watching"
+   },
+   {
+    "start": 3,
+    "end": 5,
+    "face": "surprised mouth open"
+   },
+   {
+    "start": 6,
+    "end": 21,
+    "face": "neutral watching"
+   },
+   {
+    "start": 22,
+    "end": 29,
+    "face": "slight smile"
+   },
+   {
+    "start": 30,
+    "end": 33,
+    "face": "smiling and gesturing"
+   },
+   {
+    "start": 34,
+    "end": 37,
+    "face": "talking and smiling"
+   }
+  ],
+  "content_specific_words": "Minecraft",
+  "best_generic_reaction": [
+   {
+    "start": 3,
+    "end": 5,
+    "why": "He reacts with a surprised open mouth to the sudden explosion and death in the game."
+   }
+  ],
+  "_model": "gemini-3-flash-preview"
+ },
+ "6hTzsqbthhY": {
+  "duration_sec": 17,
+  "layout": "top half webcam, visible the whole time",
+  "content": "DrDonut watches a Minecraft clip of a player building a ladder trap that leads to another player falling into a pit.",
+  "drdonut_lines": [
+   {
+    "start": 12,
+    "end": 14,
+    "text": "Alright, back in like 20..."
+   },
+   {
+    "start": 14,
+    "end": 15,
+    "text": "2014..."
+   },
+   {
+    "start": 15,
+    "end": 16,
+    "text": "What the heck was that?"
+   }
+  ],
+  "other_audio": "Minecraft sound effects (placing blocks, ladders, falling, death sound)",
+  "expressions": [
+   {
+    "start": 0,
+    "end": 5,
+    "face": "neutral watching, slight smile"
+   },
+   {
+    "start": 5,
+    "end": 10,
+    "face": "hand on head, nostalgic smile"
+   },
+   {
+    "start": 10,
+    "end": 15,
+    "face": "watching intently"
+   },
+   {
+    "start": 15,
+    "end": 17,
+    "face": "surprised, confused look"
+   }
+  ],
+  "content_specific_words": "2014",
+  "best_generic_reaction": [
+   {
+    "start": 5,
+    "end": 10,
+    "why": "He puts his hand on his head and smiles nostalgically while watching the old-school Minecraft trap being built."
+   }
+  ],
+  "_model": "gemini-3-flash-preview"
+ },
+ "wDIHxGTwx5U": {
+  "duration_sec": 20,
+  "layout": "top half webcam, visible throughout",
+  "content": "DrDonut reacts to a compilation of nostalgic Minecraft clips, including the old console tutorial world and Technoblade.",
+  "drdonut_lines": [
+   {
+    "start": 0,
+    "end": 2,
+    "text": "When nostalgia starts hitting"
+   },
+   {
+    "start": 10.5,
+    "end": 12.5,
+    "text": "I never really watched that"
+   },
+   {
+    "start": 18.5,
+    "end": 20,
+    "text": "Fire, fire"
+   }
+  ],
+  "other_audio": "Music: 'Safe and Sound' by Capital Cities. Voice: Technoblade saying 'Hello everyone, Technoblade here.'",
+  "expressions": [
+   {
+    "start": 0,
+    "end": 4,
+    "face": "neutral watching"
+   },
+   {
+    "start": 4,
+    "end": 10,
+    "face": "nostalgic smile"
+   },
+   {
+    "start": 10,
+    "end": 13,
+    "face": "neutral, shaking head"
+   },
+   {
+    "start": 14,
+    "end": 20,
+    "face": "sad nostalgic smile, nodding"
+   }
+  ],
+  "content_specific_words": "none",
+  "best_generic_reaction": [
+   {
+    "start": 14,
+    "end": 20,
+    "why": "He smiles and nods with a look of respect and nostalgia when hearing a famous creator's voice."
+   }
+  ],
+  "_model": "gemini-3-flash-preview"
+ },
+ "F3N7P6_Itfk": {
+  "duration_sec": 65,
+  "layout": "top half webcam, visible the whole time",
+  "content": "DrDonut reacts to a comparison of old and new Minecraft sound effects, expressing nostalgia and surprise at some changes.",
+  "drdonut_lines": [
+   {
+    "start": 1.5,
+    "end": 4.5,
+    "text": "old minecraft sounds really hit so much different"
+   },
+   {
+    "start": 11.5,
+    "end": 14.5,
+    "text": "does anyone else even realize that these changed?"
+   },
+   {
+    "start": 17.5,
+    "end": 20.5,
+    "text": "like yeah this to me it sounds like this is how it's always been"
+   },
+   {
+    "start": 27.5,
+    "end": 29.5,
+    "text": "okay there used to be no sound"
+   },
+   {
+    "start": 32.5,
+    "end": 34.5,
+    "text": "honestly i like the sound better"
+   },
+   {
+    "start": 40.5,
+    "end": 43.5,
+    "text": "i remember the old trapdoor sounds yeah"
+   },
+   {
+    "start": 44.5,
+    "end": 45.5,
+    "text": "yeah"
+   },
+   {
+    "start": 52.5,
+    "end": 53.5,
+    "text": "mmm"
+   },
+   {
+    "start": 60.5,
+    "end": 65.0,
+    "text": "did minecraft xbox 360 ever have that crunching sound i feel like they didn't"
+   }
+  ],
+  "other_audio": "Minecraft sound effects including water, fire, end portal activation, cow moos, trapdoors, and dirt digging.",
+  "expressions": [
+   {
+    "start": 0.0,
+    "end": 10.0,
+    "face": "neutral watching"
+   },
+   {
+    "start": 11.0,
+    "end": 15.0,
+    "face": "questioning look"
+   },
+   {
+    "start": 16.0,
+    "end": 25.0,
+    "face": "nostalgic smile and nodding"
+   },
+   {
+    "start": 26.0,
+    "end": 30.0,
+    "face": "surprised and amused smile"
+   },
+   {
+    "start": 40.0,
+    "end": 45.0,
+    "face": "recognition and nodding"
+   },
+   {
+    "start": 54.0,
+    "end": 65.0,
+    "face": "hand on chin, thinking"
+   }
+  ],
+  "content_specific_words": "minecraft, xbox 360, trapdoor, sounds",
+  "best_generic_reaction": [
+   {
+    "start": 52.0,
+    "end": 54.0,
+    "why": "He makes a thoughtful 'mmm' sound with a nostalgic expression while listening to the old hoe tilling sound."
+   }
+  ],
+  "_model": "gemini-3-flash-preview"
+ },
+ "R-bpuHrymSk": {
+  "duration_sec": 29,
+  "layout": "top half webcam, visible throughout",
+  "content": "DrDonut reacts to a video showcasing a Minecraft mod that adds a nostalgic dimension below the bedrock layer.",
+  "drdonut_lines": [
+   {
+    "start": 11,
+    "end": 12,
+    "text": "Yo!"
+   },
+   {
+    "start": 27,
+    "end": 29,
+    "text": "That's cool, that's a very cool mod."
+   }
+  ],
+  "other_audio": "Narrator voiceover, nostalgic piano music, and Minecraft game sounds.",
+  "expressions": [
+   {
+    "start": 0,
+    "end": 10,
+    "face": "neutral watching"
+   },
+   {
+    "start": 11,
+    "end": 13,
+    "face": "surprised mouth open"
+   },
+   {
+    "start": 14,
+    "end": 26,
+    "face": "focused interest"
+   },
+   {
+    "start": 27,
+    "end": 29,
+    "face": "smiling and nodding"
+   }
+  ],
+  "content_specific_words": "mod",
+  "best_generic_reaction": [
+   {
+    "start": 11,
+    "end": 13,
+    "why": "He shows genuine surprise and excitement with a 'Yo!' when the hidden world is revealed."
+   }
+  ],
+  "_model": "gemini-3-flash-preview"
+ },
+ "chsLVC4YwDo": {
+  "duration_sec": 15,
+  "layout": "Top half webcam, visible the whole time",
+  "content": "DrDonut reacts to a Minecraft video showing players dancing around a campfire in a dirt hole on their first night.",
+  "drdonut_lines": [
+   {
+    "start": 0,
+    "end": 2,
+    "text": "First night in Minecraft."
+   },
+   {
+    "start": 4,
+    "end": 8,
+    "text": "Yo, who has a campfire on their first ever Minecraft night?"
+   },
+   {
+    "start": 8,
+    "end": 15,
+    "text": "Oh wait, you don't have to be a new player to have a first night in Minecraft."
+   }
+  ],
+  "other_audio": "A remix of 'Payphone' by Maroon 5 plays in the Minecraft video.",
+  "expressions": [
+   {
+    "start": 0,
+    "end": 2,
+    "face": "neutral watching"
+   },
+   {
+    "start": 2,
+    "end": 4,
+    "face": "laughing"
+   },
+   {
+    "start": 4,
+    "end": 8,
+    "face": "skeptical/questioning"
+   },
+   {
+    "start": 8,
+    "end": 15,
+    "face": "realization and nostalgic smile"
+   }
+  ],
+  "content_specific_words": "Minecraft, campfire",
+  "best_generic_reaction": [
+   {
+    "start": 2,
+    "end": 4,
+    "why": "He laughs spontaneously at the video content."
+   }
+  ],
+  "_model": "gemini-3-flash-preview"
+ },
+ "21orTh8gKzM": {
+  "duration_sec": 48.9,
+  "layout": "DrDonut's face is on the top half as webcam, visible the whole time",
+  "content": "DrDonut watches a montage of players on Donut SMP traveling on a minecart tour of server locations.",
+  "drdonut_lines": [
+   {
+    "start": 0.0,
+    "end": 8.0,
+    "text": "Okay, so basically each section is the start of Donut SMP player, as you can see, this is the spawn, because people spawn in and then they start playing. Hey, so"
+   },
+   {
+    "start": 9.0,
+    "end": 12.0,
+    "text": "hop in your minecart and let's go."
+   },
+   {
+    "start": 14.0,
+    "end": 15.0,
+    "text": "Ah yeah. No, I'm okay."
+   },
+   {
+    "start": 15.0,
+    "end": 16.0,
+    "text": "Oh, breaking down trees."
+   },
+   {
+    "start": 21.0,
+    "end": 22.0,
+    "text": "A base?"
+   },
+   {
+    "start": 23.0,
+    "end": 24.0,
+    "text": "My base!"
+   },
+   {
+    "start": 24.0,
+    "end": 25.0,
+    "text": "It got griefed!"
+   },
+   {
+    "start": 25.0,
+    "end": 27.0,
+    "text": "Yo, this is awesome."
+   },
+   {
+    "start": 36.0,
+    "end": 38.0,
+    "text": "What's up? Oh my god, this is awesome guys."
+   },
+   {
+    "start": 44.0,
+    "end": 45.0,
+    "text": "And then a base."
+   }
+  ],
+  "other_audio": "game sound effects and voices of other players",
+  "expressions": [
+   {
+    "start": 0.0,
+    "end": 8.0,
+    "face": "neutral watching"
+   },
+   {
+    "start": 9.0,
+    "end": 15.0,
+    "face": "smiling"
+   },
+   {
+    "start": 15.0,
+    "end": 21.0,
+    "face": "smiling, pointing at camera"
+   },
+   {
+    "start": 22.0,
+    "end": 26.0,
+    "face": "laughing hand on mouth"
+   },
+   {
+    "start": 26.0,
+    "end": 33.0,
+    "face": "big smile, amused"
+   },
+   {
+    "start": 34.0,
+    "end": 39.0,
+    "face": "surprised mouth open, laughing"
+   },
+   {
+    "start": 40.0,
+    "end": 48.9,
+    "face": "smiling, laughing"
+   }
+  ],
+  "content_specific_words": "Donut SMP, spawn, minecart, base, griefed",
+  "best_generic_reaction": [
+   {
+    "start": 34.0,
+    "end": 39.0,
+    "why": "DrDonut gasps and laughs in amazement as a sudden action occurs in the game."
+   }
+  ],
+  "_model": "gemini-flash-lite-latest"
+ }
+}
