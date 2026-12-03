@@ -314,3 +314,31 @@ DrDonut Clips と DrDonut Reacts を、題名（nostalgia・remember this・old 
 - 英語の AI の声は遅くなりやすい。12.4〜13.2秒（0.8秒）と13.5〜14.0秒（0.5秒）からはみ出すなら、声を速めるか、言葉を短くする。口が閉じたあとも声が続くと、一番ばれる
 - 本人の声に似せた英語の AI の声は、YouTube のルールで申告が要る。投稿の時（YouTube Studio の動画の詳細）で「改変または合成されたコンテンツ」を「はい」にする
 - 申告について（12/3）：YouTube のヘルプでは、申告しても見られる範囲や収益化には影響しない。申告しないことを繰り返すと、動画の削除や YouTube パートナープログラムの停止などのペナルティがありうる。YouTube が自分でラベルを付けることもある。本人に似せない声（はっきり別のキャラクターの声）や、本人の英語の本物の声を使うなら、申告は要らない
+
+## 17. 本物の声で「懐かしい」系の言葉を探した（12/3・ユーザーの要望：AI ではなく本物の声を口パクで合わせる）
+
+懐かしい系の題名の24本を Gemini に聞き取らせ、ドーナツ本人が言う言葉と秒を出した。良さそうな所は、もう一度聞き取らせて確かめた（`tools/drdonut_real_lines_1203.json`。秒は Gemini の読みで、±0.5〜1秒ずれることがある）。
+
+| 動画 | 秒 | 本人の言葉 | 後ろの音 | 確かめ |
+|---|---|---|---|---|
+| [POV you're a kid:](https://www.youtube.com/shorts/5zi9-njnuPQ)（DrDonut Reacts） | 8〜10 | **"Wait, why do I know all of these?"** | なし | 2回とも同じ（軽いモデル） |
+| [old times](https://www.youtube.com/shorts/HOsDWYKGtto)（DrDonut Clips・11/8） | 26.8〜27.4 / **28.6〜29.6** | "We miss it." / **"I miss those days."** | なし | 強いモデルで確認 |
+| [doors back in the day:](https://www.youtube.com/shorts/-kEShCQ4Jhc)（DrDonut Reacts） | 12〜16 | **"I've seen this. This is like so old, everyone knows this."** "Oh, wait." | 曲（分離で消せる） | 2回とも同じ（軽いモデル） |
+| [The New Vs. Old Minecraft Sounds](https://www.youtube.com/shorts/yBpgyR3iV6k)（DrDonut Reacts） | 11.5〜13.0 | "Why do I lowkey remember that?" | ゲームの音（分離で消せる） | 強いモデルで確認 |
+
+外したもの：言葉が中身に結びつくもの（trapdoor sounds・Donut SMP・textures など）、ナレーションと重なるもの（remember this・Mods that ADD Nostalgia など）。
+
+### 17-1. 口パクの組み合わせ（おすすめ）
+
+| この動画の秒 | 口 | 本物の声 | 水色の字幕 |
+|---|---|---|---|
+| **8.6〜10.6** | 「O」に開いたまま（〜10.9秒） | **"Wait, why do I know all of these?"** | 待って、なんで全部知ってるんだ？ |
+| **12.4〜13.4** | 話す | **"I miss those days."** | あの頃が懐かしい… |
+
+- 8.6秒は、カメラが引いて「あの並びだ」と気づく所。最後は本物の絵で、懐かしさ（上部の「全員泣く」）につながる
+- 最後をもう一つの案にするなら、"I've seen this. This is like so old."（これ見たことある。めっちゃ昔のやつ）。上部の「絶対知ってる絵」とつながる。2文が、口の2回の動きに合う（2文目が少し長いので、本物の絵を0.4秒のばす）
+- 本人の本物の声なので、AI の申告は要らない。説明欄には、使った元の動画を書く
+
+### 17-2. 次にすること
+- ユーザーが上の動画を、音声「英語（オリジナル）」で画面収録かダウンロードして送る
+- こちらで、声の分離で曲やゲームの音を消し、**英語か・ドーナツの声か・言葉が合っているか**を書き起こしで確かめてから、秒を合わせて渡す
