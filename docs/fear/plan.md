@@ -187,14 +187,29 @@
 
 DrDonut Clips と DrDonut Reacts の題名（約3,700本）から、怖がる・ヒロブライン・閉じ込められる・逃げろ などの15本を選び、Gemini に見せて、言葉と秒・口を閉じて見ている所・大きく驚く所を書き出させた（軽いモデル。A と B は2〜3回聞いて、言葉は毎回同じだった。秒は1〜2秒ちがうことがある。`tools/drdonut_fear_1204.json`）。
 
+> **12/5 見直し：探し直して、強いモデルで確かめ直した**（`tools/drdonut_fear_1205.json`）
+> - 3チャンネルの**全部の題名（11,769本）**から、怖がる・ヒロブライン・閉じ込め・「誰だ」・助ける系を拾い、37本を Gemini に見せた。強いモデル（gemini-4-hydrogen）は、小窓の口が動いている時の声だけをドーナツの声として分ける
+> - **軽いモデルは、元の動画の人の声をドーナツの声と聞き違える。** that's actually scary（2,098回）は、軽いモデルでは「Oh, lord! I can't!」と頭を抱える一番の候補だったが、強いモデルで見ると声は全部元の動画のプレイヤーで、ドーナツは黙って笑っていた。**声を選ぶ時は強いモデルか、届いた動画の書き起こしで確かめる**
+> - **A は強いモデルでも本人の声だった。** 言葉も同じ。秒は下の表に直した
+> - **B** は強いモデルの枠が切れて見られなかった。ただ、同じ反応の DrDonut Clips 版（[we need somebody to help him out](https://www.youtube.com/shorts/8leSMuFbRv0)・7/31・23万）を強いモデルで見ると、「Somebody— think of how he can escape, we need somebody to help him out.」は本人の声で、ほかの人の声はなかった（少し笑い混じり）。Clips 版は顔のすぐ下に同じ英語の字幕が焼き込まれているので、**使うのは B のまま**
+> - ドーナツがこの元動画そのものに反応した動画はない（「saved」「trap door」などの題名の8本を見て、どれも別の話だった）
+
 | | 動画 | 使う所 | 判定 |
 |---|---|---|---|
-| **A** | [this one actually scared him](https://www.youtube.com/shorts/WEy1Tj1zH7o)（DrDonut Reacts・**12/4 12:08 公開**・43秒・まだ約1,200回） | 怖い動画（となりの家の人がのぞいてくる）に、本気で怖がっている。0〜4.5秒 目を見開いて見つめる → **4.5〜5.0秒 息をのんでのけぞる** → 6.5〜20.5秒 こわばった顔で見つめる → **20.5〜25.5秒「I don't… I don't want to watch this. I don't want to watch this anymore. Why am I genuinely getting scared?」** → 25.5〜33.5秒 こわばった顔 → **34〜34.5秒 手で口（胸）を押さえる** | **◎ 顔の小窓と、ノッチの所の声。今日出たばかりで、日本ではまだ誰も使っていない** |
+| **A** | [this one actually scared him](https://www.youtube.com/shorts/WEy1Tj1zH7o)（DrDonut Reacts・**12/4 12:08 公開**・43秒・12/5 で約2,000回） | 怖い動画（となりの家の人がのぞいてくる）に、本気で怖がっている。強いモデルの秒：0〜4.4秒 黙って見つめる → **4.5秒 目と口を大きく開けて息をのむ** → 6.5〜7.1秒「Oh!」→ 7.2〜20.1秒 黙って見つめる → **20.2〜23.5秒「I don't, I don't, I don't want to watch this. I don't want to watch this anymore.」→ 23.6〜25.8秒「Why am I genuinely getting scared?」** → 25.9〜33.4秒 こわばった顔で黙って見る → 33.5秒 胸に手を当てる →**35.3秒 頭を後ろに引き、左手で口を押さえて目を見開く** | **◎ 顔の小窓と、ノッチの所の声** |
 | **B** | [we have to to help him escape](https://www.youtube.com/shorts/bvoCeIexujk)（DrDonut Reacts・9/23・40秒・約9,400回） | エンドに閉じ込められたハードコアの人に反応。**38.3〜39.8秒「We need somebody to help him out.」**（その前の36.6〜38.3秒は「…think of how he can escape.」） | **◎ 閉じ込められた所の声。言っている間に Steve がのぞく** |
-| 予備 | [no way bro got scared](https://www.youtube.com/shorts/vZTHdc97UMs)（DrDonut Clips・10/16・8秒・33.9万） | 0〜1秒「No way bro got scared」・6秒 目を見開いてのけぞる | ○ A の声が使えない時、ノッチがおびえる所に「嘘だろ、ビビってる…」 |
-| 予備 | [why did that kind of scare me?](https://www.youtube.com/shorts/KHPnCUX7H5k)（DrDonut Reacts・11/5・9秒・3.1万） | 6.8〜8.0秒「Why did that kind of scare me?」 | ○ 同じく、ノッチの所に「なんで今ちょっとビビったんだ俺…」 |
+| 予備 | [Old Minecraft is scary...](https://www.youtube.com/shorts/6lEFii-0mNQ)（DrDonut Clips・2/23・16秒・5.7万） | マイクラの洞窟で、**白い目の黒い怪物**が出る動画。**9.1秒 怪物が出た瞬間に目を見開いて固まる** → 13.1〜14.3秒「Yo, I don't wanna watch this.」（本人の声・曲だけ重なる） | **○ 一番「ぽい」**（白い目の正体に反応しているように見える）。最後の1秒の顔を、固まる顔にしたい時 |
+| 予備 | [what was donut scared about](https://www.youtube.com/shorts/y6Ykaqk82rM)（DrDonut Clips・11/21・23秒・2.4万） | **5.8〜6.6秒「Ah!」と叫んで、のけぞる**（本人の声・ほかの声なし）。13.0〜18.7秒 真顔で黙って見る | **○ 一番大きく驚く顔と声。** 最後の1秒を「叫んでのけぞる」にしたい時。中身はハチの動画だが、映るのは顔だけ |
+| 予備 | [that was scary](https://www.youtube.com/shorts/5nue5AEkYjQ)（DrDonut Clips・10/25・16秒・1.5万） | 11.4〜12.6秒「I don't like it.」→ 12.8〜13.7秒「What's about to happen?」（本人の声・低い曲が重なる）→ 14.6秒 目を閉じて頭を引く | △ 正体の直前に「やだこれ…何が起きんの…」。ただ24.4〜25.8秒は赤文字「マイクラの生みの親、逃走」と重なる |
+| 予備 | [THE real herobrine](https://www.youtube.com/shorts/6pyC5q7o4jk)（DrDonut Reacts・2025/9/29・53秒・1.8万） | 本当にヒロブラインの動画を見ている。16.7秒 ヒロブラインが映った直後に手で口と鼻を押さえる・25〜34秒 目を見開いて黙って見つめる | △ **顔だけ**。声は元の動画のナレーションと重なっていて使えない |
+| 予備 | [POV Herobrine is REAL](https://www.youtube.com/shorts/TPuC9Y9SY3c)（DrDonut Clips・4/27・44秒・9.0万） | 40.8〜43.4秒「Yo, I actually used to be so scared of Herobrine.」（本人の声・重なりなし） | △ 「昔ガチでヒロブライン怖かったんだよな」。ただ落ち着いて笑いながら言うので「ゾッとする」に合わない。入れると動画も長くなる |
 
-外したもの：
+外したもの（12/5 に強いモデルで見て）：
+- that's actually scary：声は全部元の動画のプレイヤー。ドーナツは黙って笑っている
+- this is scary（3本）・look behind you・will you get scared・why is he so scared：真顔のままで、怖がらない
+- herobrine is here：落ち着いて話しているだけ。the ending was scary：「What's that?」の一言で、少し笑っている
+
+外したもの（12/4）：
 - insane jumpscare（434万）の「Wait, what?」とのけぞる顔：よく合うが、434万回見られていて、ファンに気づかれやすい
 - yo bro just run：「run」がゲームの音と重なり、笑いながら言っている
 - he's stuck forever：聞き取れたのは画面の字幕の読み上げで、本人の声か分からない
@@ -210,7 +225,7 @@ DrDonut Clips と DrDonut Reacts の題名（約3,700本）から、怖がる・
 | 6.4〜18.9 | A 7.9〜20.4 | こわばった顔で見つめる（口は閉じている） | |
 | **18.9〜24.3** | **A 20.4〜25.8** | **本人の声「I don't… I don't want to watch this anymore. Why am I genuinely getting scared?」**（「Why am I〜」が、ノッチのおびえた顔のアップ 22.0〜24.0 に来るように合わせる） | 見たくない…もう見たくない（18.9〜21.9）／なんでガチで怖くなってんだ俺…（21.9〜24.3） |
 | 24.3〜26.8 | A 25.8〜28.3 | こわばった顔 | |
-| **26.8〜27.82** | **A 34.0〜35.0** | **手で口を押さえる**（正体の白い目の所）。切り替えはゲームのぼかし（26.8）に重ねるので目立たない | |
+| **26.8〜27.82** | **A 34.8〜35.8**（12/5 に 34.0〜35.0 から直した） | **頭を後ろに引き、手で口を押さえる**（35.3秒。正体の白い目の所）。切り替えはゲームのぼかし（26.8）に重ねるので目立たない。もっと大きく驚かせたいなら、予備の what was donut scared about 5.8〜6.8（叫んでのけぞる） | |
 
 - 声は、その動画の本人の顔といっしょに使う（声だけ別の動画から持ってこない）ので、口の動きは自然に合う
 - 小窓の切り替えは3回（4.5・6.4・26.8）。A の中の切り替えは、服も部屋も同じなので目立たない
@@ -221,7 +236,7 @@ DrDonut Clips と DrDonut Reacts の題名（約3,700本）から、怖がる・
 
 1. **A：this one actually scared him**（https://www.youtube.com/shorts/WEy1Tj1zH7o）— 必須
 2. **B：we have to to help him escape**（https://www.youtube.com/shorts/bvoCeIexujk）— 必須
-3. 予備：no way bro got scared（https://www.youtube.com/shorts/vZTHdc97UMs）
+3. 予備（あれば）：Old Minecraft is scary...（https://www.youtube.com/shorts/6lEFii-0mNQ）・what was donut scared about（https://www.youtube.com/shorts/y6Ykaqk82rM）。12/4 に書いた no way bro got scared は、軽いモデルでしか確かめていないので外す
 
 - **音声は「英語（オリジナル）」で**落とす（公式アートの時、韓国語の自動吹き替えになっていた）。画面収録でもよい
 - 届いたら：声の分離で曲・元の動画の音を消す → 英語か・ドーナツの声か・言葉が合っているかを書き起こしで確かめる → この動画の秒に合わせた「顔の小窓＋声」の mp4 を作って渡す（左上に重ねるだけで、口と声が合う）
