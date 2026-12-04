@@ -1,0 +1,2060 @@
+{
+ "note": "Gemini に動画を見せて、頭4秒の文字・声と「N秒後」の予告を確かめた結果（2026-12-04）。jst は日本時間の公開日時、views_1204 は 12/4 20時ごろの再生数。kid_check はキッズの動画（SenpaiPlayz）と同じ映像が日本で出ていないかの確認、hardcore_check は RIP Hardcore world（白いお城 → 柱に激突）と同じ映像かの確認",
+ "videos": [
+  {
+   "ch": "SMP",
+   "jst": "2026-11-04 17:57",
+   "title": "インターステラー @llowkiMC",
+   "id": "B_v7udyi4zo",
+   "views_1204": 9579946,
+   "sec": 20,
+   "first4s_text": [
+    "7年かかった",
+    "300万個のガラスランタンを",
+    "置いた傑作が",
+    "完成する",
+    "瞬間"
+   ],
+   "first4s_speech": "",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "7年かけて300万個のガラスランタンを置いたマインクラフトの傑作が完成する瞬間。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-04 20:03",
+   "title": "テクノブレード。",
+   "id": "TRIa3eNF81I",
+   "views_1204": 2990837,
+   "sec": 17,
+   "first4s_text": [
+    "全盛期テクノブレード",
+    "最強のマイクラ"
+   ],
+   "first4s_speech": "",
+   "voice": "人の声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "海外の配信者が全盛期のテクブレについて語る動画。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-05 15:00",
+   "title": "ヤラセで炎上",
+   "id": "SVs6mJ9ALIs",
+   "views_1204": 334163,
+   "sec": 70,
+   "first4s_text": [
+    "結局ヤラセなの？",
+    "Dreamが絶賛炎上中のヤラセ騒動で主張されてる証拠を全部論破した件について"
+   ],
+   "first4s_speech": "Dreamが絶賛炎上中のヤラセ騒動で主張されてる証拠を全部論破した件について",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "Dreamのマイクラ動画におけるヤラセ疑惑に対し、Dream本人がmodによるスクリーンショット機能が原因であると反論し、疑惑を否定した件についての解説。",
+   "model": "gemini-3.1-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-06 15:00",
+   "title": "死後の世界? @llowkiMC",
+   "id": "ie2qQaaEbmU",
+   "views_1204": 717463,
+   "sec": 17,
+   "first4s_text": [
+    "7年間探した",
+    "ファーランドの",
+    "超えた先に",
+    "広がる"
+   ],
+   "first4s_speech": "ファーランドの先を越えた先に広がる秘境がこちら。",
+   "voice": "人の声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "プレイヤーが7年間探して発見したファーランドの先にある美しい平原と建造物を紹介している。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-06 16:00",
+   "title": "インターステラーすぎる @llowkiMC",
+   "id": "ZGtLahUNyqU",
+   "views_1204": 1752683,
+   "sec": 21,
+   "first4s_text": [
+    "51年かかった",
+    "まんこの",
+    "11万個の黒ガラスと",
+    "エンドロッドを",
+    "置いた傑作が",
+    "完成する瞬間",
+    "51年も建築にかけたって"
+   ],
+   "first4s_speech": "11万個の黒ガラスとエンドロッドを置いた傑作が完成する瞬間",
+   "voice": "合成音声と人の声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "11万個の黒ガラスとエンドロッドを使い、ゲーム内時間で51年かけて作られたマイクラの建築作品を紹介する動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-06 17:00",
+   "title": "ドクタードーナツ vs 彼女",
+   "id": "qY8HkZeLQNg",
+   "views_1204": 871601,
+   "sec": 19,
+   "first4s_text": [
+    "ドーナッツの彼女パーフェクト",
+    "ドクタードーナツと"
+   ],
+   "first4s_speech": "ドクタードーナツどうせ中の彼女を殴って怒らした瞬間なんですが",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マイクのミュートを切り忘れたままゲームを続ける様子を描いたショート動画。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-06 17:44",
+   "title": "FlameFragsの反射神経",
+   "id": "aKJgBAFdoig",
+   "views_1204": 3015066,
+   "sec": 12,
+   "first4s_text": [
+    "常に油断しない",
+    "史上最大の",
+    "奈落トラップを",
+    "FlameFragsが",
+    "気づく瞬間"
+   ],
+   "first4s_speech": "常に油断しない。史上最大の奈落トラップをFlameFragsが瞬時に気づく瞬間。",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "Minecraftのゲーム実況者が、仕掛けられた巨大な奈落トラップに気づいて落下する様子。",
+   "model": "gemini-3.1-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-06 18:06",
+   "title": "#懐かしい",
+   "id": "AdYPHBcaP-Q",
+   "views_1204": 3920688,
+   "sec": 27,
+   "first4s_text": [
+    "人生はヤラセ",
+    "3億人に",
+    "クリアできない",
+    "レースゲームが"
+   ],
+   "first4s_speech": "3億人に一人しかクリアできない激ムズレースゲームがこちら。",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトで3億人に1人しかクリアできない激ムズレースゲームをプレイする動画",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-28 06:00",
+   "title": "100人から逃げる @Galaxscat",
+   "id": "KU4XnRVDZL0",
+   "views_1204": 1418781,
+   "sec": 59,
+   "first4s_text": [
+    "/tick rate 1",
+    "Dreamを",
+    "追い越す最強日本人が",
+    "ハンター100人から",
+    "逃げる瞬間なんですが"
+   ],
+   "first4s_speech": "Dreamを追い越す最強日本人がハンター100人から逃げる瞬間なんですが",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "最強の日本人が100人のハンターから逃げる様子を、スローモーションや倍速を交えて解説している。",
+   "model": "gemini-3.1-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-28 08:00",
+   "title": "Dreamの神プレイ",
+   "id": "_k2-WTIpmj0",
+   "views_1204": 135223,
+   "sec": 39,
+   "first4s_text": [
+    "マンハント",
+    "神プレイが"
+   ],
+   "first4s_speech": "ドリームがハンターから逃げる神プレイ",
+   "voice": "人の声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトのマンハントでの神プレイや驚きの展開を映したショート動画。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-28 09:00",
+   "title": "10年前なにしてた?",
+   "id": "615Q8kLNQqA",
+   "views_1204": 73701,
+   "sec": 47,
+   "first4s_text": [
+    "失った楽しむ心",
+    "幼少期に",
+    "思い出です"
+   ],
+   "first4s_speech": "これが幼少期に経験した思い出です",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "幼少期のマイクラの思い出を、当時の映像と共に振り返る動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-28 12:00",
+   "title": "何億再生もされた子供向けストリーマー",
+   "id": "j6QHkJQXFd8",
+   "views_1204": 23597,
+   "sec": 28,
+   "first4s_text": [
+    "ヒカキンくらい健全",
+    "Nick eh 30が",
+    "GTA6で",
+    "本性を出す",
+    "瞬間"
+   ],
+   "first4s_speech": "",
+   "voice": "英語の元の声だけ",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "クリーンなイメージの配信者がGTA6で暴言を吐いて本性を表す瞬間。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-28 15:00",
+   "title": "本性",
+   "id": "w9UylEsLhhE",
+   "views_1204": 209215,
+   "sec": 70,
+   "first4s_text": [
+    "子供「ママあれなに？」",
+    "クリーンな",
+    "子供向け",
+    "配信者",
+    "Nick Eh 30が",
+    "オイルの",
+    "トラックで",
+    "人体",
+    "実験します",
+    "GAS OR OIL"
+   ],
+   "first4s_speech": "クリーンな子供向け配信者Nick Eh 30がオイルの詰まったトラックで人体実験します。",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "配信者がオイルタンクローリーを使った実験やドライブを楽しむ様子。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-29 06:00",
+   "title": "犬を..",
+   "id": "4ZCZLiSC6a4",
+   "views_1204": 206899,
+   "sec": 70,
+   "first4s_text": [
+    "動物愛護団体絶句中",
+    "クリーンな子供向け配信者ニックえーサーティーンがサーフィン水上を見つけたあととんでもない行動に出ます"
+   ],
+   "first4s_speech": "クリーンな子供向け配信者ニックえーサーティーンがサーフィン水上を見つけたあととんでもない行動に出ます",
+   "voice": "人の声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "配信者がゲーム内で犬を助けてもらった直後に犬に爆弾を仕掛けて爆発させるショート動画。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-11-29 07:00",
+   "title": "ケチャップ噴出",
+   "id": "9J_LV2Ncp1w",
+   "views_1204": 113308,
+   "sec": 24,
+   "first4s_text": [
+    "閲覧注意",
+    "クリーンな",
+    "Nick eh.30が",
+    "電動",
+    "乗った",
+    "女にとんでもないことを",
+    "します"
+   ],
+   "first4s_speech": "クリーンな子供向け配信者Nick eh.30が電動キックボードに乗った女にとんでもないことをします",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "配信者がゲーム内で電動キックボードに乗ったキャラクターをバイクでひいてしまう動画。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-12-04 17:50",
+   "title": "地上 vs ネザー...",
+   "id": "P6ISCCDOWns",
+   "views_1204": 51762,
+   "sec": 42,
+   "first4s_text": [
+    "意味分かる？",
+    "確率 2%の",
+    "4分の1の",
+    "確率でドロップする",
+    "号令の角笛を",
+    "探す男"
+   ],
+   "first4s_speech": "",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトで低確率の角笛を探すため、ヤギを繁殖させていたら大量発生してしまう様子。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "SMP",
+   "jst": "2026-12-04 19:00",
+   "title": "純粋",
+   "id": "Ze4Sg9pm3MY",
+   "views_1204": 11554,
+   "sec": 11,
+   "first4s_text": [
+    "音ハメ",
+    "ドーナッツSMPで"
+   ],
+   "first4s_speech": "ドーナッツSMPでかわいいしょたをだます方法がこちら",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトで音ブロックを使った音楽とプレイヤーのリアクションを映したショート動画。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "みんくら",
+   "jst": "2026-11-09 00:50",
+   "title": "マイクラの階段はぼったくり",
+   "id": "4FNzFZ6FHfU",
+   "views_1204": 5573775,
+   "sec": 16,
+   "first4s_text": [
+    "マイクラの階段ぼったくりすぎる",
+    "マイクラの",
+    "おかしい",
+    "木材3つを",
+    "こう削れば"
+   ],
+   "first4s_speech": "マイクラの階段はおかしい 木材3つをこう削れば",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトの階段のクラフトレシピに必要な木材の個数が多すぎると不満を言うアニメーション動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "みんくら",
+   "jst": "2026-11-17 19:16",
+   "title": "マイクラ映画の理想と現実💀",
+   "id": "-6Sf57FI4QA",
+   "views_1204": 69558,
+   "sec": 19,
+   "first4s_text": [
+    "マイクラ映画",
+    "これが見たかった",
+    "the Minecraft trailer 💀",
+    "エンドラ討伐隊の",
+    "日常",
+    "見た目同じすぎだろ",
+    "影分身かよ"
+   ],
+   "first4s_speech": "エンドラ討伐隊の日常見た目同じすぎだろ影分身かよ",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "大勢のプレイヤーがエンドポータルを通ってエンドに移動するが、設置されたTNTの爆発によって全滅してしまう様子。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "みんくら",
+   "jst": "2026-11-19 19:36",
+   "title": "チート級MODで家を建てた結果",
+   "id": "wF7cNgjBK30",
+   "views_1204": 75897,
+   "sec": 24,
+   "first4s_text": [
+    "20秒で家を建てる",
+    "チート級の建築MOD",
+    "家づくり",
+    "よくない！？",
+    "*衝撃すぎる建築*"
+   ],
+   "first4s_speech": "家づくり、もうこれでよくない！？",
+   "voice": "人の声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マイクラで家を爆速で建てられるチート級の建築MODを紹介する動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "みんくら",
+   "jst": "2026-11-20 00:43",
+   "title": "花畑に隠された巨大な仕掛けの正体…💗",
+   "id": "XAqcug1EkVk",
+   "views_1204": 388011,
+   "sec": 15,
+   "first4s_text": [
+    "花畑に隠された 夜になると別世界",
+    "この動画",
+    "大切な人に",
+    "送ってみて"
+   ],
+   "first4s_speech": "この動画、大切な人に送ってみて。",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マイクラの花畑が夜になるとハート型にライトアップされ、花火が打ち上がる様子を紹介している。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "みんくら",
+   "jst": "2026-11-21 01:48",
+   "title": "宝箱1個で号泣する理由がヤバすぎる",
+   "id": "yV6bp7KOvr8",
+   "views_1204": 3589137,
+   "sec": 11,
+   "first4s_text": [
+    "宝箱1個で号泣する男",
+    "カメラが引いた瞬間",
+    "5秒後",
+    "この男の狂気に",
+    "鳥肌が立つ",
+    "うわあああ！！",
+    "やったあああ！！（発作）"
+   ],
+   "first4s_speech": "5秒後、この男の狂気に鳥肌が立ちます",
+   "voice": "合成音声",
+   "countdown": [
+    {
+     "text": "5秒後",
+     "time": 0,
+     "kind": "字幕"
+    }
+   ],
+   "payoff_time": 5,
+   "content": "Minecraftでたった1つの宝箱を見つけるために広大な範囲を掘りつくした男の狂気と、カメラが引いた時の絶望的なスケールを描いた動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "みんくら",
+   "jst": "2026-11-21 23:09",
+   "title": "古参マイクラ勢が全員泣く動画",
+   "id": "HWp9LMJy5uQ",
+   "views_1204": 2386110,
+   "sec": 23,
+   "first4s_text": [
+    "TNTでエンパを飛ばすと最後の場所で全員泣く",
+    "8秒後",
+    "マイクラ古参なら",
+    "全員涙する場所へ",
+    "ワープします"
+   ],
+   "first4s_speech": "8秒後マイクラ古参なら全員涙する場所へワープします",
+   "voice": "合成音声",
+   "countdown": [
+    {
+     "text": "8秒後",
+     "time": 0,
+     "kind": "字幕と声"
+    }
+   ],
+   "payoff_time": 8,
+   "content": "TNTで飛ばしたエンダーパールによって、伝説のチュートリアルワールドやノッチの神殿などマイクラの懐かしい場所へ次々とワープしていく動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "みんくら",
+   "jst": "2026-11-22 22:50",
+   "title": "マイクラの空をツルハシで壊した結果",
+   "id": "q_iNKYJPz34",
+   "views_1204": 900557,
+   "sec": 27,
+   "first4s_text": [
+    "マイクラの空の果てをツルハシで壊した結果",
+    "5秒後",
+    "空の向こう側で",
+    "脳がバグリます",
+    "*謎のバグ空間*"
+   ],
+   "first4s_speech": "5秒後 空の向こう側で 脳がバグリます",
+   "voice": "合成音声",
+   "countdown": [
+    {
+     "text": "5秒後",
+     "time": 0,
+     "kind": "字幕"
+    }
+   ],
+   "payoff_time": 5,
+   "content": "マインクラフトで空の境目をツルハシで破壊して外の空間へ侵入し、スカイブロックで暮らすプレイヤーを連れ出す様子。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "みんくら",
+   "jst": "2026-11-23 07:27",
+   "title": "マイクラのゾンビが進化しすぎている",
+   "id": "VciK4xivTxs",
+   "views_1204": 221707,
+   "sec": 12,
+   "first4s_text": [
+    "IQ200のゾンビ",
+    "朝になった瞬間がヤバい",
+    "このゾンビ",
+    "罠を避ける",
+    "だけじゃありません"
+   ],
+   "first4s_speech": "このゾンビ罠を避けるだけじゃありません",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "朝にして燃やそうとしたプレイヤーに対し、罠を避ける賢いゾンビが日光を克服してそのまま襲いかかってくる動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "みんくら",
+   "jst": "2026-11-23 23:52",
+   "title": "マイクラ最強勢の反射神経が化け物すぎる",
+   "id": "5tzR55V-TIo",
+   "views_1204": 82956,
+   "sec": 11,
+   "first4s_text": [
+    "絶対に逃げられない罠",
+    "世界最強の反射神経",
+    "絶対に",
+    "逃げられない罠から",
+    "瞬時に脱出する瞬間",
+    "00:00.43"
+   ],
+   "first4s_speech": "絶対に逃げられない罠から瞬時に脱出する瞬間",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "Minecraftで絶対に逃げられない罠にハメられたプレイヤーが、驚異的な反射神経により僅か0.43秒で即座に脱出する瞬間を紹介する動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "みんくら",
+   "jst": "2026-11-24 23:23",
+   "title": "マイクラで家を建てた直後に後悔した理由",
+   "id": "Qi9bd5pXdbs",
+   "views_1204": 216679,
+   "sec": 22,
+   "first4s_text": [
+    "何時間もかけた拠点",
+    "裏の山を見て絶望する",
+    "Regret The Location",
+    "拠点が",
+    "5 秒後",
+    "マイクラ最大の",
+    "後悔が訪れる",
+    "拠点完成したし"
+   ],
+   "first4s_speech": "拠点が完成した5秒後 マイクラ最大の後悔が訪れる",
+   "voice": "合成音声",
+   "countdown": [
+    {
+     "text": "5 秒後",
+     "time": 1,
+     "kind": "字幕"
+    },
+    {
+     "text": "5秒後",
+     "time": 1,
+     "kind": "声"
+    }
+   ],
+   "payoff_time": 6,
+   "content": "時間をかけて拠点を完成させた後に裏山へ登り、周りの絶景や村と比較して自分の拠点作りの場所選びを絶望的に後悔する動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-01 15:15",
+   "title": "14年ぶりの新ディメンション",
+   "id": "IGqOrikRA10",
+   "views_1204": null,
+   "sec": null,
+   "first4s_text": [
+    "新ディメンション 14年ぶり",
+    "新しい",
+    "いち早く",
+    "プレイする男",
+    "新しい"
+   ],
+   "first4s_speech": "新しいディメンションをいち早くプレイする男",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "古代都市のポータルから行ける、MODで追加された新しいディメンションを紹介する動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-02 18:17",
+   "title": "世界一怖いシード値",
+   "id": "iVJdfTGZL8o",
+   "views_1204": 137111,
+   "sec": 10,
+   "first4s_text": [
+    "世界一怖いシード値",
+    "世界一怖い",
+    "シード値ですが、"
+   ],
+   "first4s_speech": "世界一怖いシード値ですが、",
+   "voice": "人の声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "世界一怖いマイクラのシード値と見せかけて、実際は独特な形状をした島が現れるネタ動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-06 17:52",
+   "title": "いちばん綺麗なシェーダーは？",
+   "id": "3kRK3RbL_Dw",
+   "views_1204": 72238,
+   "sec": 17,
+   "first4s_text": [
+    "世界一綺麗なシェーダーは何番目？",
+    "あなたはどのシェーダーを",
+    "選びますか？",
+    "どのシェーダーを"
+   ],
+   "first4s_speech": "あなたはどのシェーダーを選びますか？どのシェーダーを",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マイクラの海に浮かぶ巨大な顔の建造物を、様々なシェーダーを切り替えながら紹介する動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-07 17:43",
+   "title": "忘れられたポータル",
+   "id": "efWCt7I5Lc4",
+   "views_1204": 31692,
+   "sec": 22,
+   "first4s_text": [
+    "新しい物ができる中",
+    "忘れられたポータル",
+    "新しい",
+    "忘れられたもの...",
+    "*新しいポータル*"
+   ],
+   "first4s_speech": "新しいポータルの裏で忘れられたもの",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "巨大な新しいポータルの横で忘れ去られたグロウストーンの天界ポータルを描いたMinecraft動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-10 18:11",
+   "title": "最後のは何？",
+   "id": "lF6iNHdldPQ",
+   "views_1204": 40106,
+   "sec": 14,
+   "first4s_text": [
+    "スピードランで世界記録を狙う",
+    "彼はこの",
+    "世界記録を",
+    "出しますが、、"
+   ],
+   "first4s_speech": "彼はこのスピードランで世界記録を出しますが、、",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "Minecraftのスピードランで世界記録を狙うと思いきや、ピンクの羊の毛糸を使って短時間で卑猥なオブジェを作り上げる動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-11 18:34",
+   "title": "10秒で家を建てる",
+   "id": "Eeciy22icmI",
+   "views_1204": 1396349,
+   "sec": 22,
+   "first4s_text": [
+    "世界一早く家を建てられるMOD",
+    "10秒で家を",
+    "MODらしいです"
+   ],
+   "first4s_speech": "10秒で家を作れるMODらしいです",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトで超高速にブロックの設置と破壊を行って10秒で家を建てる動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-12 18:25",
+   "title": "テクノブレードの旗を作る方法",
+   "id": "D3M3jOA6C0g",
+   "views_1204": 401181,
+   "sec": 16,
+   "first4s_text": [
+    "伝説の男のバナーを作る男",
+    "「伝説の男」の",
+    "Is that some kind of king?",
+    "作る方法",
+    "No.",
+    "いや、、"
+   ],
+   "first4s_speech": "伝説の男のバナーを作る方法",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトの織り機を使って「伝説の男」（テクノブレード）のデザインのバナーを作る方法を紹介している動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-13 17:30",
+   "title": "懐かしいワールド。あなたが好きなものは？",
+   "id": "bjC1XIJOU5c",
+   "views_1204": 663382,
+   "sec": 23,
+   "first4s_text": [
+    "懐かしい ワールド紹介",
+    "あなたは",
+    "覚えていますか？",
+    "一番",
+    "好きなものを",
+    "コメントしよう"
+   ],
+   "first4s_speech": "あなたはこれらのマップを覚えていますか？一番好きなものをコメントしよう",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "過去の有名なマイクラのワールドを紹介し、視聴者に一番好きなものをコメント欄で尋ねる動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-14 17:30",
+   "title": "全てを消滅させるサボテン、、、",
+   "id": "rjmUEi9wkNM",
+   "views_1204": 82426,
+   "sec": 10,
+   "first4s_text": [
+    "すべてを消滅させるサボテンの力",
+    "最強アイテム",
+    "サボテンの",
+    "真の力"
+   ],
+   "first4s_speech": "最強アイテム、サボテンの真の力",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マイクラでサボテンを置くと海や世界が消滅してしまう様子を紹介する動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-15 17:30",
+   "title": "昔と今のテクスチャを見比べる",
+   "id": "tvOmvLmEXfA",
+   "views_1204": 1485308,
+   "sec": 21,
+   "first4s_text": [
+    "昔 vs 今",
+    "昔と今を",
+    "見比べますが、、"
+   ],
+   "first4s_speech": "昔と今を見比べますが、、",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトのブロックの旧テクスチャと新テクスチャを左右に並べて比較する動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-16 17:30",
+   "title": "クソガキのトラップに引っかかるドクタードーナツ",
+   "id": "O0TPiJKc6Cw",
+   "views_1204": 242065,
+   "sec": 45,
+   "first4s_text": [
+    "クソガキトラップ 殺されかける ☒",
+    "クソガキ達の",
+    "わざと",
+    "本気で",
+    "ドクタードーナツ",
+    "これは"
+   ],
+   "first4s_speech": "クソガキ達のトラップにわざと引っかかったけどマジで死にかけるドクタードーナツ",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトで、仕掛けられたトラップにわざと掛かったプレイヤーが、大量の不死のトーテムを消費しながら猛攻を耐え抜く様子。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-17 18:44",
+   "title": "世界一綺麗なシェーダーを入れた男",
+   "id": "ZF-UJ4fzyNY",
+   "views_1204": 61409,
+   "sec": 12,
+   "first4s_text": [
+    "世界一綺麗なシェーダー",
+    "世界一",
+    "シェーダーを",
+    "こうなります",
+    "*3*"
+   ],
+   "first4s_speech": "世界一綺麗なシェーダーを入れたらこうなります",
+   "voice": "合成音声",
+   "countdown": [
+    {
+     "text": "*3*",
+     "time": 3,
+     "kind": "字幕"
+    },
+    {
+     "text": "*2*",
+     "time": 4,
+     "kind": "字幕"
+    },
+    {
+     "text": "*1*",
+     "time": 5,
+     "kind": "字幕"
+    }
+   ],
+   "payoff_time": 8,
+   "content": "マインクラフトに非常に高画質なシェーダーを導入し、その劇的な変化をカウントダウンと共に紹介する動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-18 17:34",
+   "title": "役立つコマンド４選",
+   "id": "XZNfVasTq4w",
+   "views_1204": 656263,
+   "sec": 16,
+   "first4s_text": [
+    "サバイバルで役立つコマンド4選",
+    "サバイバルでコマンド4選"
+   ],
+   "first4s_speech": "サバイバルで役立つコマンド4選",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトのサバイバルモードで役立つ4つのコマンドを紹介する動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-19 17:44",
+   "title": "低スペゲーム機あるある",
+   "id": "YIkFFCxlqc0",
+   "views_1204": 4070006,
+   "sec": 14,
+   "first4s_text": [
+    "低スペック",
+    "あるある",
+    "低スペック",
+    "あるある",
+    "*や、やばい*",
+    "*??????*"
+   ],
+   "first4s_speech": "低スペックゲーム機あるある",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "低スペックな環境でマイクラをプレイした際に、描画が追いつかず地面が消えて落下してしまう様子を描いている。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-20 17:53",
+   "title": "無料版マイクラをプレイ",
+   "id": "-BRSTL1Gw0U",
+   "views_1204": 44622,
+   "sec": 37,
+   "first4s_text": [
+    "エンドラ討伐",
+    "無料版マイクラ",
+    "loading terrain",
+    "無料版",
+    "無料版マイクラでエンドラ討伐を",
+    "目指す男"
+   ],
+   "first4s_speech": "無料版マイクラでエンドラ討伐を目指す男",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "無料版マイクラのパロディゲームで、短時間でエンドラ討伐を達成する様子を描いた動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-26 18:00",
+   "title": "世界一綺麗なシード値",
+   "id": "7XJETEEnOAI",
+   "views_1204": 13821,
+   "sec": 27,
+   "first4s_text": [
+    "世界一綺麗なワールド紹介",
+    "BEST 1.18 Seed?",
+    "世界一",
+    "あなたは",
+    "どれを選ぶ？",
+    "your favorite"
+   ],
+   "first4s_speech": "世界一綺麗な世界、あなたはどれを選ぶ？",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフト1.18の美しい景観を持つおすすめシード値を複数紹介する動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-27 17:30",
+   "title": "一瞬で1000ブロックを移動",
+   "id": "Lvu0FGVU3K4",
+   "views_1204": 68242,
+   "sec": 13,
+   "first4s_text": [
+    "1秒間で1000mを移動",
+    "1000ブロックを1秒間で移動する",
+    "こちら",
+    "You can't reach 1000 blocks in 3 seconds...",
+    "1000ブロックを"
+   ],
+   "first4s_speech": "1000ブロックを1秒間で移動する方法がこちら",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトでトロッコを高速回転させて1000ブロックを短時間で移動する様子を紹介している。",
+   "model": "gemini-3.1-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-10-31 17:29",
+   "title": "ウィザーを世界最速で倒す",
+   "id": "gQtoHkHw8IA",
+   "views_1204": 1050508,
+   "sec": 16,
+   "first4s_text": [
+    "一瞬でウィザー討伐",
+    "統合版",
+    "爆速で",
+    "討伐する男",
+    "*ウィザー召喚*"
+   ],
+   "first4s_speech": "統合版ウィザーを爆速で討伐する男",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "統合版マインクラフトで、大量のポーション効果などを用いてウィザーを一瞬で討伐する様子を紹介している。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-03 18:08",
+   "title": "サバイバル一瞬で崖を渡る",
+   "id": "MZXuH36ZIwg",
+   "views_1204": 1730993,
+   "sec": 16,
+   "first4s_text": [
+    "サバイバル一瞬で崖を飛んで渡る",
+    "サバイバルで",
+    "足りないとき",
+    "崖をわたる方法"
+   ],
+   "first4s_speech": "サバイバルでブロックが足りないとき崖をわたる方法",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトでブロックが足りない時に、豚の吹っ飛びを利用して崖の向こう側まで大きく飛び渡る方法を紹介する動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-04 18:58",
+   "title": "世界一難しいドロッパー",
+   "id": "A2qIVwtycLE",
+   "views_1204": 37577,
+   "sec": 21,
+   "first4s_text": [
+    "世界一のドロッパー 一瞬でクリアする",
+    "世界一",
+    "ドロッパーを",
+    "クリアする",
+    "男"
+   ],
+   "first4s_speech": "世界一難しいドロッパーを一瞬でクリアする男",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "世界一難しいドロッパーに挑戦し、数回の失敗を経てクリアする様子を映した動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-06 19:28",
+   "title": "マイクラガチ勢が7年間掛けた作品",
+   "id": "sfVLux0ROtE",
+   "views_1204": 4659915,
+   "sec": 20,
+   "first4s_text": [
+    "マイクラプロが作った",
+    "ガラスとランタンの世界",
+    "マイクラガチ勢が",
+    "7年間かけて",
+    "作った",
+    "アート作品",
+    "等間隔に置かれた",
+    "ガラスとランタン"
+   ],
+   "first4s_speech": "マイクラガチ勢が7年間かけて作ったアート作品",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マイクラの熟練プレイヤーが7年かけて制作した、ガラスとランタンで構成された芸術的な空間を紹介している。",
+   "model": "gemini-3.1-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-08 17:30",
+   "title": "マイクラプロが七年間掛けた作品",
+   "id": "ChOKCnOmycw",
+   "views_1204": 139493,
+   "sec": 18,
+   "first4s_text": [
+    "マイクプロが再現",
+    "映画のワンシーン",
+    "ガチ勢が",
+    "7年間かけて",
+    "アート作品"
+   ],
+   "first4s_speech": "",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マイクプロが7年かけて作ったひまわり畑のアート作品が映画のワンシーンのようである。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-09 17:30",
+   "title": "昔と今のドアの音比較する",
+   "id": "onaZRFPdeBI",
+   "views_1204": 771191,
+   "sec": 19,
+   "first4s_text": [
+    "昔と今の音",
+    "いつの音が好き？",
+    "2026",
+    "2012",
+    "2011 (Beta)",
+    "昔と今の"
+   ],
+   "first4s_speech": "昔と今のマイクラの音を比較",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "Minecraftのバージョンごとの落下音やドアの開閉音の違いを比較する動画です。",
+   "model": "gemini-3.1-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-11 17:30",
+   "title": "いろいろなかたちのねざーげーとか",
+   "id": "6i216A7mvwk",
+   "views_1204": 1259826,
+   "sec": 26,
+   "first4s_text": [
+    "マイクラバニラ",
+    "どの形が好き？",
+    "WILL IT IGNITE...",
+    "色々な形の",
+    "ゲートを"
+   ],
+   "first4s_speech": "マイクラでいろんな形のゲートを開く",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": 3,
+   "content": "様々な形の黒曜石の枠に火を打ち、ネザーゲートが開くか検証する動画。",
+   "model": "gemini-3.1-flash-lite",
+   "answered": true,
+   "countdown_first_answer": [
+    {
+     "text": "3秒後",
+     "time": 0,
+     "kind": "字幕"
+    }
+   ],
+   "recheck": [
+    {
+     "model": "gemini-3.5-flash-lite",
+     "has_N_byougo": false,
+     "texts": [
+      {
+       "text": "マイクバニラどの形が好き？",
+       "from": 0,
+       "to": 3
+      },
+      {
+       "text": "色々な形の",
+       "from": 0,
+       "to": 2
+      },
+      {
+       "text": "ゲートを",
+       "from": 0,
+       "to": 3
+      },
+      {
+       "text": "WILL IT IGNITE",
+       "from": 1,
+       "to": 3
+      },
+      {
+       "text": "さすがに開かない",
+       "from": 3,
+       "to": 4
+      }
+     ]
+    },
+    {
+     "model": "gemini-3.1-flash-lite",
+     "has_N_byougo": false,
+     "texts": [
+      {
+       "text": "マイクらバニラ どの形が好き？",
+       "from": 0,
+       "to": 6
+      },
+      {
+       "text": "色々な形の",
+       "from": 0,
+       "to": 2
+      },
+      {
+       "text": "ゲートを",
+       "from": 0,
+       "to": 2
+      },
+      {
+       "text": "開く",
+       "from": 0,
+       "to": 2
+      },
+      {
+       "text": "*さすがに開かない*",
+       "from": 2,
+       "to": 3
+      },
+      {
+       "text": "*こっちは流石に、*",
+       "from": 3,
+       "to": 5
+      },
+      {
+       "text": "*まぁ開くよね*",
+       "from": 5,
+       "to": 6
+      }
+     ]
+    }
+   ],
+   "note": "最初の答え（軽い型）は「3秒後」。同じ答えの頭の文字には無く、別の2つの型で見直すとどちらも「ない」。ないと判断した"
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-12 17:30",
+   "title": "マイクラ便利MOD4選",
+   "id": "HOdTE18f5c4",
+   "views_1204": 1522941,
+   "sec": 24,
+   "first4s_text": [
+    "マイクラ",
+    "便利モッド19選",
+    "マイクラが"
+   ],
+   "first4s_speech": "マイクラが楽しくなる便利モッド四選",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトの便利なMODを紹介している動画です。",
+   "model": "gemini-3.5-flash-lite",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-13 17:30",
+   "title": "アメジストとランタンの世界",
+   "id": "bLIr2kFbhU4",
+   "views_1204": 86902,
+   "sec": 20,
+   "first4s_text": [
+    "マイクプロが作った",
+    "ガラスとランタンの世界",
+    "ガチ勢が",
+    "7年間かけて",
+    "アート作品",
+    "等間隔に置かれた",
+    "金の玉"
+   ],
+   "first4s_speech": "マイクラガチ勢が7年間かけて作ったアート作品",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マイクラガチ勢が7年間かけて作ったガラスとランタンの世界のアート作品の紹介。",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-14 11:30",
+   "title": "マイクラ最強裏ボス",
+   "id": "KCec9RtBjw0",
+   "views_1204": 121092,
+   "sec": 10,
+   "first4s_text": [
+    "マインクラフト 最強裏ボス",
+    "*倒された 大量のプレイヤー達*"
+   ],
+   "first4s_speech": "",
+   "voice": "声なし",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトで最強の裏ボスと戦う動画。",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-14 17:30",
+   "title": "マイクラの謎仕様4選",
+   "id": "WnFy2Ii4zEQ",
+   "views_1204": 224753,
+   "sec": 34,
+   "first4s_text": [
+    "よくよく考えたら おかしい謎仕様",
+    "このロジック 説明できる?",
+    "アイアンゴーレム"
+   ],
+   "first4s_speech": "",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトのよくよく考えたらおかしな仕様をいくつか紹介している動画。",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-15 11:30",
+   "title": "昔プレイしていた人ならわかる",
+   "id": "Q8L5oqojytA",
+   "views_1204": 582743,
+   "sec": 14,
+   "first4s_text": [
+    "昔プレイしていた人ならわかる",
+    "懐かしい瞬間",
+    "Wait for it... 🥺",
+    "あなたは",
+    "まだ覚えていますか",
+    "*モブの位置を調整して*"
+   ],
+   "first4s_speech": "あなたはこれをまだ覚えていますか",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "Minecraftの旧公式パッケージイラストの構図を、ゲーム内でキャラクターやモブの配置によって再現した動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-15 17:30",
+   "title": "懐かしいマイクラショート",
+   "id": "eL1Brd5lmKQ",
+   "views_1204": 1105579,
+   "sec": 14,
+   "first4s_text": [
+    "昔の懐かしい",
+    "マイクラショート",
+    "懐かしい",
+    "懐かしすぎる"
+   ],
+   "first4s_speech": "",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "懐かしいマイクラの要素がピクセルアートで紹介されているショート動画。",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-16 16:31",
+   "title": "リアルすぎるMinecraft",
+   "id": "nJfVPLaoJVc",
+   "views_1204": 141586,
+   "sec": 48,
+   "first4s_text": [
+    "30秒で地下ハウス綺麗すぎる",
+    "30秒で",
+    "作る男",
+    "*グラフィック綺麗すぎ*"
+   ],
+   "first4s_speech": "30秒で地下ハウスを作る男",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "30秒で綺麗な地下ハウスを作る動画です。",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-17 17:30",
+   "title": "目の錯覚ドロッパー",
+   "id": "W2KMtpcjR3A",
+   "views_1204": 45389,
+   "sec": 12,
+   "first4s_text": [
+    "目がおかしくなるドロッパー",
+    "目の錯覚",
+    "ドロッパー"
+   ],
+   "first4s_speech": "目の錯覚ドロッパー",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "目が錯覚を起こすような白黒模様で構築されたドロッパーをプレイヤーが落下していく様子。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-18 17:30",
+   "title": "2022年vs2024年 Minecraft",
+   "id": "KU1QXuqhslw",
+   "views_1204": 94023,
+   "sec": 12,
+   "first4s_text": [
+    "どっちが好きだった 2022年vs2014年",
+    "2022",
+    "昔と今を見比べます"
+   ],
+   "first4s_speech": "昔と今を見比べます",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトの2022年と2014年の要素を見比べる動画",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-19 17:30",
+   "title": "合成を使ってネザーに行く",
+   "id": "hI4p-2GAufs",
+   "views_1204": 235364,
+   "sec": 16,
+   "first4s_text": [
+    "黒曜石を使わずネザーに行く方法",
+    "合成を",
+    "地獄への",
+    "開きます"
+   ],
+   "first4s_speech": "彼は合成を使って地獄へのゲートを開きます。",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "黒曜石を使わずにネザーへ行く方法の動画",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-20 17:30",
+   "title": "画素数を限界まで上げると、、",
+   "id": "wf3xjDNeUAg",
+   "views_1204": 1429151,
+   "sec": 18,
+   "first4s_text": [
+    "画素数限界",
+    "どの画素数が好き？",
+    "画素数を",
+    "こうなります"
+   ],
+   "first4s_speech": "画素数を上げていくとこうなります",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトのグラフィックの画素数を段階的に上げていく様子を紹介しているショート動画",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-21 11:30",
+   "title": "画素数を限界まで上げると、、😵",
+   "id": "KxQWj8NlLBc",
+   "views_1204": 1898085,
+   "sec": 18,
+   "first4s_text": [
+    "画素数限界",
+    "どの画素数好き？",
+    "画素数を",
+    "こうなります",
+    "16×16",
+    "256ピクセル"
+   ],
+   "first4s_speech": "画素数を上げていくとこうなります",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "画素数が上がっていくとドット絵の骸骨の解像度が上がっていく様子を見せる動画",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-21 17:30",
+   "title": "2022年VS 2050年　マイクラ",
+   "id": "E1OtszdLQMY",
+   "views_1204": 83032,
+   "sec": 32,
+   "first4s_text": [
+    "どっちが好み？ 2022年vs2050年",
+    "2022",
+    "どちらを",
+    "選ぶ？"
+   ],
+   "first4s_speech": "あなたはどちらを選ぶ？",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトの建築物などが2022年と2050年でどう変化するか比較している。",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-22 12:43",
+   "title": "マイクラのBGMで不思議な気持ちになる瞬間",
+   "id": "ejF-tizW2fc",
+   "views_1204": 1497076,
+   "sec": 16,
+   "first4s_text": [
+    "このBGMを聞くと不思議な気持ちになる",
+    "マイクラの",
+    "how it feels listening to Minecraft music now:",
+    "不思議な",
+    "なる瞬間"
+   ],
+   "first4s_speech": "マイクラのBGMで不思議な気持ちになる瞬間",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マイクラのBGMを聴いて、子供の頃を思い出したり不思議な気持ちになったりする様子を描いた動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-22 17:30",
+   "title": "2022年VS2050年part2",
+   "id": "P3po92g1-TU",
+   "views_1204": 320277,
+   "sec": 15,
+   "first4s_text": [
+    "どっちが好み？",
+    "2022年vs2050年",
+    "2022",
+    "どちらを",
+    "選ぶ？",
+    "2050"
+   ],
+   "first4s_speech": "あなたはどちらを選ぶ？",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "2022年のマインクラフトの仕掛けやグラフィックと、2050年のリアルなマインクラフトの演出を比較する動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-23 10:30",
+   "title": "マルチプレイあるある マイクラ",
+   "id": "tS7Iw6hxDO4",
+   "views_1204": 222880,
+   "sec": 21,
+   "first4s_text": [
+    "友達との初夜",
+    "あなたは経験ある？",
+    "あなたは経験したことありますか？",
+    "*夜は穴にこもる*"
+   ],
+   "first4s_speech": "どっちのあなたは経験したことありますか？",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "友達とマインクラフトで夜を過ごす動画。",
+   "model": "gemini-flash-lite-latest",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-23 17:30",
+   "title": "100万本の矢耐えられる？",
+   "id": "ywKTa-wZu4E",
+   "views_1204": 77917,
+   "sec": 19,
+   "first4s_text": [
+    "ネザライトフル装備 何本まで耐えられる？",
+    "何本の矢まで",
+    "1 000 000",
+    "arrows",
+    "1",
+    "Steve was shot by Arrow",
+    "10"
+   ],
+   "first4s_speech": "彼は何本の矢まで耐えれるでしょう？",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "ネザライトフル装備のプレイヤーが何本の矢に耐えられるかを検証する動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-25 17:30",
+   "title": "五次元を作り出した男",
+   "id": "b-5UM11Jww8",
+   "views_1204": 1202538,
+   "sec": 36,
+   "first4s_text": [
+    "無限に続く世界",
+    "五次元空間を開いた",
+    "ついに",
+    "作り出して"
+   ],
+   "first4s_speech": "彼はついに五次元を作り出してしまいます",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトで5面のポータルを作成し、無限にループする五次元空間に入り込む様子を紹介している。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-26 17:30",
+   "title": "アイテム保持オンとオフの違い",
+   "id": "4pM2YM2-SQ4",
+   "views_1204": 249668,
+   "sec": 35,
+   "first4s_text": [
+    "アイテム保持",
+    "オンとオフの違い",
+    "KeepInventory: Off",
+    "アイテム保持",
+    "オフの",
+    "*水を流して*"
+   ],
+   "first4s_speech": "アイテム保持 オンとオフの違いです",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "マインクラフトにおけるアイテム保持（KeepInventory）設定のオンとオフによる立ち回りの違いを比較紹介する動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-27 19:20",
+   "title": "クリーパーに反応して大きくなる",
+   "id": "kl5Q-pWA4H4",
+   "views_1204": 36345,
+   "sec": 21,
+   "first4s_text": [
+    "クリーパーを見ると変身する番犬",
+    "最強の",
+    "番犬がこちら",
+    "*おぉ、すっご*",
+    "*クリーパーを追い払ってくれ*"
+   ],
+   "first4s_speech": "最強の番犬がこちら",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "クリーパーを倒すために人型に変身した番犬が、最後にはプレイヤーを襲い始める動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-11-28 18:09",
+   "title": "SMPでクソガキを襲う男",
+   "id": "5jXGyWRruiM",
+   "views_1204": 1532236,
+   "sec": 28,
+   "first4s_text": [
+    "SMPでガキ発見 強奪を試みる",
+    "彼は",
+    "クソガキを",
+    "*孤島を見つけた*"
+   ],
+   "first4s_speech": "彼はSMPでクソガキを襲います",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "SMPで透明化して他のプレイヤーを襲撃し、物資を奪ってボートで逃走する様子を収めた動画。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-12-02 18:26",
+   "title": "空中で橋を作る",
+   "id": "jE1cOf7Sz9c",
+   "views_1204": 64317,
+   "sec": 12,
+   "first4s_text": [
+    "空中で真下に",
+    "橋を作る方法",
+    "bridge in minecraft 😭",
+    "空中建築で",
+    "役立つテクニックが",
+    "こちら",
+    "*トラップドアを設置*"
+   ],
+   "first4s_speech": "空中建築で役立つテクニックがこちら",
+   "voice": "合成音声",
+   "countdown": [],
+   "payoff_time": null,
+   "content": "Minecraftの空中建築においてトラップドアを利用して足元にブロックを安全に設置するテクニックを紹介する動画。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-12-03 17:37",
+   "title": "とんでもないミスを犯す 一括破壊MOD",
+   "id": "oMHnug2JIQc",
+   "views_1204": 551704,
+   "sec": 11,
+   "first4s_text": [
+    "時には邪魔になる",
+    "一括破壊MOD",
+    "3秒後",
+    "ミスを",
+    "*原木を敷き詰める*"
+   ],
+   "first4s_speech": "3秒後、とんでもないミスを犯します",
+   "voice": "合成音声",
+   "countdown": [
+    {
+     "text": "3秒後",
+     "time": 0,
+     "kind": "字幕"
+    }
+   ],
+   "payoff_time": 4,
+   "content": "マインクラフトで敷き詰めた原木の床を1つ破壊した際、一括破壊MODが作動して周囲の建築が一瞬で全崩壊してしまう様子。",
+   "model": "gemini-3.5-flash",
+   "answered": true
+  },
+  {
+   "ch": "キョウガク",
+   "jst": "2026-12-04 18:06",
+   "title": "6年間のハードコアが一瞬で終了",
+   "id": "IWoUSHbLXt0",
+   "views_1204": 20373,
+   "sec": 18,
+   "first4s_text": [
+    "一つのミスで終了？！",
+    "4年間のハードコア",
+    "三秒後",
+    "彼のハードコアが終了する瞬間"
+   ],
+   "first4s_speech": "三秒後、彼のハードコアが終了する瞬間",
+   "voice": "合成音声",
+   "countdown": [
+    {
+     "text": "三秒後",
+     "time": 0,
+     "kind": "字幕"
+    },
+    {
+     "text": "三秒後",
+     "time": 0,
+     "kind": "声"
+    }
+   ],
+   "payoff_time": 3,
+   "content": "4年間続けたマイクラのハードコアモードで、フレンドの家に入った瞬間に束縛の呪いが付いたカボチャを被せられ、視界を奪われて詰んでしまう様子。",
+   "model": "gemini-3-flash-preview",
+   "answered": true
+  }
+ ],
+ "kid_check": [
+  {
+   "ch": "キョウガク",
+   "pub": "2026-11-28",
+   "title": "SMPでクソガキを襲う男",
+   "id": "5jXGyWRruiM",
+   "answers": [
+    {
+     "timeline": [
+      "0:00 空から島を見つける",
+      "0:03 孤島に降り立つ",
+      "0:06 クソガキを発見する",
+      "0:08 透明化ポーションを使う",
+      "0:12 メイスで攻撃するが倒しきれない",
+      "0:14 物資を盗んで逃走する",
+      "0:17 泣き叫ぶ子供の声",
+      "0:21 ボートで逃走する"
+     ],
+     "names": [
+      "Thanosi",
+      "Zubas"
+     ],
+     "mace_from_sky": {
+      "value": false,
+      "explanation": "上空から落下して攻撃はしているが、メイス自体はインベントリから手にとって通常の距離から攻撃しており、空からの急降下攻撃ではない。"
+     },
+     "lime_shulker": false,
+     "boat_river": false,
+     "crying": {
+      "value": true,
+      "duration": "0:16 - 0:26"
+     },
+     "face_cam": null,
+     "content": "MinecraftのSMPで孤島にいるプレイヤーを襲い、物資を奪って逃走する様子を描いた動画です。被害を受けたプレイヤーがボートで逃げながら泣き叫ぶ声が響いています。",
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  {
+   "ch": "SMP",
+   "pub": "2026-09-26",
+   "title": "敗戦国ドパガキの末路",
+   "id": "q85WkftXEOA",
+   "answers": [
+    {
+     "timeline": [
+      "0秒から2秒: 中国のガチ勢に憧れたキッズがビルを建てる映像",
+      "2秒から6秒: 板ガラスの設置や破壊をする映像",
+      "6秒から10秒: アイテムを空中に放り投げてトラッキングする映像",
+      "10秒から18秒: エイムの正確さをアピールする字幕とともに、緑のアイテムにカーソルを合わせ続ける映像",
+      "18秒から21秒: 溶岩に落ちて死亡する映像",
+      "21秒から29秒: コウモリを追いかける映像"
+     ],
+     "names": [
+      "ZhangchuMC"
+     ],
+     "mace_from_sky": {
+      "value": false,
+      "description": "空から落ちながらメイスで叩く場面はありません。"
+     },
+     "lime_shulker": false,
+     "boat_river": false,
+     "crying": {
+      "value": true,
+      "description": "0秒から14秒の間に子供の泣き声のような音声が入っています。"
+     },
+     "face_cam": "画面の左上に男性の顔が映る小窓があり、ヘッドホンを着用し驚いたような表情を浮かべています。",
+     "content": "中国のマイクラのガチ勢に憧れたプレイヤーが、超高速の建築や高いエイム力をネタ交じりに披露するショート動画です。最後には溶岩に落ちてしまったり、コウモリを執拗に追いかけたりするユーモラスな展開が描かれています。",
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  {
+   "ch": "SMP",
+   "pub": "2026-10-10",
+   "title": "号泣",
+   "id": "r4XOnbGCTHA",
+   "answers": [
+    {
+     "timeline": [
+      "00:00 - 00:04: プレイヤーが洞窟でチャットに反応し、テレポートする",
+      "00:05 - 00:10: プレイヤーが空から落下し、別のプレイヤーを攻撃する",
+      "00:11 - 00:25: プレイヤーがチャットに絶望し、インベントリを開いてアイテムを整理する",
+      "00:26 - 00:31: プレイヤーが椅子に倒れ込み、休憩する",
+      "00:32 - 00:40: プレイヤーがアイテムを誤って売却し、怒る",
+      "00:41 - 00:54: プレイヤーが休憩の必要性を語る",
+      "00:55 - 01:02: 10分間の休憩中、泣き声が流れる",
+      "01:03 - 01:28: プレイヤーが戻り、再びチャットに反応して怒る"
+     ],
+     "names": [
+      "DrDount",
+      "DrCoconut",
+      "DrDonut"
+     ],
+     "mace_from_sky": "false, メイスではなくネザライトの剣を使用している",
+     "lime_shulker": "false",
+     "boat_river": "false",
+     "crying": "true, 00:55から01:00まで",
+     "face_cam": "ヘッドセットを装着した若い男性",
+     "content": "Minecraftの配信中にチャットのコメントに翻弄され、精神的に追い詰められる様子が映されている。プレイヤーは何度も休憩を挟みながら、ゲーム内の操作ミスや視聴者の反応に苛立ちを隠せない。",
+     "_model": "gemini-3.1-flash-lite"
+    }
+   ]
+  },
+  {
+   "ch": "キョウガク",
+   "pub": "2026-10-16",
+   "title": "クソガキのトラップに引っかかるドクタードーナツ",
+   "id": "O0TPiJKc6Cw",
+   "answers": [
+    {
+     "timeline": [
+      "00:00 罠に引っかかって死にそうになりながらドクター・ドーナツと話す",
+      "00:05 プレイヤーが完璧な円だと主張し、プレイヤーに場所の指示を出す",
+      "00:15 壁の真ん中へ誘導し、目を閉じさせる",
+      "00:27 キッズが準備をして罠を発動、しかし逆に襲撃する",
+      "00:36 キッズが慌てて謝るが、最後の傑作としてトドメを刺そうとする"
+     ],
+     "names": [
+      "ThayTThay",
+      "WesloYT",
+      "Cartmandingo"
+     ],
+     "mace_from_sky": "false. メイスは使用されていません。",
+     "lime_shulker": "false",
+     "boat_river": "false",
+     "crying": "false. 泣き声はありません。",
+     "face_cam": "true. 左上にヘッドホンを装着した男性のゲーム実況中の様子が映っています。",
+     "content": "クソガキたちのトラップに引っかかりつつも、巧妙に仕返しして撃退するマインクラフトの実況動画です。視聴者に臨場感のあるゲームプレイとやり取りを伝えます。",
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  }
+ ],
+ "hardcore_check": [
+  {
+   "ch": "キョウ",
+   "pub": "2026-05-25",
+   "title": "三年間のミスに絶望するドクタードーナツ",
+   "id": "g5iOvU5lduI",
+   "gemini": {
+    "timeline": [
+     "0-4秒 3年かけて作ったマイクラの拠点の家の中から外へ出る",
+     "5-12秒 雪山の景色を見て「なぜ後悔するんだ？最高じゃないか」と話す",
+     "13-20秒 カメラがどんどんズームアウトし、周囲の地形が明らかになる",
+     "21-24秒 拠点が広大な森の中にポツンと小さく見える様子を見て、実況者が顔を覆う"
+    ],
+    "years": "三年間",
+    "face_cam": "あり。ヘッドホンをつけ、白いTシャツを着た若い男性。動画の展開に合わせて表情を変え、最後は顔を覆ってリアクションしている。",
+    "white_castle": "false。白い城ではなく、木造のロッジ風の建物が登場する。",
+    "flight_crash": "false。飛行や衝突、死亡シーンはない。",
+    "death_cause": "拠点が広大なマップのあまりにも辺鄙な場所にポツンと建っていることが判明し、その立地の悪さに絶望して終わる。",
+    "speech": "「3年間作った拠点の位置がゴミだった動画を見る」「POV: You finally made your base and instantly regret the location.」「Why would you regret the location? It looks amazing.」",
+    "content": "3年かけて制作したマイクラの拠点が、実はとんでもない立地だったという動画を実況者が紹介している。カメラが引いていくにつれ、立派な家が広大な自然の中にあまりにも小さく孤立している様子が映し出される。",
+    "_model": "gemini-3-flash-preview"
+   }
+  },
+  {
+   "ch": "キョウ",
+   "pub": "2026-08-15",
+   "title": "三年間のハードコアがたった一つのミスで終了",
+   "id": "3WP3z9aZVcc",
+   "gemini": {
+    "timeline": [
+     "0-2秒: プレイヤーが岩盤の隙間に落ちる",
+     "3-5秒: プレイヤーがパニックになり、岩盤から抜け出そうとする",
+     "6-9秒: プレイヤーが岩盤に埋まり、ゲームオーバーになる"
+    ],
+    "years": "3年間",
+    "face_cam": "あり。眼鏡をかけた男性が驚いた表情をしている",
+    "white_castle": "false",
+    "flight_crash": "false",
+    "death_cause": "岩盤に挟まって身動きが取れなくなり、窒息死した",
+    "speech": "「三年間のハードコア、一瞬のミスで終了」「No! No!」",
+    "content": "3年間プレイし続けたハードコアモードのワールドが、岩盤に挟まったことで終了した。プレイヤーは突然の出来事に驚き、絶望的な表情を見せている。",
+    "_model": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "ch": "キョウ",
+   "pub": "2026-12-04",
+   "title": "6年間のハードコアが一瞬で終了",
+   "id": "IWoUSHbLXt0",
+   "gemini": {
+    "timeline": [
+     "0-2秒: 4年間のハードコアが終了する瞬間というテロップと景色",
+     "2-6秒: フレンドの家に入り視界が黒くなる",
+     "6-12秒: 何があったか確かめようとインベントリを開く",
+     "12-14秒: 呪われたカーブドパンプキンが表示される",
+     "14-17秒: 終わりの音楽が流れ、家の前に立つプレイヤー"
+    ],
+    "years": "4年間",
+    "face_cam": "",
+    "white_castle": "false。小さめの木造の家が映る。",
+    "flight_crash": "false。飛行・衝突死の場面はない。",
+    "death_cause": "呪いのせいでカボチャが頭から外せなくなり、ハードコアが終了した",
+    "speech": "三秒後、彼のハードコアが終了する瞬間",
+    "content": "4年間のハードコアで、フレンドの家に入ったプレイヤーに呪いがかけられる。頭に外せないカボチャを装備させられ、シュールな状況でハードコアが終了する。",
+    "_model": "gemini-3.5-flash-lite"
+   }
+  },
+  {
+   "ch": "SMP",
+   "pub": "2026-03-13",
+   "title": "ハードコア詰んだ",
+   "id": "5XBwm-NU5Sg",
+   "gemini": {
+    "timeline": [
+     "0-3秒: プレイヤーがネザーで黒曜石の枠に火をつけようとするが失敗する",
+     "4-10秒: プレイヤーがインベントリを確認し、パニックになる",
+     "11-20秒: プレイヤーがリログを試みるが、依然としてネザーに閉じ込められている",
+     "21-35秒: プレイヤーが作業台がないことに気づき、絶望する",
+     "36-45秒: プレイヤーがピグリンをスポーンさせようと試みる",
+     "46-55秒: プレイヤーが描画距離を下げてピグリンを探すが、何もスポーンしない",
+     "56-65秒: プレイヤーが金ブロックで足場を作り、上に登ろうとする",
+     "66-75秒: プレイヤーが古代の残骸や鉄ブロックを誤って設置し、笑う",
+     "76-90秒: ホグリンとピグリンがスポーンし、プレイヤーがピグリンと交易を始める",
+     "91-105秒: プレイヤーがピグリンに金ブロックを奪われ、火打ち石を入手する",
+     "106-125秒: プレイヤーが火打ち石を使ってネザーゲートを再点火し、脱出に成功する"
+    ],
+    "years": "",
+    "face_cam": "true, 若い白人男性、ヘッドセットを装着し、青いTシャツを着ている",
+    "white_castle": "false, 白い城は登場しない",
+    "flight_crash": "false, 飛行中の衝突事故はない",
+    "death_cause": "死んでいない。ネザーに閉じ込められたが、最終的に脱出に成功した",
+    "speech": "英語で「なぜ機能しないんだ？」「嘘だろ」「待て待て」「何が起きたんだ？」などと叫んでいる",
+    "content": "ハードコアモードのマイクラでネザーに閉じ込められたプレイヤーが、脱出するために試行錯誤する様子が描かれている。最終的にピグリンとの交易で火打ち石を入手し、ネザーゲートを再点火して生還する。",
+    "_model": "gemini-3.1-flash-lite"
+   }
+  },
+  {
+   "ch": "MCクリップ",
+   "pub": "2026-07-19",
+   "title": "これして来たらそのハードコアワールドはあきらめた方がいい。",
+   "id": "-7xubnTtf80",
+   "gemini": {
+    "timeline": [
+     "0-3秒: アニメ調の黄色いキャラクターが画面に出現",
+     "3-8秒: マイクラのゲーム内で建築中に黒曜石などで妨害される",
+     "8-18秒: 洞窟の採掘中に追い詰められる様子",
+     "18-32秒: 溶岩の上空でエリトラやファイヤーワークロケットを使いながら攻撃をかわし、ゲームプレイが続く"
+    ],
+    "years": "",
+    "face_cam": "黒いTシャツを着た男性の小さな実写映像（ワイプ）が何度か表示される",
+    "white_castle": false,
+    "flight_crash": false,
+    "death_cause": "溶岩地帯の上空での戦闘や妨害が続く",
+    "speech": "「Nice house!」「What's up?」「Why'd you do that?」「You can't escape.」「Busy?」「You can't run.」「Nice skills!」「Done..?」",
+    "content": "マインクラフトのゲーム内で、他のプレイヤー（Verity）による様々な妨害（建築物への干渉や採掘の邪魔）を受けるショート動画です。次々と仕掛けられる妨害や追跡から逃れながらプレイを続ける様子がテンポよく編集されています。",
+    "_model": "gemini-3.5-flash-lite"
+   }
+  },
+  {
+   "ch": "MCクリップ",
+   "pub": "2026-05-31",
+   "title": "またエリトラが壊れたらしいんだけど",
+   "id": "6MPDL7BABAg",
+   "gemini": {
+    "timeline": [
+     "0-3秒: エリトラが壊れたと言いながら空を飛び、地上に近づく",
+     "4-8秒: 地上の島へ着地しようとして落下し、クラッシュする"
+    ],
+    "years": "",
+    "face_cam": false,
+    "white_castle": [
+     "false",
+     "白い城は出ない"
+    ],
+    "flight_crash": [
+     "true",
+     "エリトラで飛んで地上に激突する"
+    ],
+    "death_cause": "エリトラ飛行の着地失敗による落下ダメージ",
+    "speech": "またエリトラが壊れたらしいんだけど",
+    "content": "エリトラが壊れた状態で空を飛び、島への着地に失敗して落下するマイクラの動画。最後は衝撃でクラッシュして終わる。",
+    "_model": "gemini-3.5-flash-lite"
+   }
+  }
+ ]
+}
