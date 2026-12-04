@@ -1,0 +1,1513 @@
+{
+ "note": "Even the Creator felt Fear に合うドクタードーナツの本物の声の候補（2026-12-04）。Gemini の軽いモデルの答え。秒は±1秒ずれることがある。届いた動画で書き起こして確かめるまでは目安",
+ "candidates": {
+  "nkemP-Z9SMc": {
+   "title": "Steve went Herobrine mode",
+   "ch": "DrDonut Reacts",
+   "answers": [
+    {
+     "face_cam": "画面上部に0秒から6秒までずっと映っている",
+     "drdonut_lines": [
+      {
+       "start": 4,
+       "end": 6,
+       "text": "Wow.",
+       "emotion": "驚き",
+       "overlap": false
+      }
+     ],
+     "other_voices": "なし",
+     "reacting_to": "レゴで作られたマインクラフトのスティーブ（目からビームが出て吹き飛ぶシーン）",
+     "scared_moments": [
+      {
+       "time": 4,
+       "what": "目を見開いて口を開け、驚いた表情をしている"
+      }
+     ],
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  "KofO5c38eTg": {
+   "title": "herobrine was watching..",
+   "ch": "DrDonut Reacts",
+   "answers": [
+    {
+     "face_cam": "上部中央、00:00から00:16までずっと映っている",
+     "drdonut_lines": [
+      {
+       "start": 0,
+       "end": 3,
+       "text": "we have bigger fish to fry. Why did I say fush? We have bigger fish to fry.",
+       "emotion": "真剣・焦り・戸惑い",
+       "overlap": false
+      },
+      {
+       "start": 7,
+       "end": 13,
+       "text": "Wait, he's going to turn around, see a little bit of a like half of Herobrine and then log off.",
+       "emotion": "笑い・呆れ・ツッコミ",
+       "overlap": false
+      }
+     ],
+     "other_voices": "なし",
+     "reacting_to": "マイクラの洞窟でクリーパーがプレイヤーをじっと見つめている不気味な瞬間",
+     "scared_moments": [
+      {
+       "time": 7,
+       "what": "目を大きく見開き、急に画面から視線を外して笑みを浮かべる"
+      }
+     ],
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  "-FW3NGc0c1c": {
+   "title": "Bro was getting camped by HEROBRINE...",
+   "ch": "DrDonut Clips",
+   "answers": [
+    {
+     "face_cam": "上部中央、0秒から16秒まで",
+     "drdonut_lines": [
+      {
+       "start": 0,
+       "end": 2,
+       "text": "we have bigger fish to fry",
+       "emotion": "真剣",
+       "overlap": "なし"
+      },
+      {
+       "start": 2,
+       "end": 3,
+       "text": "Why did I say fush?",
+       "emotion": "照れ笑い",
+       "overlap": "なし"
+      },
+      {
+       "start": 3,
+       "end": 4,
+       "text": "We have bigger fish to fry",
+       "emotion": "真剣",
+       "overlap": "なし"
+      },
+      {
+       "start": 7,
+       "end": 13,
+       "text": "Wait. He's gonna turn around, see a little bit of us like half of Herobrine and then log off",
+       "emotion": "面白がり・実況",
+       "overlap": "なし"
+      }
+     ],
+     "other_voices": "なし",
+     "reacting_to": "マイクラの洞窟でプレイヤーの背後に現れたクリーパーと、奥に見える不気味な地形",
+     "scared_moments": [],
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  "f0fv-hS34js": {
+   "title": "The Legendary Herobrine...",
+   "ch": "DrDonut Clips",
+   "answers": [
+    {
+     "face_cam": "上半分、0秒から1分9秒までずっと",
+     "drdonut_lines": [
+      {
+       "start": 11,
+       "end": 14,
+       "text": "Your right is not a myth. I promise you it's not a myth.",
+       "emotion": "真剣・興奮",
+       "overlap": "なし"
+      },
+      {
+       "start": 21,
+       "end": 28,
+       "text": "This is not Herobrine bro. Why is it in the new skin format that is so weird.",
+       "emotion": "笑い・呆れ",
+       "overlap": "なし"
+      },
+      {
+       "start": 57,
+       "end": 65,
+       "text": "Yo, Herobrine would never show his face. No, Herobrine would definitely like just secretly do little things that you'll notice.",
+       "emotion": "解説・冷静",
+       "overlap": "あり"
+      },
+      {
+       "start": 105,
+       "end": 109,
+       "text": "He's not just gonna fly in front of your face and make it this obvious.",
+       "emotion": "呆れ・考察",
+       "overlap": "あり"
+      }
+     ],
+     "other_voices": "マイクラ動画のナレーションとキャラクターのボイス",
+     "reacting_to": "マイクラの金ブロックを使ったヒロブライン召喚の儀式と、その後に出現したヒロブラインの怪奇現象",
+     "scared_moments": [
+      {
+       "time": 20,
+       "what": "目を丸くして息をのむ（*GASP*のタイミング）"
+      },
+      {
+       "time": 30,
+       "what": "口に手を当てて驚いた表情"
+      }
+     ],
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  "WEy1Tj1zH7o": {
+   "title": "this one actually scared him",
+   "ch": "DrDonut Reacts",
+   "answers": [
+    {
+     "face_cam": {
+      "visible": true,
+      "position": "upper part of the screen",
+      "start": 0,
+      "end": 43
+     },
+     "drdonut_lines": [
+      {
+       "start": 21,
+       "end": 26,
+       "text": "I don't I don't I want to watch this. I don't want to watch this anymore. Why am I genuinely getting scared?",
+       "emotion": "scared",
+       "overlap": false
+      },
+      {
+       "start": 41,
+       "end": 42,
+       "text": "That actually scared me.",
+       "emotion": "scared",
+       "overlap": false
+      }
+     ],
+     "other_voices": "A man's voice on the phone/audio narrative: 'Our neighbors have been acting... weird lately' and weird noises/screams in the video.",
+     "reacting_to": "A scary short video showing creepy neighbors outside a house looking through blinds and scaring the camera person.",
+     "scared_moments": [
+      {
+       "time": 5,
+       "what": "DrDonut gasps and widens his eyes in shock."
+      },
+      {
+       "time": 35,
+       "what": "DrDonut yells in fear and covers his mouth."
+      }
+     ],
+     "_model": "gemini-3.5-flash-lite"
+    },
+    {
+     "face_cam": {
+      "where": "top half",
+      "start": "00:00.0",
+      "end": "00:43.0"
+     },
+     "lines": [
+      {
+       "start": "00:20.4",
+       "end": "00:25.8",
+       "text": "I don't I I I I don't wanna watch this. I don't want to watch this anymore. Why am I genuinely getting scared?",
+       "face": "surprised",
+       "other_audio": "spooky music"
+      },
+      {
+       "start": "00:41.0",
+       "end": "00:43.0",
+       "text": "That actually scared me.",
+       "face": "smiling",
+       "other_audio": "spooky music"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": "00:00.0",
+       "end": "00:04.4",
+       "face": "neutral",
+       "other_audio": "creepy ambient music"
+      },
+      {
+       "start": "00:07.0",
+       "end": "00:20.4",
+       "face": "neutral",
+       "other_audio": "spooky music"
+      },
+      {
+       "start": "00:25.8",
+       "end": "00:35.0",
+       "face": "surprised",
+       "other_audio": "spooky music"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": "00:04.6",
+       "what": "eyes wide open"
+      },
+      {
+       "time": "00:35.0",
+       "what": "covering mouth with hand and screaming"
+      },
+      {
+       "time": "00:37.0",
+       "what": "laughing while covering mouth"
+      }
+     ],
+     "reacting_to": "A scary short video about weird neighbors.",
+     "other_voices": "none",
+     "_model": "gemini-3.5-flash-lite"
+    },
+    {
+     "lines": [
+      {
+       "start": 20.5,
+       "end": 22.5,
+       "text": "I don't I I I I don't want to watch this.",
+       "other_audio": "元の動画の人の声"
+      },
+      {
+       "start": 22.5,
+       "end": 23.5,
+       "text": "I don't want to watch this anymore.",
+       "other_audio": "元の動画の人の声"
+      },
+      {
+       "start": 23.5,
+       "end": 25.5,
+       "text": "Why am I genuinely getting scared?",
+       "other_audio": "元の動画の人の声"
+      },
+      {
+       "start": 33.5,
+       "end": 34.5,
+       "text": "I don't",
+       "other_audio": "元の動画の人の声"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 0.0,
+       "end": 4.5,
+       "face": "真剣な表情。口は閉じている"
+      },
+      {
+       "start": 6.5,
+       "end": 20.5,
+       "face": "真剣な表情。口は閉じている"
+      },
+      {
+       "start": 25.5,
+       "end": 33.5,
+       "face": "真剣な表情。口は閉じている"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 4.5,
+       "what": "目を見開く",
+       "voice": "なし"
+      },
+      {
+       "time": 34.5,
+       "what": "口を押さえる",
+       "voice": "なし"
+      },
+      {
+       "time": 36.5,
+       "what": "口を押さえて笑う",
+       "voice": "笑い声"
+      }
+     ],
+     "other_voices": [
+      {
+       "start": 0.5,
+       "end": 3.5,
+       "what": "Our neighbors have been acting... weird lately"
+      },
+      {
+       "start": 29.5,
+       "end": 30.5,
+       "what": "Hello"
+      },
+      {
+       "start": 35.5,
+       "end": 37.5,
+       "what": "叫び声"
+      }
+     ],
+     "_model": "gemini-3.1-flash-lite"
+    },
+    {
+     "lines": [
+      {
+       "start": "00:20",
+       "end": "00:26",
+       "text": "I don't I I I don't want to watch this. I don't want to watch this anymore. Why am I genuinely getting scared?",
+       "other_audio": "元の動画の人の声・曲"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": "00:00",
+       "end": "00:04",
+       "face": "目を見開いて画面を見つめている。口は閉じている"
+      },
+      {
+       "start": "00:06",
+       "end": "00:20",
+       "face": "緊張した表情で画面を見つめている"
+      },
+      {
+       "start": "00:26",
+       "end": "00:33",
+       "face": "顔をこわばらせて画面を見つめている"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": "00:05",
+       "what": "目を丸くしてのけぞる",
+       "voice": "息をのむ音"
+      },
+      {
+       "time": "00:34",
+       "what": "胸に手を当てて驚いた表情をする",
+       "voice": "息をのむ音"
+      },
+      {
+       "time": "00:36",
+       "what": "顔を覆って大笑いする",
+       "voice": "Ahhhh"
+      }
+     ],
+     "other_voices": [
+      {
+       "start": "00:05",
+       "end": "00:08",
+       "what": "女性の叫び声"
+      },
+      {
+       "start": "00:35",
+       "end": "00:43",
+       "what": "女性の甲高い叫び声"
+      }
+     ],
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  "vHmWGSTZ-H0": {
+   "title": "insane jumpscare",
+   "ch": "DrDonut Clips",
+   "answers": [
+    {
+     "face_cam": "画面上部中央、00:00から00:15まで映っている",
+     "drdonut_lines": [
+      {
+       "start": 0.0,
+       "end": 0.7,
+       "text": "Bedrock.",
+       "emotion": "落ち着いている、読み上げ",
+       "overlap": "なし"
+      },
+      {
+       "start": 1.7,
+       "end": 2.5,
+       "text": "Java.",
+       "emotion": "落ち着いている、読み上げ",
+       "overlap": "なし"
+      },
+      {
+       "start": 3.7,
+       "end": 5.2,
+       "text": "Bro, there's like no difference.",
+       "emotion": "平然としている",
+       "overlap": "なし"
+      },
+      {
+       "start": 7.8,
+       "end": 8.7,
+       "text": "Wait, what?",
+       "emotion": "困惑、不審に思う",
+       "overlap": "低い機械音のような不穏な音と重なる"
+      }
+     ],
+     "other_voices": "低い加工された声で「Goo goo gaga」と呟く不気味な声（00:10〜00:11、00:13〜00:15）",
+     "reacting_to": "BedrockとJava版のインベントリ画面比較と思いきや、プレイヤーのAlexキャラクターが奇妙に動き出し、画面手前に巨大化しながらジャンプスケア（飛び出し）してくる映像",
+     "scared_moments": [
+      {
+       "time": 13.9,
+       "what": "Alexが手前に大きく迫り出した瞬間に目を見開いて体をのけぞらせて驚く表情"
+      }
+     ],
+     "_model": "gemini-3.7-flash"
+    }
+   ]
+  },
+  "Uzio2BoQ7uc": {
+   "title": "no way bro is scared",
+   "ch": null,
+   "answers": [
+    {
+     "face_cam": {
+      "where": "top half of the screen",
+      "start": 0.0,
+      "end": 12.0
+     },
+     "lines": [
+      {
+       "start": 5.0,
+       "end": 12.0,
+       "text": "Yo, I'm not even joking. I'm I I know this is like irrational, but I'm actually scared of receipts because of people saying don't touch them.",
+       "face": "talking with a serious expression",
+       "other_audio": "the man in the video speaking"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 0.0,
+       "end": 5.0,
+       "face": "watching with a neutral expression, mouth closed"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 5.0,
+       "what": "nods head while starting to speak"
+      }
+     ],
+     "reacting_to": "A man in a video warning people not to touch receipts at the grocery store.",
+     "other_voices": "0.0-5.0: The man in the video saying 'Stop touching receipts. So I'm dead serious, next time you go to the grocery store and they say you want your receipt, say no. I do not need the receipt.'",
+     "_model": "gemini-3.1-flash-lite"
+    }
+   ]
+  },
+  "vZTHdc97UMs": {
+   "title": "no way bro got scared",
+   "ch": null,
+   "answers": [
+    {
+     "face_cam": {
+      "where": "top center",
+      "start": 0.0,
+      "end": 7.0
+     },
+     "lines": [
+      {
+       "start": 0.0,
+       "end": 1.0,
+       "text": "No way bro got scared",
+       "face": "surprised",
+       "other_audio": "なし"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 1.0,
+       "end": 6.0,
+       "face": "mouth slightly open, watching closely",
+       "mouth": "open"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 6.0,
+       "what": "目を大きく見開き、体を引いて驚く"
+      }
+     ],
+     "reacting_to": "牛乳をコップに注いでいると、突然コップの側面が割れてミルクが漏れ出す動画",
+     "other_voices": "なし",
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  "zb4otFH8vMs": {
+   "title": "yo bro just run",
+   "ch": null,
+   "answers": [
+    {
+     "face_cam": {
+      "where": "upper",
+      "start": 0.0,
+      "end": 11.2
+     },
+     "lines": [
+      {
+       "start": 0.0,
+       "end": 1.1,
+       "text": "is that a baby zombie with a spear?",
+       "face": "Neutral",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 3.0,
+       "end": 4.1,
+       "text": "yo run oh that's its sword",
+       "face": "surprised",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 7.5,
+       "end": 8.0,
+       "text": "run",
+       "face": "laughing",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 9.0,
+       "end": 9.8,
+       "text": "you're going to die",
+       "face": "laughing",
+       "other_audio": "game sound"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 1.1,
+       "end": 3.0,
+       "face": "focused",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 4.1,
+       "end": 7.5,
+       "face": "smiling",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 8.0,
+       "end": 9.0,
+       "face": "laughing",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 9.8,
+       "end": 11.2,
+       "face": "laughing",
+       "other_audio": "game sound"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 4.4,
+       "what": "eyes wide open and mouth open"
+      }
+     ],
+     "reacting_to": "Minecraft gameplay video of a baby zombie fighting a player.",
+     "other_voices": "none",
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  "9MT4b2-cc9k": {
+   "title": "bro just went in the hole..",
+   "ch": null,
+   "answers": [
+    {
+     "face_cam": {
+      "where": "top half of the screen",
+      "start": 0.0,
+      "end": 9.0
+     },
+     "lines": [
+      {
+       "start": 0.0,
+       "end": 0.5,
+       "text": "Um",
+       "face": "smiling",
+       "other_audio": "original video audio"
+      },
+      {
+       "start": 0.5,
+       "end": 1.0,
+       "text": "uh",
+       "face": "smiling",
+       "other_audio": "original video audio"
+      },
+      {
+       "start": 6.0,
+       "end": 8.0,
+       "text": "Not really?",
+       "face": "smiling",
+       "other_audio": "original video audio"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 1.0,
+       "end": 6.0,
+       "face": "smiling, mouth closed"
+      },
+      {
+       "start": 8.0,
+       "end": 9.0,
+       "face": "smiling, mouth closed"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 0.1,
+       "what": "laughs and covers mouth with hand"
+      }
+     ],
+     "reacting_to": "A video of an octopus emerging from a hole in the sand.",
+     "other_voices": "none",
+     "_model": "gemini-3.1-flash-lite"
+    }
+   ]
+  },
+  "-O-xyo-TMjY": {
+   "title": "he's stuck forever",
+   "ch": null,
+   "answers": [
+    {
+     "face_cam": {
+      "where": "top half of the screen",
+      "start": 0.0,
+      "end": 20.0
+     },
+     "lines": [
+      {
+       "start": 0.0,
+       "end": 2.0,
+       "text": "Back in 2022 I put my bed here...",
+       "face": "neutral",
+       "other_audio": "game audio"
+      },
+      {
+       "start": 3.0,
+       "end": 5.0,
+       "text": "Then I realized I trapped myself forever...",
+       "face": "neutral",
+       "other_audio": "game audio"
+      },
+      {
+       "start": 7.0,
+       "end": 9.0,
+       "text": "So today I tried using this escape method:",
+       "face": "neutral",
+       "other_audio": "game audio"
+      },
+      {
+       "start": 13.0,
+       "end": 14.0,
+       "text": "TWICE!",
+       "face": "surprised",
+       "other_audio": "game audio"
+      },
+      {
+       "start": 15.0,
+       "end": 17.0,
+       "text": "HOW DO I ESCAPE?!",
+       "face": "shocked",
+       "other_audio": "game audio"
+      },
+      {
+       "start": 18.0,
+       "end": 20.0,
+       "text": "He's cooked!",
+       "face": "shocked",
+       "other_audio": "game audio"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 2.0,
+       "end": 3.0,
+       "face": "neutral, mouth closed"
+      },
+      {
+       "start": 5.0,
+       "end": 7.0,
+       "face": "neutral, mouth closed"
+      },
+      {
+       "start": 9.0,
+       "end": 13.0,
+       "face": "neutral, mouth closed"
+      },
+      {
+       "start": 14.0,
+       "end": 15.0,
+       "face": "neutral, mouth closed"
+      },
+      {
+       "start": 17.0,
+       "end": 18.0,
+       "face": "neutral, mouth closed"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 15.0,
+       "what": "eyes wide open and mouth agape"
+      },
+      {
+       "time": 18.0,
+       "what": "eyes wide open and mouth agape"
+      }
+     ],
+     "reacting_to": "A Minecraft gameplay video showing a player trapped in the End dimension.",
+     "other_voices": "none",
+     "_model": "gemini-3.1-flash-lite"
+    }
+   ]
+  },
+  "KHPnCUX7H5k": {
+   "title": "why did that kind of scare me?",
+   "ch": null,
+   "answers": [
+    {
+     "face_cam": {
+      "where": "画面の上半分",
+      "start": 0.0,
+      "end": 9.0
+     },
+     "lines": [
+      {
+       "start": 0.0,
+       "end": 0.7,
+       "text": "the house is ALL yours gang",
+       "face": "呆れたような、真剣な表情",
+       "other_audio": "ゲームの音"
+      },
+      {
+       "start": 6.8,
+       "end": 8.0,
+       "text": "Why did that kind of scare me?",
+       "face": "驚きを含んだ困惑の表情",
+       "other_audio": "ゲームの音"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 8.0,
+       "end": 9.0,
+       "face": "画面を見つめている落ち着いた表情、口は閉じている"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 0.7,
+       "what": "ゲーム内でキャラクターが死亡した瞬間、眉を上げて驚いた表情をする"
+      }
+     ],
+     "reacting_to": "マインクラフトでゾンビに襲われて死亡する配信者のショート動画",
+     "other_voices": "なし",
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  "Hahb1Ifv90M": {
+   "title": "who is that",
+   "ch": null,
+   "answers": [
+    {
+     "face_cam": {
+      "where": "top half of the screen",
+      "start": 0.0,
+      "end": 10.0
+     },
+     "lines": [
+      {
+       "start": 6.5,
+       "end": 7.0,
+       "text": "Who is that?",
+       "face": "confused",
+       "other_audio": "original video audio"
+      },
+      {
+       "start": 7.5,
+       "end": 9.5,
+       "text": "Why why you get what are these things you guys are sending?",
+       "face": "confused and annoyed",
+       "other_audio": "original video audio"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 0.0,
+       "end": 6.5,
+       "face": "neutral, mouth closed"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 6.5,
+       "what": "raises eyebrows and looks confused"
+      },
+      {
+       "time": 7.5,
+       "what": "gestures with hand"
+      }
+     ],
+     "reacting_to": "The streamer is reacting to a video showing a group of people walking and then a close-up of a young boy.",
+     "other_voices": "none",
+     "_model": "gemini-3.1-flash-lite"
+    }
+   ]
+  },
+  "bvoCeIexujk": {
+   "title": "we have to to help him escape",
+   "ch": null,
+   "answers": [
+    {
+     "face_cam": {
+      "where": "top half of the screen",
+      "start": 0.0,
+      "end": 39.0
+     },
+     "lines": [
+      {
+       "start": 3.0,
+       "end": 6.0,
+       "text": "That's about to be so dumb. I can already guarantee it.",
+       "face": "smiling and talking",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 7.0,
+       "end": 8.0,
+       "text": "What is it, bro?",
+       "face": "smiling and talking",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 10.0,
+       "end": 11.0,
+       "text": "Wait, he put his pickaxe in the shulker?",
+       "face": "smiling and talking",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 12.0,
+       "end": 13.0,
+       "text": "Okay.",
+       "face": "smiling and talking",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 27.0,
+       "end": 28.0,
+       "text": "Uh.",
+       "face": "confused",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 30.0,
+       "end": 32.0,
+       "text": "No, why would he leave the shulker? No!",
+       "face": "shocked",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 36.0,
+       "end": 38.0,
+       "text": "Somebody, think of how he can escape. We need somebody to help him out.",
+       "face": "distressed",
+       "other_audio": "game sound"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 0.0,
+       "end": 3.0,
+       "face": "neutral, mouth closed"
+      },
+      {
+       "start": 13.0,
+       "end": 27.0,
+       "face": "neutral, mouth closed"
+      },
+      {
+       "start": 28.0,
+       "end": 30.0,
+       "face": "neutral, mouth closed"
+      },
+      {
+       "start": 32.0,
+       "end": 36.0,
+       "face": "neutral, mouth closed"
+      },
+      {
+       "start": 38.0,
+       "end": 39.0,
+       "face": "neutral, mouth closed"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 33.0,
+       "what": "covers his mouth with his hand"
+      }
+     ],
+     "reacting_to": "A Minecraft hardcore world player losing their items and getting stuck in the End.",
+     "other_voices": "none",
+     "_model": "gemini-3.1-flash-lite"
+    },
+    {
+     "lines": [
+      {
+       "start": 30.7,
+       "end": 31.8,
+       "text": "No,",
+       "face": "surprised",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 31.8,
+       "end": 32.7,
+       "text": "why",
+       "face": "surprised",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 32.7,
+       "end": 33.1,
+       "text": "would",
+       "face": "surprised",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 33.1,
+       "end": 33.4,
+       "text": "he",
+       "face": "surprised",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 33.4,
+       "end": 33.9,
+       "text": "leave",
+       "face": "surprised",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 33.9,
+       "end": 34.2,
+       "text": "the",
+       "face": "surprised",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 34.2,
+       "end": 34.3,
+       "text": "shulker?",
+       "face": "surprised",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 34.3,
+       "end": 35.1,
+       "text": "No!",
+       "face": "surprised",
+       "other_audio": "game sound"
+      },
+      {
+       "start": 36.6,
+       "end": 37.1,
+       "text": "think",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 37.1,
+       "end": 37.3,
+       "text": "of",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 37.3,
+       "end": 37.5,
+       "text": "how",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 37.5,
+       "end": 37.7,
+       "text": "we",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 37.7,
+       "end": 37.9,
+       "text": "can",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 37.9,
+       "end": 38.3,
+       "text": "escape.",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 38.3,
+       "end": 38.6,
+       "text": "We",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 38.6,
+       "end": 38.8,
+       "text": "need",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 38.8,
+       "end": 39.1,
+       "text": "somebody",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 39.1,
+       "end": 39.2,
+       "text": "to",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 39.2,
+       "end": 39.4,
+       "text": "help",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 39.4,
+       "end": 39.6,
+       "text": "him",
+       "face": "talking",
+       "other_audio": "sad background music"
+      },
+      {
+       "start": 39.6,
+       "end": 39.9,
+       "text": "out.",
+       "face": "talking",
+       "other_audio": "sad background music"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 35.1,
+       "end": 36.6,
+       "face": "sad, mouth closed"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 33.9,
+       "what": "covering his neck with his right hand and leaning forward"
+      }
+     ],
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  "CqtfKWwhIQ4": {
+   "title": "slowest jumpscare ever",
+   "ch": null,
+   "answers": [
+    {
+     "face_cam": {
+      "where": "画面の上半分",
+      "start": 0.0,
+      "end": 15.6
+     },
+     "lines": [
+      {
+       "start": 0.0,
+       "end": 0.2,
+       "text": "Bedrock",
+       "face": "画面を見つめる",
+       "other_audio": "ゲームの音"
+      },
+      {
+       "start": 0.3,
+       "end": 0.4,
+       "text": "Java",
+       "face": "画面を見つめる",
+       "other_audio": "ゲームの音"
+      },
+      {
+       "start": 0.4,
+       "end": 0.5,
+       "text": "Java",
+       "face": "画面を見つめる",
+       "other_audio": "ゲームの音"
+      },
+      {
+       "start": 0.5,
+       "end": 0.5,
+       "text": "Java",
+       "face": "画面を見つめる",
+       "other_audio": "ゲームの音"
+      },
+      {
+       "start": 0.4,
+       "end": 5.6,
+       "text": "Bro, there's like no difference.",
+       "face": "不審そうな顔",
+       "other_audio": "ゲームの音"
+      },
+      {
+       "start": 8.1,
+       "end": 8.1,
+       "text": "Wait,",
+       "face": "驚き始めた顔",
+       "other_audio": "ゲームの音"
+      },
+      {
+       "start": 8.1,
+       "end": 8.4,
+       "text": "what?",
+       "face": "驚き始めた顔",
+       "other_audio": "ゲームの音"
+      }
+     ],
+     "silent_watching": [
+      {
+       "start": 8.5,
+       "end": 12.8,
+       "face": "驚いた顔で画面を凝視、口はわずかに開いている",
+       "mouth": "閉じているかやや開いている"
+      }
+     ],
+     "big_reactions": [
+      {
+       "time": 12.9,
+       "what": "体ごと後ろにのけぞる"
+      }
+     ],
+     "reacting_to": "マインクラフトのBedrock版とJava版の画面比較動画、徐々にキャラクターが画面いっぱいに拡大するドッキリ映像。",
+     "other_voices": "なし",
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  }
+ },
+ "japan_check": {
+  "SKaHh18wGWs": {
+   "title": "クリエイターでさえ恐怖を感じる",
+   "ch": "タロハカアニメ",
+   "answers": [
+    {
+     "timeline": [
+      "00:00 - 岩盤の大穴でダイヤモンドを掘り当てて、トラップドアを使って取ろうとするが、1マスの穴から出られなくなる。",
+      "00:06 - 閉じ込められて「終わった」「ここで一生暮らすんだ…」と絶望するプレイヤー。",
+      "00:08 - えなさんが上から現れ、ブロックを置いて助けてくれる。",
+      "00:16 - 助けてもらったプレイヤーが外に出る。",
+      "00:19 - プレイヤーの姿がスキンを変えたノッチになり、助けてくれた親切な人に感謝する。",
+      "00:23 - 「あの人（えなさん）が助けてくれたんだ」と話すノッチに対し、プレイヤーが「コータローお前…あの人バンされたチーターだぞ」と告げる。",
+      "00:26 - 驚愕するノッチと、不敵な笑みを浮かべるプレイヤーのスキン。",
+      "00:27 - ボートに乗ったアバターたちのエンド画面。"
+     ],
+     "texts": [
+      "露天掘りで詰んだ",
+      "ダイヤだ！",
+      "トラップドア使おう",
+      "こうすると",
+      "取れるからね。",
+      "あ、待って",
+      "あれ出られなくねこれ？",
+      "やっちまった。",
+      "終わった！",
+      "ここで一生暮らすんだ…",
+      "どうしたー？",
+      "えなさん",
+      "僕、出られなくなっちゃいました",
+      "出られなくなっちゃった？",
+      "ああ…ありがとうございます！",
+      "はい！ブロックある？",
+      "あります、あります！",
+      "オッケー",
+      "気をつけてね、ここ閉じ込められやすいから",
+      "ありがとうございました！",
+      "いや何してるんだこんなところで",
+      "穴にハマって出られなくなっちゃったんだけど",
+      "親切な人が助けてくれたんだ！",
+      "コータローお前…あの人バンされたチーターだぞ",
+      "BANされた",
+      "チーターと見抜けた人は高評価"
+     ],
+     "same_as": "false",
+     "_model": "gemini-3.5-flash-lite"
+    }
+   ]
+  },
+  "KPhf8UgMnqU": {
+   "title": "岩盤詐欺",
+   "ch": "SMP",
+   "answers": [
+    {
+     "timeline": [
+      "00:00: 通路の穴を降りていく様子とワイプの配信者",
+      "00:01: 通路を走りチェストの横を通る",
+      "00:03: 白い床（羊毛）と岩盤模様のある部屋へテレポートされ、配信者が相手プレイヤーと会話",
+      "00:06: 相手プレイヤーが嘘泣きのジェスチャーをする",
+      "00:10: 配信者がアイテムを渡そうとする",
+      "00:12: インベントリを開いて渡すアイテム（トーテムやスポナーなど）を確認・取り出す",
+      "00:16: アイテム（モブスポナーなど）を相手の足元にドロップする",
+      "00:19: 相手がアイテムを拾う",
+      "00:21: 相手が急に笑い出す",
+      "00:23: 相手が騙したことを明かす",
+      "00:24: 相手が足元の額縁（岩盤の絵）を外して床の仕掛けを見せる",
+      "00:26: 配信者が呆れた表情をする",
+      "00:28: 相手プレイヤーについて通路の穴を降りていく",
+      "00:30: 相手が先導して穴の奥へ進む",
+      "00:31: 突然TNTが爆発し、インベントリ画面が一瞬開く",
+      "00:33: 不死のトーテムが発動し、上空に吹き飛ばされる",
+      "00:35: 空中を落下しながら配信者が頭を抱えて呆れる"
+     ],
+     "texts": [
+      "00:00 - 00:35: 岩盤詐欺にご用心",
+      "00:00 - 00:02: ドクタードーナツの",
+      "00:01 - 00:02: 善意を利用して",
+      "00:02 - 00:03: 詐欺る視聴者",
+      "00:03 - 00:04: 俺を一気に岩盤まで",
+      "00:04 - 00:06: なんでこんな場所に",
+      "00:05 - 00:06: tpさせるん？",
+      "00:06 - 00:07: 岩盤を真正面から見せるため？",
+      "00:07 - 00:08: 泣いちゃうよお前さ",
+      "00:08 - 00:10: 俺の拠点使いやがって；；",
+      "00:10 - 00:12: なんかあげる",
+      "00:11 - 00:13: なんかあげるから",
+      "00:13 - 00:14: おけい",
+      "00:14 - 00:15: あー‥",
+      "00:15 - 00:16: これこれこれ",
+      "00:16 - 00:17: (コレコレ4)",
+      "00:17 - 00:18: いやいや",
+      "00:18 - 00:20: オーマイ‥",
+      "00:20 - 00:21: *ショック*",
+      "00:21 - 00:22: オッホホｗｗｗｗｗｗｗｗｗ",
+      "00:22 - 00:23: うそやろｗｗｗｗｗｗｗｗｗ",
+      "00:23 - 00:24: ドーナツ",
+      "00:24 - 00:25: 騙されたな＾＾",
+      "00:24 - 00:26: *岩盤は偽物*",
+      "00:26 - 00:27: オーマイガー",
+      "00:27 - 00:28: お前‥",
+      "00:28 - 00:29: 来てくれドーナツ",
+      "00:29 - 00:30: プレゼントがある",
+      "00:30 - 00:31: この下に泡ファームあるぞ",
+      "00:31 - 00:32: ここだよ",
+      "00:31 - 00:33: *TNTも起爆*",
+      "00:33 - 00:34: んーまっ♡",
+      "00:34 - 00:35: ありえん"
+     ],
+     "same_as": "false。提示されたシーン（ダイヤ掘り、トラップドア、Steve、Notch、ヒロブライン等）は本動画に含まれず、内容は視聴者による岩盤テクスチャ詐欺およびTNTトラップのドッキリ動画であるため全く異なる。",
+     "_model": "gemini-3.7-flash"
+    }
+   ]
+  },
+  "sAnKbKumKSM": {
+   "title": "絶対に岩盤を見るな",
+   "ch": "SMP",
+   "answers": [
+    {
+     "timeline": [
+      "00:00 - 00:03: 配信者が拠点を歩き、青いスキンのプレイヤーに近づく",
+      "00:03 - 00:06: 青いスキンのプレイヤーが階段を移動しながら挨拶する",
+      "00:06 - 00:09: 青いスキンのプレイヤーが拠点内を移動し、床の岩盤について話す",
+      "00:09 - 00:13: 配信者が青いスキンのプレイヤーに、岩盤が見えていると座標が特定されることを説明する",
+      "00:13 - 00:16: 配信者が床に露出している岩盤のパターンを見下ろして説明を続ける",
+      "00:16 - 00:19: 青いスキンのプレイヤーが「もう詰みだな？」と聞き、配信者がそれに答える"
+     ],
+     "texts": [
+      "00:00 - 00:19: 注意喚起 岩盤は見るな",
+      "00:00 - 00:01: 岩盤に",
+      "00:01 - 00:02: 作ってはいけないのを",
+      "00:02 - 00:03: ドクタードーナツ",
+      "00:03 - 00:04: ヘイ",
+      "00:04 - 00:05: よ..!",
+      "00:05 - 00:05: ヒッ↑",
+      "00:05 - 00:06: よー！",
+      "00:07 - 00:08: 俺の拠点見ろよ",
+      "00:08 - 00:09: 岩盤出てるぞ",
+      "00:09 - 00:10: いや？",
+      "00:10 - 00:11: 皆にお前の座標バレてるぞ",
+      "00:11 - 00:12: は？",
+      "00:13 - 00:13: み、皆にな",
+      "00:13 - 00:14: 岩盤のパターンを数学で",
+      "00:14 - 00:15: 解析する奴がいるんよ",
+      "00:15 - 00:16: そうやって拠点の座標を",
+      "00:17 - 00:18: じゃあもう詰みだな？",
+      "00:18 - 00:19: うゆお前詰んだ"
+     ],
+     "same_as": "false。提示された映像はダイヤ採掘やSteve、ノッチ、ヒロブラインが登場する内容ですが、本動画はマルチプレイ拠点で床の岩盤パターンから座標が特定される危険性についてプレイヤー同士が会話する内容であり、全く異なります。",
+     "_model": "gemini-3.7-flash"
+    }
+   ]
+  },
+  "ACGezwCD2Rw": {
+   "title": "岩盤漏洩",
+   "ch": "SMP",
+   "answers": [
+    {
+     "timeline": [
+      "00:00 - 00:05: 視聴者の拠点内で竹や岩盤を見せてもらいながら移動する",
+      "00:05 - 00:12: 小麦畑やエンチャント部屋を案内される",
+      "00:13 - 00:20: スポナーやチェストの中身を確認する",
+      "00:21 - 00:28: 集めたアイテムについて質問しながら通路を歩く",
+      "00:29 - 00:37: 竹の栽培エリアや畑を見物する",
+      "00:38 - 00:42: チェストが並ぶ通路やトロッコ線路沿いを進む",
+      "00:43 - 00:47: チャットで岩盤等のリークを指摘され、配信者が焦って口元を押さえ画面にモザイクがかかる"
+     ],
+     "texts": [
+      "00:00 - 00:47: やらかした",
+      "00:00 - 00:06: ip: donutsmp.net",
+      "00:00 - 00:02: 視聴者の岩盤をリークしてしまうドクタードーナツ",
+      "00:02 - 00:03: 上見て",
+      "00:03 - 00:04: 竹あるね",
+      "00:04 - 00:05: もう大丈夫",
+      "00:06 - 00:07: 竹これ",
+      "00:07 - 00:09: エンチャント部屋",
+      "00:09 - 00:10: ナイス？",
+      "00:10 - 00:11: お〜エンチャ部屋？",
+      "00:11 - 00:13: okナイス？",
+      "00:13 - 00:15: こっちにスポナーもあるぞ",
+      "00:15 - 00:16: えもっとあるの？",
+      "00:16 - 00:17: わ〜おｗ",
+      "00:17 - 00:18: ナイス！ｗ",
+      "00:18 - 00:20: そこまで多くもないけど",
+      "00:20 - 00:22: いやそれでも結構いいぞお前",
+      "00:22 - 00:23: 普通にいいええやん",
+      "00:23 - 00:25: どうやってこんな集めたん？",
+      "00:25 - 00:26: なんて言うんだ",
+      "00:26 - 00:28: 友達が拠点見つけて",
+      "00:28 - 00:30: そこでこのへんを..",
+      "00:30 - 00:32: くれたんよ",
+      "00:32 - 00:34: この中に入ってるやつは放置して集めた",
+      "00:35 - 00:36: なるほど",
+      "00:36 - 00:37: ナイスだな",
+      "00:37 - 00:37: グッジョブ",
+      "00:37 - 00:38: ありがとね",
+      "00:38 - 00:40: tp承諾してくれてありがとう",
+      "00:40 - 00:42: いえ全然 その方が楽だし",
+      "00:43 - 00:44: yoみんな..",
+      "00:44 - 00:45: あーいえいえ 任せて",
+      "00:45 - 00:47: あー.. これ何点？"
+     ],
+     "same_as": "false。提示された映像（ダイヤ掘り、トラップドアの穴への閉じ込め、SteveやNotchの登場など）の内容とは全く異なり、本作は配信者が視聴者の拠点を探索中に岩盤の配置を映してしまい焦る内容であるため。",
+     "_model": "gemini-flash-latest"
+    }
+   ]
+  },
+  "aqLdSGir3U0": {
+   "title": "岩盤だけは見るな",
+   "ch": "SMP",
+   "answers": [
+    {
+     "timeline": [
+      "00:00 - 00:04: 配信者がMinecraft内の拠点を移動する",
+      "00:05 - 00:10: 画面いっぱいに広がる巨大な自動ファームを見て叫ぶ",
+      "00:11 - 00:16: 拠点内を歩き回りチェスト周辺を見る",
+      "00:17 - 00:20: 床のガラス越しに岩盤を映してしまい、フリーズして口を押さえる",
+      "00:21 - 00:23: チャットの指示に従い岩盤対策リソースパックを探す",
+      "00:24 - 00:26: 「NoBedrock」リソースパックを読み込む",
+      "00:27 - 00:30: ゲーム画面に戻るが、岩盤の凹凸パターンが見えたままで焦る"
+     ],
+     "texts": [
+      "00:00 - 00:30: が、んばん",
+      "00:00 - 00:01: ドーナツSMP",
+      "00:01 - 00:02: 大規模ファームを",
+      "00:02 - 00:03: リークしてしまうドクタードーナツ",
+      "00:03 - 00:04: この拠点",
+      "00:04 - 00:05: 処理しきれないわ",
+      "00:05 - 00:10: *大規模懐苔ファーム*, *biggest farm*",
+      "00:10 - 00:12: yoooo!!",
+      "00:13 - 00:16: INSANE, これやばすぎる",
+      "00:16 - 00:18: オーマイゴッシュ",
+      "00:18 - 00:19: *岩盤リーク*, *BEDROCK LEAK*",
+      "00:19 - 00:21: (全てを悟る)",
+      "00:21 - 00:22: チャット “岩盤対策リソパ入れろ”",
+      "00:22 - 00:23: 俺持ってないんよ",
+      "00:23 - 00:25: おけ見つけた, NoBedrock",
+      "00:25 - 00:27: ふん!w",
+      "00:28 - 00:30: おッ//, *パターン見えたら意味ない*, *PATTERN*"
+     ],
+     "same_as": "false。動画は配信者がマルチサーバーで岩盤のテクスチャを配信上に晒してしまう（シード値特定・拠点特定につながるリーク）トラブルの様子であり、提示されたダイヤ掘りやノッチ、ヒロブラインが登場する内容とは全く異なります。",
+     "_model": "gemini-3.7-flash"
+    }
+   ]
+  },
+  "RgDa--X22NU": {
+   "title": "岩盤",
+   "ch": "SMP",
+   "answers": [
+    {
+     "timeline": [
+      "00:00 - 00:04: 線路上に配置された岩盤の壁の前で待機する",
+      "00:05 - 00:15: 奥のトンネルからGTA5の列車が接近してくる",
+      "00:16 - 00:20: 突進してきた列車が岩盤の壁に衝突して停止し、配信者が驚愕する",
+      "00:21 - 00:24: 配信者のリアクション映像とともに解説が始まる",
+      "00:25 - 00:30: MinecraftのキャラクターがエリトラでGTAの市街地上空を滑空する",
+      "00:31 - 00:40: GTAの線路上にピストンや羊などのMinecraft要素が配置されている様子を映す",
+      "00:41 - 00:52: GTAの道路上にスポーンエッグで大量のクリーパーを出現させ、車を爆破する"
+     ],
+     "texts": [
+      "00:00 - 00:52: GTA5でマインクラフト",
+      "00:00 - 00:02: 岩盤は列車に耐えられる？",
+      "00:01 - 00:04: ATOMS ALIGNED",
+      "00:02 - 00:04: “前回は奇跡が起きた”",
+      "00:04 - 00:07: HAPPEN AGAIN?",
+      "00:05 - 00:08: “でも..また起きるのか？”",
+      "00:08 - 00:10: BEDROCK PT.2",
+      "00:10 - 00:12: あれGTAの列車じゃね？",
+      "00:12 - 00:15: 誰もいないぞ",
+      "00:17 - 00:19: BEDROCK WINS",
+      "00:17 - 00:19: *岩盤の勝利*",
+      "00:20 - 00:21: なんだこれ？",
+      "00:21 - 00:22: *本編開始*",
+      "00:22 - 00:23: 困惑中の",
+      "00:23 - 00:24: ドクタードーナツでも",
+      "00:24 - 00:25: 分かるよう",
+      "00:25 - 00:25: 説明しよう",
+      "00:25 - 00:26: これはただの",
+      "00:26 - 00:27: 合成映像ではない",
+      "00:27 - 00:28: 本物の",
+      "00:28 - 00:29: GTA5とマイクラを",
+      "00:29 - 00:30: 同時に起動して",
+      "00:30 - 00:31: 2つのゲームの",
+      "00:31 - 00:33: 映像や動きを連動させているのだ",
+      "00:33 - 00:34: そしてこれをAIの",
+      "00:34 - 00:35: クロードコードを使って",
+      "00:35 - 00:36: 開発した人物が",
+      "00:36 - 00:38: その技術をユニバーサルモダーとして公開",
+      "00:38 - 00:39: このAIは",
+      "00:39 - 00:40: ゲームの内部構造を解析し",
+      "00:40 - 00:42: MODのプログラミングから",
+      "00:42 - 00:43: 動作確認まで",
+      "00:43 - 00:44: 手伝ってくれる",
+      "00:44 - 00:45: つまり今まで専門知識が",
+      "00:45 - 00:46: 必要だった",
+      "00:46 - 00:47: ゲームの改造が",
+      "00:47 - 00:48: AIへの指示で",
+      "00:48 - 00:49: 実現しやすくなった",
+      "00:49 - 00:50: ゲームの",
+      "00:50 - 00:51: 常識が大きく",
+      "00:51 - 00:52: 変わろうとしています"
+     ],
+     "same_as": "false：提示されたシナリオ（岩盤の大穴でダイヤを掘る、閉じ込められる、ヒロブラインの登場など）の内容は一切含まれておらず、GTA5とMinecraftを連動させた検証およびAIによるMOD開発についての解説動画であるため。",
+     "_model": "gemini-3.8-flash"
+    }
+   ]
+  }
+ },
+ "chosen": {
+  "A": "WEy1Tj1zH7o",
+  "B": "bvoCeIexujk",
+  "spare": [
+   "vZTHdc97UMs",
+   "KHPnCUX7H5k"
+  ]
+ }
+}
