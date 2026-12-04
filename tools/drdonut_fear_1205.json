@@ -2899,5 +2899,143 @@
    "TPuC9Y9SY3c"
   ],
   "B_checked_via_clips_copy": "8leSMuFbRv0"
+ },
+ "measured_from_files_1205": {
+  "note": "12/5 にユーザーから届いた A・B の mp4 で測った値。声は Kim_Vocal_2 で分けた声トラックを faster-whisper large-v3-turbo で書き起こし、境目は20ミリ秒ごとの大きさで決めた。本人の声かは、大きさ・口の動き・話者の埋め込み（Resemblyzer。本人の別の所の声との近さ）で確かめた",
+  "A": {
+   "file": "720x1280 60fps 42.67s。顔カメラは 0〜402px",
+   "donut_lines": [
+    [
+     20.56,
+     22.04,
+     "I don't want to watch this."
+    ],
+    [
+     22.32,
+     23.68,
+     "I don't want to watch this anymore."
+    ],
+    [
+     24.08,
+     25.9,
+     "Why am I genuinely getting scared?"
+    ],
+    [
+     39.5,
+     42.26,
+     "That actually scared me."
+    ]
+   ],
+   "source_voice_not_donut": [
+    [
+     0.0,
+     2.74,
+     "My neighbors are getting very weird lately.",
+     "−44.5dB・近さ0.60"
+    ],
+    [
+     3.46,
+     4.28,
+     "Let's see.",
+     "−48.6dB・0.58"
+    ],
+    [
+     5.42,
+     6.38,
+     "Oh my god.",
+     "−42.5dB・0.60。本人の口は「O」のまま固まっている"
+    ],
+    [
+     8.54,
+     9.4,
+     "Where'd she go?",
+     "−34.9dB・0.51"
+    ],
+    [
+     28.9,
+     30.6,
+     "女の人の叫び声"
+    ],
+    [
+     35.0,
+     39.5,
+     "叫び声"
+    ]
+   ],
+   "faces": {
+    "0.0-1.4": "下を見て少し笑う",
+    "1.5-5.1": "黙って見つめる",
+    "5.15": "目を見開く",
+    "5.4-6.9": "口を「O」に開けて固まる（6.7 まばたき）",
+    "7.2-20.5": "黙って見つめる",
+    "26-32.5": "こわばった顔",
+    "32.6-37": "笑う（33.8〜35.3 胸に手、36.5 手で口を押さえて笑う）"
+   },
+   "strong_model_was_off": "「4.5秒に息をのむ」は5.15秒。「35.3秒に口を押さえて目を見開く」は36.5秒で、笑っている所"
+  },
+  "B": {
+   "file": "720x1280 30fps 39.03s。顔カメラは 0〜444px、445px〜 に青い字幕の箱",
+   "donut_lines": [
+    [
+     36.18,
+     37.52,
+     "Think of how we can escape."
+    ],
+    [
+     37.64,
+     38.76,
+     "We need somebody to help him out."
+    ]
+   ],
+   "speaker_similarity": {
+    "escape": 0.832,
+    "help him out": 0.797,
+    "donut_refs_leave_one_out": [
+     0.541,
+     0.787
+    ]
+   },
+   "lite_model_was": "38.3〜39.8（約0.6秒遅かった）"
+  },
+  "wipe": {
+   "tool": "tools/fear_wipe.py",
+   "segments": [
+    [
+     0.0,
+     4.7,
+     "A",
+     28.35,
+     "こわばった顔 → 4.25秒から少し笑う"
+    ],
+    [
+     4.7,
+     6.1,
+     "B",
+     37.5333,
+     "We need somebody to help him out.（4.81〜5.93）"
+    ],
+    [
+     6.1,
+     26.8,
+     "A",
+     7.65,
+     "声 19.01〜20.49・20.77〜22.13・22.53〜24.35"
+    ],
+    [
+     26.8,
+     27.8333,
+     "A",
+     4.95,
+     "26.95 目を見開く・27.25 口が「O」"
+    ]
+   ],
+   "voice_over_music_at_30pct": {
+    "We need somebody": 12.4,
+    "I don't want to watch this.": 7.7,
+    "anymore": 6.3,
+    "Why am I": 3.7
+   },
+   "why_at_100pct_music_db": -6.8
+  }
  }
 }
