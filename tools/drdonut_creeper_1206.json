@@ -1,0 +1,1650 @@
+{
+ "_about": "クリーパー（Creeper Got Scared）に入れるドーナツの反応探し（12/6 夜）。DrDonut の4チャンネルの全題名（12/6 16時まで）から言葉で選び、軽いモデルで中身を書き出させ、強いモデルで声の主と秒を確かめた。軽いモデルは「同じ動画」「本人の声」を何度も間違えた（yo bro just run・bro, turn around・Bro dipped）",
+ "titles_total": {
+  "DrDonut Clips": 8716,
+  "DrDonut Reacts": 3120,
+  "DrDonut Clips & Reacts": 28,
+  "DrDonut": 717
+ },
+ "light": {
+  "Ny9l4wtey5o": {
+   "title": "how did he turn upside down??",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A first-person Minecraft clip shows a player chopping down a tree. As they look up to reach higher logs, the camera continues to tilt backward until the entire game world is viewed upside down.",
+    "same_as_target": false,
+    "similar": "The camera view turns upside down by looking backwards.",
+    "donut_lines": [
+     {
+      "start": 0.0,
+      "end": 1.2,
+      "words": "Just cutting some trees",
+      "overlap": "none"
+     },
+     {
+      "start": 6.3,
+      "end": 7.5,
+      "words": "Oh wait, um...",
+      "overlap": "none"
+     },
+     {
+      "start": 7.6,
+      "end": 10.5,
+      "words": "How did he just turn around upside down like that?",
+      "overlap": "none"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 0.0,
+      "face": "focused"
+     },
+     {
+      "t": 6.5,
+      "face": "shocked"
+     },
+     {
+      "t": 8.0,
+      "face": "puzzled"
+     }
+    ],
+    "other_voices": "None. Only Minecraft sound effects of wood being chopped.",
+    "duration": 14.0
+   }
+  },
+  "vZTHdc97UMs": {
+   "title": "no way bro got scared",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A first-person perspective of someone pouring milk from a carton into a white mug on a granite kitchen counter.",
+    "same_as_target": false,
+    "similar": "Not similar; this is a real-life video of pouring milk, not a Minecraft clip.",
+    "donut_lines": [
+     {
+      "start": 5.1,
+      "end": 5.8,
+      "words": "Milk.",
+      "overlap": "none"
+     },
+     {
+      "start": 6.1,
+      "end": 6.8,
+      "words": "Oh!",
+      "overlap": "none"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 0.0,
+      "face": "focused"
+     },
+     {
+      "t": 6.2,
+      "face": "shocked"
+     }
+    ],
+    "other_voices": "None.",
+    "duration": 7.0
+   }
+  },
+  "w-us-lEk_Ho": {
+   "title": "eye contact",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A person with dreadlocks walks into a room and turns around to reveal they are wearing a large, doll-like mask with a blank expression.",
+    "same_as_target": false,
+    "similar": "Not similar; it is a real-life video with a mask reveal rather than a Minecraft clip.",
+    "donut_lines": [
+     {
+      "start": 6.5,
+      "end": 7.3,
+      "words": "You...",
+      "overlap": "music"
+     },
+     {
+      "start": 7.4,
+      "end": 8.0,
+      "words": "What?",
+      "overlap": "music"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 0.0,
+      "face": "neutral"
+     },
+     {
+      "t": 4.5,
+      "face": "shocked"
+     },
+     {
+      "t": 6.5,
+      "face": "confused"
+     }
+    ],
+    "other_voices": "A rhythmic R&B song plays throughout the clip.",
+    "duration": 8.0
+   }
+  },
+  "ojM7BqXIVrI": {
+   "title": "run bro",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A night-time video filmed at the Rochester Institute of Technology showing a tall, slender, ghostly figure standing in the woods near a walkway while a howling sound plays.",
+    "same_as_target": false,
+    "similar": "None. This is a real-life spooky video reaction, not a Minecraft clip.",
+    "donut_lines": [
+     {
+      "start": 0,
+      "end": 2,
+      "words": "8 foot tall person in the woods",
+      "overlap": "none"
+     },
+     {
+      "start": 5,
+      "end": 6,
+      "words": "What?",
+      "overlap": "none"
+     },
+     {
+      "start": 8,
+      "end": 10,
+      "words": "Oh! Oh! Oh!",
+      "overlap": "none"
+     },
+     {
+      "start": 10,
+      "end": 12,
+      "words": "That's not real.",
+      "overlap": "none"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 0,
+      "face": "neutral"
+     },
+     {
+      "t": 5,
+      "face": "confused"
+     },
+     {
+      "t": 8,
+      "face": "shocked"
+     },
+     {
+      "t": 11,
+      "face": "skeptical"
+     }
+    ],
+    "other_voices": "A howling sound effect plays in the background of the reacted clip starting around 0:02.",
+    "duration": 16
+   }
+  },
+  "zb4otFH8vMs": {
+   "title": "yo bro just run",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A first-person Minecraft player observes a baby zombie before looking up at the sky until the camera flips upside down, revealing a creeper standing directly behind them. The creeper appears startled, freezes for a moment, and then quickly runs away.",
+    "same_as_target": true,
+    "similar": "It is the exact clip described, featuring the camera flip and the scared creeper.",
+    "donut_lines": [
+     {
+      "start": 0.0,
+      "end": 2.0,
+      "words": "Is that a baby zombie with a spear?",
+      "overlap": "none"
+     },
+     {
+      "start": 2.0,
+      "end": 4.5,
+      "words": "Yo run, oh that's a sword.",
+      "overlap": "none"
+     },
+     {
+      "start": 7.0,
+      "end": 8.0,
+      "words": "Run!",
+      "overlap": "music"
+     },
+     {
+      "start": 8.0,
+      "end": 10.0,
+      "words": "You're gonna die!",
+      "overlap": "music"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 0.0,
+      "face": "smiling"
+     },
+     {
+      "t": 4.5,
+      "face": "eyes wide"
+     },
+     {
+      "t": 6.0,
+      "face": "laughing"
+     },
+     {
+      "t": 8.5,
+      "face": "shocked"
+     }
+    ],
+    "other_voices": "High-pitched meme music (resembling SpongeBob music) plays starting from the moment the camera flips upside down.",
+    "duration": 11.0
+   }
+  },
+  "mxdnSBTOQeg": {
+   "title": "bro, turn around 😭",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "The reacted clip shows a Minecraft player in a nether-themed PvP arena building a small stone structure while a motivational voiceover plays. The player then turns around to see another player standing right behind them.",
+    "same_as_target": false,
+    "similar": "Not similar; it features a PvP arena interaction rather than a creeper or an upside-down camera trick.",
+    "donut_lines": [
+     {
+      "start": 6.2,
+      "end": 9.0,
+      "words": "Bro, turn around, this is the boost I've been looking for.",
+      "overlap": "music"
+     },
+     {
+      "start": 9.2,
+      "end": 11.0,
+      "words": "Yo! What are you...",
+      "overlap": "music"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 6.5,
+      "face": "smiling"
+     },
+     {
+      "t": 9.5,
+      "face": "eyes wide"
+     },
+     {
+      "t": 10.5,
+      "face": "shocked"
+     }
+    ],
+    "other_voices": "A motivational voiceover from the reacted clip speaks from 0:00 to 0:06, saying: 'With all belief, passion and determination, you've got this. I hope that this gives you the boost you're looking for.'",
+    "duration": 11.43
+   }
+  },
+  "wJ1zIdmwKfg": {
+   "title": "walked right into the creeper..",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A Minecraft player repeatedly strikes a creeper with a sword in a rocky environment until the creeper explodes, resulting in the player's death.",
+    "same_as_target": false,
+    "similar": "The clip features a creeper, but it does not involve the player looking upside down or the creeper running away in fear.",
+    "donut_lines": [
+     {
+      "start": 5.1,
+      "end": 6.0,
+      "words": "Are you dumb?",
+      "overlap": "none"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 0.5,
+      "face": "smiling"
+     },
+     {
+      "t": 4.2,
+      "face": "shocked"
+     },
+     {
+      "t": 5.2,
+      "face": "annoyed"
+     }
+    ],
+    "other_voices": "A female voice from the reacted clip can be heard saying 'I'm good' at 0:01 and 'Okay' at 0:03.",
+    "duration": 6.0
+   }
+  },
+  "VpG_2EiVTp0": {
+   "title": "why creepers scared of cats",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "0s: Cat walks in village. 2s: Tall cat mob appears. 4s: Mob splits creeper. 6s: Explosion creates crater. 10s: Player finds and wears creeper head. 17s: Mob attacks and kills player.",
+    "creeper": "3s: Approaches cat mob. 5s: Split in half and explodes. 10s: Head dropped. 15s: Player wears head.",
+    "speech": [
+     {
+      "start": 0,
+      "end": 2,
+      "speaker": "clip voice",
+      "words": "why creepers are scared of cats.."
+     },
+     {
+      "start": 6,
+      "end": 8,
+      "speaker": "streamer",
+      "words": "What the- No!"
+     },
+     {
+      "start": 8,
+      "end": 10,
+      "speaker": "streamer",
+      "words": "Is this a trend?"
+     },
+     {
+      "start": 10,
+      "end": 13,
+      "speaker": "streamer",
+      "words": "Why are cats splitting creepers in half?"
+     },
+     {
+      "start": 15,
+      "end": 17,
+      "speaker": "streamer",
+      "words": "Oh my gosh."
+     },
+     {
+      "start": 17,
+      "end": 18,
+      "speaker": "streamer",
+      "words": "No."
+     },
+     {
+      "start": 18,
+      "end": 22,
+      "speaker": "streamer",
+      "words": "No no no no no wait wait wait wait wait"
+     },
+     {
+      "start": 22,
+      "end": 23,
+      "speaker": "streamer",
+      "words": "What is this bro?"
+     }
+    ],
+    "faces": [
+     {
+      "t": 0,
+      "face": "Neutral/curious"
+     },
+     {
+      "t": 6,
+      "face": "Shocked, mouth open"
+     },
+     {
+      "t": 8,
+      "face": "Confused"
+     },
+     {
+      "t": 16,
+      "face": "Concerned"
+     },
+     {
+      "t": 20,
+      "face": "Panicked"
+     },
+     {
+      "t": 23,
+      "face": "Laughing in disbelief"
+     }
+    ],
+    "music": "0-23s: Tense background music, cat growls, explosion, item pickup, and death sound.",
+    "duration": 23
+   }
+  },
+  "MxqLD6juQkQ": {
+   "title": "ai got scared of creepers",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A news report about an AI that played Minecraft for 141 hours, achieved significant progress like building a blaze farm, but became 'depressed' and cautious after a creeper destroyed its chest and bed.",
+    "same_as_target": false,
+    "similar": "The clip features a creeper interacting with a player (AI), but it lacks the specific 'scared creeper' or 'upside down view' elements from the target clip.",
+    "donut_lines": [
+     {
+      "start": 68,
+      "end": 71,
+      "words": "So AI's can actually play Minecraft now? For real?",
+      "overlap": "other voice"
+     },
+     {
+      "start": 71,
+      "end": 73,
+      "words": "I wanna play Minecraft with like 50 AI's.",
+      "overlap": "none"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 0,
+      "face": "focused"
+     },
+     {
+      "t": 23,
+      "face": "eyes wide"
+     },
+     {
+      "t": 31,
+      "face": "thoughtful"
+     },
+     {
+      "t": 40,
+      "face": "shocked"
+     },
+     {
+      "t": 68,
+      "face": "smiling"
+     }
+    ],
+    "other_voices": "A male narrator provides a news-style commentary throughout the entire video, explaining the AI's actions and emotional state.",
+    "duration": 73
+   }
+  },
+  "SEh6RnQNGck": {
+   "title": "look behind you",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A Minecraft player inside a wooden house looks out a window at a tall, dark, slender figure labeled 'hubbietheman'. The player and an edited-in voiceover of IShowSpeed panic as the figure, identifying itself as 'Ender Dingus', looms outside.",
+    "same_as_target": false,
+    "similar": "The clip features a scary entity appearing outside a window, but it does not involve a creeper, a gun-like item, or the player looking upside down.",
+    "donut_lines": [],
+    "donut_faces": [
+     {
+      "t": 0.0,
+      "face": "focused"
+     },
+     {
+      "t": 3.0,
+      "face": "smiling"
+     },
+     {
+      "t": 5.0,
+      "face": "eyes wide"
+     },
+     {
+      "t": 8.0,
+      "face": "laughing"
+     }
+    ],
+    "other_voices": "The video features a Minecraft player's voice and an IShowSpeed voiceover reacting in panic, as well as a deep, distorted voice identifying itself as 'Ender Dingus'.",
+    "duration": 10.0
+   }
+  },
+  "nDOxg1DTllA": {
+   "title": "look behind you",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A Minecraft character named 'hubbietheman' is inside a wooden house while a tall, dark, shadowy figure with long arms, identified as 'Ender Dingus', appears outside the window. The character reacts with fear as the figure approaches.",
+    "same_as_target": false,
+    "similar": "The clip features a scary entity appearing behind/outside a player's location, but it is not a creeper and does not involve the specific camera movement or items described.",
+    "donut_lines": [
+     {
+      "start": 0.0,
+      "end": 2.2,
+      "words": "This is not good, I think this is the end.",
+      "overlap": "music"
+     },
+     {
+      "start": 2.2,
+      "end": 4.5,
+      "words": "Yeah I think this is the end bro, I think we're dead.",
+      "overlap": "music"
+     },
+     {
+      "start": 6.5,
+      "end": 7.5,
+      "words": "Oh shittings!",
+      "overlap": "music"
+     },
+     {
+      "start": 8.0,
+      "end": 10.0,
+      "words": "He's coming back!",
+      "overlap": "music"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 0.0,
+      "face": "focused"
+     },
+     {
+      "t": 5.0,
+      "face": "eyes wide"
+     },
+     {
+      "t": 8.0,
+      "face": "shocked"
+     }
+    ],
+    "other_voices": "A deep, distorted voice says 'My name is Ender Dingus' between 0:04 and 0:06.",
+    "duration": 10
+   }
+  },
+  "w3h3CIy4Ozs": {
+   "title": "LOOK BEHIND YOU...",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "0-2s: Patrick skin enters house. 2-7s: Spots dark figure outside window. 7-9s: Figure jumpscares. 9-10s: Creeper explodes in streamer's room.",
+    "creeper": "Appears at 0:09 in streamer's room and explodes.",
+    "speech": [
+     {
+      "start": 0,
+      "end": 2,
+      "speaker": "clip voice",
+      "words": "This is not good. I think this is the end."
+     },
+     {
+      "start": 2,
+      "end": 4,
+      "speaker": "clip voice",
+      "words": "Yeah, I think this is the end, bro. I think we're dead."
+     },
+     {
+      "start": 4,
+      "end": 6,
+      "speaker": "clip voice",
+      "words": "My name is Ender Dingus."
+     },
+     {
+      "start": 6,
+      "end": 7,
+      "speaker": "clip voice",
+      "words": "Oh, shittings!"
+     },
+     {
+      "start": 7,
+      "end": 9,
+      "speaker": "clip voice",
+      "words": "He's coming back! AHH!"
+     }
+    ],
+    "faces": [
+     {
+      "t": 0,
+      "face": "Focused"
+     },
+     {
+      "t": 4,
+      "face": "Surprised"
+     },
+     {
+      "t": 7,
+      "face": "Shocked"
+     },
+     {
+      "t": 9,
+      "face": "Terrified"
+     }
+    ],
+    "music": "0-9s: Eerie ambient. 9s: Explosion.",
+    "duration": 10
+   }
+  },
+  "-p_ldiImKmw": {
+   "title": "Bro was behind…",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "DrDonut visits a Minecraft base where a player named Taco_Lord44 leads him into a trap that explodes. DrDonut survives using a Totem of Undying and laughs at another player, NoLimitDash, who was hiding behind glass and failed to kill him.",
+    "same_as_target": false,
+    "similar": "Not similar; involves a player-made trap and a failed assassination attempt rather than a scared creeper.",
+    "donut_lines": [
+     {
+      "start": 0.0,
+      "end": 1.5,
+      "words": "All right, well what is this base?",
+      "overlap": "none"
+     },
+     {
+      "start": 3.5,
+      "end": 4.5,
+      "words": "Okay, okay, nice.",
+      "overlap": "other voice"
+     },
+     {
+      "start": 5.0,
+      "end": 6.5,
+      "words": "All right, nice, nice. Very cool.",
+      "overlap": "other voice"
+     },
+     {
+      "start": 7.5,
+      "end": 8.5,
+      "words": "Yeah, sure.",
+      "overlap": "other voice"
+     },
+     {
+      "start": 13.5,
+      "end": 16.5,
+      "words": "What? Are you serious? You just tried to shoot... you just tried to kill me.",
+      "overlap": "none"
+     },
+     {
+      "start": 17.5,
+      "end": 18.5,
+      "words": "Hello?",
+      "overlap": "none"
+     },
+     {
+      "start": 21.5,
+      "end": 28.0,
+      "words": "You suck, Dash, bro, you suck! You popped one... you popped one of my totems.",
+      "overlap": "none"
+     },
+     {
+      "start": 28.5,
+      "end": 29.5,
+      "words": "Yo, Farex.",
+      "overlap": "none"
+     },
+     {
+      "start": 31.5,
+      "end": 32.5,
+      "words": "Thank you, thank you.",
+      "overlap": "none"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 11.5,
+      "face": "shocked"
+     },
+     {
+      "t": 13.5,
+      "face": "eyes wide"
+     },
+     {
+      "t": 21.5,
+      "face": "laughing hard"
+     },
+     {
+      "t": 28.5,
+      "face": "smiling"
+     }
+    ],
+    "other_voices": "Taco_Lord44 speaks from 0:01 to 0:11, explaining his kelp farm and inviting DrDonut to rate the base. Suspenseful music plays during the trap sequence.",
+    "duration": 32.7
+   }
+  },
+  "98mU6P-oM3I": {
+   "title": "chest plate turn around",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A Minecraft player demonstrates a 'chestplate turnaround' technique, switching between an elytra and a chestplate while flying to maintain momentum and attack an opponent.",
+    "same_as_target": false,
+    "similar": "None",
+    "donut_lines": [
+     {
+      "start": 17.0,
+      "end": 19.0,
+      "words": "Oh, oh, oh, yeah, I know about this.",
+      "overlap": "none"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 0.0,
+      "face": "focused"
+     },
+     {
+      "t": 17.0,
+      "face": "smiling"
+     }
+    ],
+    "other_voices": "A narrator explains the gameplay technique from 0:00 to 0:16.",
+    "duration": 19.0
+   }
+  },
+  "2RQiXrJTmGg": {
+   "title": "neck vacuum",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "A boy shows a 'neck vacuum' trick where he inhales deeply, causing his double chin to disappear and revealing a sharp, defined jawline.",
+    "same_as_target": false,
+    "similar": "Not similar to the Minecraft creeper clip.",
+    "donut_lines": [
+     {
+      "start": 0.0,
+      "end": 1.8,
+      "words": "Wait, I've seen this before.",
+      "overlap": "music"
+     },
+     {
+      "start": 2.5,
+      "end": 3.5,
+      "words": "Wait for it.",
+      "overlap": "music"
+     },
+     {
+      "start": 5.0,
+      "end": 6.0,
+      "words": "Look at that!",
+      "overlap": "music"
+     },
+     {
+      "start": 7.0,
+      "end": 8.0,
+      "words": "That is crazy!",
+      "overlap": "music"
+     }
+    ],
+    "donut_faces": [
+     {
+      "t": 0.0,
+      "face": "neutral"
+     },
+     {
+      "t": 5.0,
+      "face": "eyes wide"
+     },
+     {
+      "t": 7.0,
+      "face": "smiling"
+     }
+    ],
+    "other_voices": "Background music with lyrics plays throughout the video.",
+    "duration": 8
+   }
+  },
+  "nvWvriwhODo": {
+   "title": "this is scary",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "0-7s: Skeleton fires arrows rapidly at player's shield. 7s: Skeleton dies. 8-10s: Player explores cave. 11s: Sudden death screen.",
+    "creeper": "Explodes at 11s, killing the player instantly.",
+    "speech": [
+     {
+      "start": 9,
+      "end": 10,
+      "speaker": "streamer",
+      "words": "Wow, he survived."
+     }
+    ],
+    "faces": [
+     {
+      "t": 0,
+      "face": "Focused"
+     },
+     {
+      "t": 6,
+      "face": "Slight smile"
+     },
+     {
+      "t": 9,
+      "face": "Impressed"
+     },
+     {
+      "t": 11,
+      "face": "Shocked"
+     }
+    ],
+    "music": "0-7s: Rapid arrow impacts. 7s: Skeleton death sound. 11s: Explosion.",
+    "duration": 12
+   }
+  },
+  "CqtfKWwhIQ4": {
+   "title": "slowest jumpscare ever",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "0-2s: Bedrock inventory view. 2-4s: Java inventory view. 5-15s: Alex character model slowly zooms and moves toward screen. 15s: Screen turns pink upon impact.",
+    "creeper": "No creeper appears.",
+    "speech": [
+     {
+      "start": 0,
+      "end": 1,
+      "speaker": "streamer",
+      "words": "Bedrock."
+     },
+     {
+      "start": 2,
+      "end": 3,
+      "speaker": "streamer",
+      "words": "Java."
+     },
+     {
+      "start": 4,
+      "end": 5,
+      "speaker": "streamer",
+      "words": "Bro, there's like no difference."
+     },
+     {
+      "start": 7,
+      "end": 9,
+      "speaker": "streamer",
+      "words": "Wait what?"
+     },
+     {
+      "start": 10,
+      "end": 11,
+      "speaker": "clip voice",
+      "words": "Goo goo ga ga."
+     },
+     {
+      "start": 13,
+      "end": 14,
+      "speaker": "clip voice",
+      "words": "Goo goo ga ga."
+     }
+    ],
+    "faces": [
+     {
+      "t": 0,
+      "face": "Neutral, focused on screen."
+     },
+     {
+      "t": 4,
+      "face": "Skeptical expression."
+     },
+     {
+      "t": 7,
+      "face": "Confused, eyes widening."
+     },
+     {
+      "t": 14,
+      "face": "Shocked, mouth open, leans back quickly."
+     }
+    ],
+    "music": "6-15s: Increasing static and glitch noise. 15s: Loud, sudden impact sound.",
+    "duration": 15
+   }
+  },
+  "E0mPhYA9io8": {
+   "title": "Saved by a Creeper",
+   "model": "gemini-3-flash-preview",
+   "read": "ERR HTTP Error 429: Too Many Requests"
+  },
+  "Wi9iyBb_ydI": {
+   "title": "Bro dipped...",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "0-3s: Streamer talks to player 'Broweck1'. 4-10s: Places and opens shulker box with loot. 11-14s: Player takes items. 15-16s: Creeper falls behind player and explodes.",
+    "creeper": "15s: Drops from ceiling. 16s: Explodes, killing player.",
+    "speech": [
+     {
+      "start": 0,
+      "end": 3,
+      "speaker": "streamer",
+      "words": "Oh hey, hey, hey, um, I have something for you man."
+     },
+     {
+      "start": 4,
+      "end": 4,
+      "speaker": "clip voice",
+      "words": "What?"
+     },
+     {
+      "start": 7,
+      "end": 8,
+      "speaker": "clip voice",
+      "words": "No way!"
+     },
+     {
+      "start": 9,
+      "end": 10,
+      "speaker": "streamer",
+      "words": "Yep, you can have all of it."
+     },
+     {
+      "start": 13,
+      "end": 15,
+      "speaker": "clip voice",
+      "words": "Thank you, man, I gotta go."
+     },
+     {
+      "start": 16,
+      "end": 16,
+      "speaker": "streamer",
+      "words": "Wait, wait, wait!"
+     },
+     {
+      "start": 17,
+      "end": 18,
+      "speaker": "streamer",
+      "words": "No!"
+     }
+    ],
+    "faces": [
+     {
+      "t": 0,
+      "face": "Neutral/Smiling"
+     },
+     {
+      "t": 15,
+      "face": "Shocked, eyes wide"
+     },
+     {
+      "t": 17,
+      "face": "Laughing"
+     }
+    ],
+    "music": "Melodic synth background. Game sounds: shulker box (4s, 11s), creeper explosion (16s).",
+    "duration": 20
+   }
+  },
+  "4idyTUXbViQ": {
+   "title": "mobs that are afraid",
+   "model": "gemini-3-flash-preview",
+   "read": "```json\n{\n  \"clip\": [\n    {\n      \"start\": 0,\n      \"end\": 8,\n      \"action\": \"Vindicator flees Creaking mob.\"\n    },\n    {\n      \"start\": 8,\n      \"end\": 15,\n      \"action\": \"Wolf eats spitting llama.\"\n    },\n    {\n      \"start\": 15,\n      \"end\": 32,\n      \"action\": \"Cats kill tiny baby turtles.\"\n "
+  },
+  "vreo6GURXPU": {
+   "title": "mobs that are afraid",
+   "model": "gemini-3-flash-preview",
+   "read": "```json\n{\n  \"clip\": \"0-10s: Vindicators flee Creaking and Ravagers. Static camera. 10-17s: Wolf flees Llama; Wolf kills Llama after being spat on. Static camera. 17-34s: Cat attacks baby turtles on beach. Panning camera. 34-42s: Axolotl plays dead near Drowned. Underwater camera. 42-47s: Spiders fle"
+  },
+  "gjlraEjLueg": {
+   "title": "MOBS THAT ARE AFRAID...",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "0-2s: Rabbit and turtle. 2-8s: Vindicator flees Creaking. 8-11s: Illagers flee Creaking. 11-20s: Wolf eats spitting llama. 20-34s: Cat kills baby turtle. 34-42s: Axolotl feigns death against Drowned. 42-47s: Armadillo eats spider. 47-57s: Panda hides from thunderstorm.",
+    "creeper": "At 31s, a creeper is visible standing on the beach in the background.",
+    "speech": [
+     {
+      "start": 0,
+      "end": 2,
+      "speaker": "clip voice",
+      "words": "mobs and their fears you might not know"
+     },
+     {
+      "start": 2,
+      "end": 4,
+      "speaker": "clip voice",
+      "words": "first vindicators are afraid of creaking"
+     },
+     {
+      "start": 4,
+      "end": 8,
+      "speaker": "clip voice",
+      "words": "and even though his name was johnny he couldn't fight the fear in his heart"
+     },
+     {
+      "start": 8,
+      "end": 11,
+      "speaker": "clip voice",
+      "words": "which illagers also fear"
+     },
+     {
+      "start": 11,
+      "end": 16,
+      "speaker": "clip voice",
+      "words": "next wolves are afraid of llamas the llama will spit at the wolf first but eventually"
+     },
+     {
+      "start": 16,
+      "end": 17,
+      "speaker": "clip voice",
+      "words": "the wolf will get angry and eat it"
+     },
+     {
+      "start": 17,
+      "end": 20,
+      "speaker": "streamer",
+      "words": "what are these true i feel like this is not true i've never heard of this"
+     },
+     {
+      "start": 20,
+      "end": 25,
+      "speaker": "clip voice",
+      "words": "baby turtles are particularly vulnerable due to their small size and soft shells"
+     },
+     {
+      "start": 25,
+      "end": 29,
+      "speaker": "streamer",
+      "words": "do baby turtles are they that small now oh those look so good"
+     },
+     {
+      "start": 29,
+      "end": 34,
+      "speaker": "clip voice",
+      "words": "even if cats don't consume them they often play with turtles which can lead to fatal injuries"
+     },
+     {
+      "start": 34,
+      "end": 36,
+      "speaker": "clip voice",
+      "words": "axolotls are afraid of drowned"
+     },
+     {
+      "start": 35,
+      "end": 36,
+      "speaker": "streamer",
+      "words": "this game i don't think any of this is true"
+     },
+     {
+      "start": 36,
+      "end": 42,
+      "speaker": "clip voice",
+      "words": "even if they fight back they feign death to increase their chances of returning to their families"
+     },
+     {
+      "start": 42,
+      "end": 46,
+      "speaker": "clip voice",
+      "words": "spiders are afraid of armadillos because in reality armadillos eat them"
+     },
+     {
+      "start": 46,
+      "end": 47,
+      "speaker": "streamer",
+      "words": "what"
+     },
+     {
+      "start": 47,
+      "end": 53,
+      "speaker": "clip voice",
+      "words": "pandas are afraid of thunderstorms they will tremble and cover their eyes with their hands very sad"
+     },
+     {
+      "start": 53,
+      "end": 54,
+      "speaker": "streamer",
+      "words": "oh i think this one's true"
+     },
+     {
+      "start": 54,
+      "end": 57,
+      "speaker": "streamer",
+      "words": "yeah i think this that was the only true one"
+     }
+    ],
+    "faces": [
+     {
+      "t": 0,
+      "face": "smiling"
+     },
+     {
+      "t": 3,
+      "face": "thinking"
+     },
+     {
+      "t": 4,
+      "face": "surprised"
+     },
+     {
+      "t": 5,
+      "face": "shocked"
+     },
+     {
+      "t": 11,
+      "face": "thinking"
+     },
+     {
+      "t": 18,
+      "face": "skeptical"
+     },
+     {
+      "t": 26,
+      "face": "awestruck"
+     },
+     {
+      "t": 35,
+      "face": "skeptical"
+     },
+     {
+      "t": 46,
+      "face": "confused"
+     },
+     {
+      "t": 53,
+      "face": "sympathetic"
+     },
+     {
+      "t": 55,
+      "face": "nodding"
+     }
+    ],
+    "music": "Upbeat background music and Minecraft sound effects throughout.",
+    "duration": 57
+   }
+  },
+  "JDh1KP7x1HE": {
+   "title": "Don't Look UP...",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "0-2s: Player stands by Sniffer egg. 2s: Breaks ceiling block. 3-6s: Anvils fall, rapidly triggering Totems. 7-8s: Player dies.",
+    "creeper": "None.",
+    "speech": [
+     {
+      "start": 0,
+      "end": 1,
+      "speaker": "clip voice",
+      "words": "Are you ready?"
+     },
+     {
+      "start": 1,
+      "end": 2,
+      "speaker": "streamer",
+      "words": "Yeah."
+     }
+    ],
+    "faces": [
+     {
+      "t": 0,
+      "face": "Neutral."
+     },
+     {
+      "t": 3,
+      "face": "Eyes wide, mouth open in shock."
+     },
+     {
+      "t": 7,
+      "face": "Stunned silence."
+     }
+    ],
+    "music": "0-2s: Game ambiance. 3-6s: Rapid anvil clangs and Totem pops. 7s: Death sound.",
+    "duration": 8
+   }
+  },
+  "N4TFQeeNicI": {
+   "title": "thank you creeper",
+   "model": "gemini-3-flash-preview",
+   "read": {
+    "clip": "0:00-0:01: Player mines diamond ore. 0:01-0:02: Creeper approaches player. 0:02-0:03: Creeper explodes near shield. 0:03-0:07: Explosion reveals a hidden dungeon with spawners and chests.",
+    "creeper": "Appears at 0:01 and explodes at 0:02, unintentionally revealing a dungeon for the player.",
+    "speech": [
+     {
+      "start": 0.0,
+      "end": 1.0,
+      "speaker": "streamer",
+      "words": "Thank you creeper"
+     },
+     {
+      "start": 6.0,
+      "end": 7.0,
+      "speaker": "streamer",
+      "words": "Oh that was lucky"
+     }
+    ],
+    "faces": [
+     {
+      "t": 0.0,
+      "face": "focused"
+     },
+     {
+      "t": 2.0,
+      "face": "tense anticipation"
+     },
+     {
+      "t": 6.0,
+      "face": "relieved smile"
+     }
+    ],
+    "music": "0:00-0:03: Minecraft game sounds and explosion. 0:03-0:07: 'Starman' by David Bowie plays during the reveal.",
+    "duration": 7
+   }
+  },
+  "_ZkpSgaR_Ps": {
+   "title": "Do creepers like that?",
+   "model": "gemini-3-flash-preview",
+   "read": "ERR HTTP Error 429: Too Many Requests"
+  }
+ },
+ "strong": {
+  "zb4otFH8vMs": {
+   "model": "gemini-4-hydrogen",
+   "read": {
+    "layout": {
+     "facecam": "Top ~28% of screen height (streamer in grey shirt and black headphones).",
+     "reacted_clip": "Bottom ~65% of screen height (Minecraft gameplay).",
+     "captions": "Centered black horizontal bar (~7% height) between facecam and gameplay with bold white text: 'yo bro just run'."
+    },
+    "clip_timeline": [
+     {
+      "t": "0-1",
+      "what": "Nighttime Minecraft village; player sprints past a sheep, small pond, and a wooden/cobblestone village house. Hotbar shows iron/diamond tools, bread, water bucket, and iron."
+     },
+     {
+      "t": "1-2",
+      "what": "Camera pans right across water and hilly terrain toward another distant village house, then turns back left."
+     },
+     {
+      "t": "2-3",
+      "what": "Player turns toward a hill with hay bales; a baby zombie holding a sword stands near the top, and a skeleton stands to the right."
+     },
+     {
+      "t": "3-4",
+      "what": "The baby zombie rushes and attacks the skeleton on the hill; the skeleton turns red from taking damage."
+     },
+     {
+      "t": "4-5",
+      "what": "The skeleton dies, turning red and bursting into white smoke particles and blue XP orbs."
+     },
+     {
+      "t": "5-11",
+      "what": "Gameplay freezes on the particle cloud and baby zombie by the hay bales while a semi-transparent wide-eyed shocked meme face fades in over the screen."
+     }
+    ],
+    "speech": [
+     {
+      "start": 0.0,
+      "end": 1.9,
+      "speaker": "streamer (mouth moving on facecam)",
+      "words": "Is that a baby zombie with a spear?"
+     },
+     {
+      "start": 2.7,
+      "end": 4.4,
+      "speaker": "streamer (mouth moving on facecam)",
+      "words": "Yo run. Oh, that's its sword."
+     },
+     {
+      "start": 6.0,
+      "end": 6.6,
+      "speaker": "streamer (mouth moving on facecam)",
+      "words": "Ha."
+     },
+     {
+      "start": 7.3,
+      "end": 9.8,
+      "speaker": "clip voice / unknown",
+      "words": "Run! You're gonna die!"
+     }
+    ],
+    "faces": [
+     {
+      "t": 0,
+      "face": "Focused expression, speaking while watching the screen."
+     },
+     {
+      "t": 4,
+      "face": "Shocked expression, mouth drops open, eyebrows raised."
+     },
+     {
+      "t": 6,
+      "face": "Breaks into a laugh and broad smile."
+     },
+     {
+      "t": 8,
+      "face": "Sustained open-mouthed grin, eyes fixed on screen until the end."
+     }
+    ],
+    "music": "0-4.5s: Subtle Minecraft game audio only (no music). 4.5-10.8s: Dramatic ominous synth/horn meme music starts abruptly as the skeleton dies and the screen freezes. 10.8-11s: Music cuts off abruptly with a short sound effect.",
+    "duration": 11
+   }
+  },
+  "mxdnSBTOQeg": {
+   "model": "gemini-4-hydrogen",
+   "read": {
+    "layout": "Top ~33% is the reacting streamer's facecam; middle ~45% is a horizontal YouTube video ('HIVE LIVE 24 HOUR STREAM! pt.2') showing Minecraft gameplay; bottom ~22% is a blurred extension of the clip. No burned-in subtitles, only game UI, chat, scoreboard, and a countdown timer ('12:46:47').",
+    "clip_timeline": [
+     {
+      "t": "0-1",
+      "what": "Player stands on a magma and yellow-black floor in a Minecraft arena; an armored player with a TV-head skin runs right past stone brick pillars."
+     },
+     {
+      "t": "1-3",
+      "what": "Camera pans around stone brick pillars while mining/punching blocks; another player jumps behind a pillar."
+     },
+     {
+      "t": "3-5",
+      "what": "Player steps up onto stone bricks, looking left and right across the lava/magma arena under a blue sky."
+     },
+     {
+      "t": "5-7",
+      "what": "Player walks into a stone brick wall, then turns left toward an open path."
+     },
+     {
+      "t": "7-9",
+      "what": "Player switches to a Diamond Sword (Sharpness I) and faces the iron-armored TV-head player jumping and crouching nearby."
+     },
+     {
+      "t": "9-10",
+      "what": "The TV-head player turns and runs away as the YouTube video overlay appears."
+     },
+     {
+      "t": "10-12",
+      "what": "The iOS Control Center slides in from the right, blurring the screen as the clip briefly restarts."
+     },
+     {
+      "t": "12-13",
+      "what": "The clip remains paused and blurred behind the iOS Control Center."
+     }
+    ],
+    "speech": [
+     {
+      "start": 0.0,
+      "end": 5.9,
+      "speaker": "clip voice",
+      "words": "All with all belief, passion, and determination, you've got this. I hope that this gives you the boost you're looking for."
+     },
+     {
+      "start": 6.4,
+      "end": 9.0,
+      "speaker": "clip voice",
+      "words": "Bro, turn around. This is the boost I've been looking for."
+     },
+     {
+      "start": 9.5,
+      "end": 11.0,
+      "speaker": "clip voice",
+      "words": "Yo! What are you—"
+     },
+     {
+      "start": 11.1,
+      "end": 11.7,
+      "speaker": "clip voice",
+      "words": "All with—"
+     },
+     {
+      "start": 11.8,
+      "end": 12.9,
+      "speaker": "streamer",
+      "words": "Didn't I already see this?"
+     }
+    ],
+    "faces": [
+     {
+      "t": 0,
+      "face": "neutral, focused stare at screen"
+     },
+     {
+      "t": 11,
+      "face": "slight glance down, brows lightly furrowed"
+     },
+     {
+      "t": 12,
+      "face": "deadpan/confused expression while speaking"
+     }
+    ],
+    "music": "0-11.7s: Soft upbeat background instrumental and Minecraft sound effects from the clip; 11.7s: abruptly cuts out when the clip pauses, leaving silence except for the streamer's voice.",
+    "duration": 13
+   }
+  },
+  "Wi9iyBb_ydI": {
+   "model": "gemini-4-hydrogen",
+   "read": {
+    "layout": "Facecam at the top (~33% of height), Minecraft gameplay clip at the bottom (~67% of height). Burned-in caption 'Donut helps a new player ❣️' centered along the dividing line between facecam and gameplay.",
+    "clip_timeline": [
+     {
+      "t": "0-2",
+      "what": "Inside an indoor base with smooth blocks, stairs, wooden signs, and obsidian. Player 'Broweck1' (white troll/skeleton face skin, diamond armor, enchanted pickaxe) stands facing the POV player with a voice icon by their name."
+     },
+     {
+      "t": "3-5",
+      "what": "POV player looks down and places a purple shulker box on the floor. Broweck1 turns toward the shulker box."
+     },
+     {
+      "t": "6-7",
+      "what": "POV player opens the purple shulker box, revealing Totems of Undying, Netherite tools/weapons, armor, and ender pearls."
+     },
+     {
+      "t": "8-10",
+      "what": "Cursor hovers over a Totem of Undying, an enchanted Netherite Sword, and an enchanted Netherite Pickaxe inside the GUI while Broweck1 moves behind it."
+     },
+     {
+      "t": "11-12",
+      "what": "Shulker box closes. Broweck1 punches briefly, then turns back to face the POV player."
+     },
+     {
+      "t": "13-15",
+      "what": "Broweck1 faces the POV player with the voice icon active. POV player selects a Totem of Undying in the hotbar."
+     }
+    ],
+    "speech": [
+     {
+      "start": 0.0,
+      "end": 2.6,
+      "speaker": "streamer",
+      "words": "Oh hey, hey, hey, um I have something for you, man."
+     },
+     {
+      "start": 3.5,
+      "end": 4.1,
+      "speaker": "clip voice",
+      "words": "What?"
+     },
+     {
+      "start": 7.8,
+      "end": 8.6,
+      "speaker": "clip voice",
+      "words": "No way."
+     },
+     {
+      "start": 8.8,
+      "end": 10.3,
+      "speaker": "streamer",
+      "words": "Yep, you can have all of it."
+     },
+     {
+      "start": 12.6,
+      "end": 14.5,
+      "speaker": "clip voice",
+      "words": "Thank you. Man, I gotta go."
+     },
+     {
+      "start": 14.9,
+      "end": 15.4,
+      "speaker": "streamer",
+      "words": "Oh."
+     }
+    ],
+    "faces": [
+     {
+      "t": 1,
+      "face": "Speaking, slight smile"
+     },
+     {
+      "t": 4,
+      "face": "Focused on screen, mouth slightly open"
+     },
+     {
+      "t": 9,
+      "face": "Wide smile while speaking"
+     },
+     {
+      "t": 12,
+      "face": "Smiling"
+     },
+     {
+      "t": 15,
+      "face": "Mildly surprised, mouth open"
+     }
+    ],
+    "music": "Soft, uplifting ambient synth/piano background music plays continuously from 0s to 15s.",
+    "duration": 15.5
+   }
+  },
+  "Ny9l4wtey5o": {
+   "model": "gemini-4-hydrogen",
+   "read": {
+    "layout": {
+     "facecam": "Top ~27% of the screen, showing the streamer in front of a mic.",
+     "reacted_clip": "Bottom ~63% of the screen showing vertical Minecraft gameplay.",
+     "captions": "Centered white banner (~10% height) between facecam and gameplay with black text: 'Just cutting some trees'."
+    },
+    "clip_timeline": [
+     {
+      "t": "0-2",
+      "what": "Player uses an enchanted diamond axe to chop the lower trunk of an oak tree."
+     },
+     {
+      "t": "2-4",
+      "what": "Player looks straight up, chopping higher trunk blocks beneath the tree's leaves."
+     },
+     {
+      "t": "4-6",
+      "what": "Camera tilts past vertical, flipping completely upside down with the sky at the bottom and grass at the top while chopping."
+     },
+     {
+      "t": "6-10",
+      "what": "Camera remains upside down as the last trunk logs fall toward the inverted ground; player keeps swinging the axe."
+     },
+     {
+      "t": "10-13",
+      "what": "Camera flips back right-side up; player looks up at the floating canopy and chops a final block/leaf."
+     }
+    ],
+    "speech": [
+     {
+      "start": 0.2,
+      "end": 1.6,
+      "speaker": "streamer",
+      "words": "Just cutting some trees."
+     },
+     {
+      "start": 5.7,
+      "end": 6.8,
+      "speaker": "streamer",
+      "words": "Oh wait, um"
+     },
+     {
+      "start": 8.0,
+      "end": 10.9,
+      "speaker": "streamer",
+      "words": "how did he just turn around upside down like that?"
+     }
+    ],
+    "faces": [
+     {
+      "t": 1,
+      "face": "Speaking casually while watching screen."
+     },
+     {
+      "t": 4,
+      "face": "Neutral, focused gaze."
+     },
+     {
+      "t": 7,
+      "face": "Slightly surprised with a brief smirk as the camera inverts."
+     },
+     {
+      "t": 10,
+      "face": "Confused expression, eyebrows slightly furrowed while asking a question."
+     }
+    ],
+    "music": "No background music; only Minecraft wood-chopping and block-breaking sound effects throughout, ending with a cow moo around 13s.",
+    "duration": 13.5
+   }
+  },
+  "Ny9l4wtey5o#2": {
+   "model": "gemini-4-hydrogen",
+   "read": {
+    "speech": [
+     {
+      "start": 0.2,
+      "end": 1.6,
+      "speaker": "streamer on facecam (mouth visibly moving)",
+      "words": "Just cutting some trees."
+     },
+     {
+      "start": 3.1,
+      "end": 3.6,
+      "speaker": "streamer on facecam (mouth visibly moving)",
+      "words": "Um..."
+     },
+     {
+      "start": 6.0,
+      "end": 7.5,
+      "speaker": "streamer on facecam (mouth visibly moving)",
+      "words": "Oh wait, um..."
+     },
+     {
+      "start": 8.1,
+      "end": 10.9,
+      "speaker": "streamer on facecam (mouth visibly moving)",
+      "words": "how did he just turn around upside down like that?"
+     }
+    ],
+    "silent_spans": [
+     {
+      "start": 0.0,
+      "end": 0.2
+     },
+     {
+      "start": 1.6,
+      "end": 3.1
+     },
+     {
+      "start": 3.6,
+      "end": 6.0
+     },
+     {
+      "start": 7.5,
+      "end": 8.1
+     },
+     {
+      "start": 10.9,
+      "end": 13.9
+     }
+    ],
+    "flip": {
+     "upside_down_at": 5.8,
+     "turns_back_at": 11.4
+    },
+    "face_events": [
+     {
+      "t": 0.2,
+      "what": "opens mouth while speaking"
+     },
+     {
+      "t": 1.7,
+      "what": "closes mouth with a slight smirk"
+     },
+     {
+      "t": 3.1,
+      "what": "opens mouth slightly to say 'um'"
+     },
+     {
+      "t": 6.0,
+      "what": "opens mouth and slightly raises eyebrows in surprise/confusion"
+     },
+     {
+      "t": 7.5,
+      "what": "slight smile/smirk before continuing to speak"
+     },
+     {
+      "t": 11.0,
+      "what": "closes mouth and stares intently at the screen"
+     }
+    ],
+    "mouth_moving_without_voice": [],
+    "facecam_box": {
+     "top": 0,
+     "bottom": 22,
+     "left": 0,
+     "right": 100,
+     "overlays": "None directly on his face; a white caption banner reading 'Just cutting some trees' spans across the bottom edge of the facecam (~22% to 32% from the top), covering his lower neck/shirt area."
+    },
+    "other_sounds": [
+     {
+      "start": 0.0,
+      "end": 13.8,
+      "sound": "Minecraft wood chopping, block breaking, and item pickup sounds"
+     },
+     {
+      "start": 13.3,
+      "end": 13.8,
+      "sound": "Minecraft cow mooing"
+     }
+    ]
+   }
+  }
+ },
+ "chosen": {
+  "id": "Ny9l4wtey5o",
+  "channel": "DrDonut Reacts",
+  "title": "how did he turn upside down??",
+  "published": "2026-11-17",
+  "sec": 14,
+  "lines": [
+   [
+    "0.2-1.6",
+    "Just cutting some trees."
+   ],
+   [
+    "3.1-3.6",
+    "Um...（2回目の読みだけ）"
+   ],
+   [
+    "5.7/6.0-6.8/7.5",
+    "Oh wait, um..."
+   ],
+   [
+    "8.0/8.1-10.9",
+    "how did he just turn around upside down like that?"
+   ]
+  ],
+  "use": "本人の2.35〜11.00秒を、この動画の0〜8.65秒に（本人の秒＝この動画の秒＋2.35）。小窓は1回も切らない"
+ }
+}
