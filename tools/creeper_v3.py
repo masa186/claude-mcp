@@ -1,7 +1,7 @@
 """Creeper Got Scared の完全版（12/6 夜に直した版）の見本。docs/creeper/final.md
 
     python3 tools/creeper_v3.py <元の動画.mp4> <ナレーションの wav> <作業フォルダ> <出力.mp4> [絵コンテ.jpg]
-        [--wipe ドーナツの小窓.mp4] [--duck 3.35-5.15,5.65-8.55] [--cyan1 3.65-5.15] [--cyan2 5.75-7.20] [--red1 1.95-3.55]
+        [--wipe ドーナツの小窓.mp4] [--duck 4.20-4.85,5.70-6.62] [--cyan1 3.62-5.10] [--cyan2 5.78-7.20] [--red1 1.95-3.55]
 
 12/6 16時の完全版から変えた所（ユーザー：「もう一度スローでとか変じゃね？先出しは？カットは？それでいくん？あとドーナツもいれたい」）
 - スローのくり返しをやめる。赤文字「もう一度スローで」「回れ右」「足がバタバタ」もなくなる
@@ -13,7 +13,8 @@
   - --wipe なし：灰色の箱が小窓の場所（本人の顔と声は入らない）
   - --wipe あり：tools/creeper_wipe.py で作った小窓＋声の mp4 を 325×182 に縮めて重ね、声も入れる。
     --duck の所（この動画の秒）だけ、元の音（曲）を 40% に下げる
-  - 水色の字幕は本人の声の秒。--cyan1・--cyan2 で直す
+  - 水色の字幕・曲を下げる所の初めの値は、12/6 夜に届いた動画で測った秒（「Oh wait」3.64〜・「How did he」5.80〜）。
+    --cyan1・--cyan2・--duck で直せる。--duck はいくつでも書ける
 - 上部タイトルの2行目は「最後の1秒で全員笑う」（最後の1秒に、クリーパーが走って逃げる所が入る）
 - 画面は 720×1280。上部タイトルの帯は 0〜258px。ゲーム画面だけを切り出す
 - ナレーションの声は仮（Open JTalk）。本番は VOICEVOX 四国めたん。字幕の秒は声に合わせて直す
@@ -33,9 +34,9 @@ ap.add_argument('out')
 ap.add_argument('board', nargs='?', default=None)
 ap.add_argument('--wipe', default=None, help='creeper_wipe.py で作った小窓＋声の mp4')
 ap.add_argument('--wipe-gain', type=float, default=1.0, help='小窓の声の大きさ（倍）')
-ap.add_argument('--duck', default='4.30-5.15,5.75-6.60,8.00-8.55', help='曲を40%%に下げる所（この動画の秒）')
-ap.add_argument('--cyan1', default='3.65-5.15')
-ap.add_argument('--cyan2', default='5.75-7.20')
+ap.add_argument('--duck', default='4.20-4.85,5.70-6.62', help='曲を40%%に下げる所（この動画の秒）')
+ap.add_argument('--cyan1', default='3.62-5.10')
+ap.add_argument('--cyan2', default='5.78-7.20')
 ap.add_argument('--red1', default='1.95-3.55')
 o = ap.parse_args()
 SRC, NARR, WORK, OUT, BOARD = o.src, o.narr, o.work, o.out, o.board
@@ -135,9 +136,22 @@ for i, (s, e, text) in enumerate(SUBS):
 for i, (s, e, color, text) in enumerate(TEXTS):
     overlays.append((save('t%02d.png' % i, colored(color, text)), s, e))
 
-# 元の音：ナレーションの所は25%。ドーナツが話す所は、曲が鳴っていれば40%
-duck_expr = '+'.join('between(t,%.2f,%.2f)' % (a, b) for a, b in DUCK) if (o.wipe and DUCK) else '0'
-src_vol = "if(lt(t,%.2f),0.25,if(gt(%s,0),0.4,1))" % (NARR_END, duck_expr)
+# 元の音：ナレーションの所は25%。ドーナツが話す所は40%（曲が止まっている所は、もともと無音）。
+# 切り替えは0.08秒かけて（いきなり変えると、曲がプツッと鳴る）
+RAMP = 0.08
+
+
+def win(a, b):
+    """a〜b で1、前後 RAMP 秒で0へ"""
+    return 'clip((t-%.3f)/%.3f,0,1)*clip((%.3f-t)/%.3f,0,1)' % (a - RAMP, RAMP, b + RAMP, RAMP)
+
+
+narr_w = 'clip((%.3f-t)/%.3f,0,1)' % (NARR_END + RAMP, RAMP)       # 0〜1.95秒で1、そのあと0.08秒で0
+duck_w = '0'
+if o.wipe:
+    for a, b in DUCK:                     # ffmpeg の max は2つずつしか取れないので、重ねていく
+        duck_w = win(a, b) if duck_w == '0' else 'max(%s,%s)' % (duck_w, win(a, b))
+src_vol = '1-max(0.75*%s,0.6*%s)' % (narr_w, duck_w)
 
 fc = ['[0:v]trim=start=%.3f:end=%.3f,setpts=PTS-STARTPTS,crop=1080:%d:0:%d,scale=%d:%d,'
       'crop=%d:%d:%d:0,pad=%d:%d:0:%d:black,fps=30,format=yuv420p,setsar=1[vc]'

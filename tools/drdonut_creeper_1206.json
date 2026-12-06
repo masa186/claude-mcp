@@ -1645,6 +1645,20 @@
     "how did he just turn around upside down like that?"
    ]
   ],
-  "use": "本人の2.35〜11.00秒を、この動画の0〜8.65秒に（本人の秒＝この動画の秒＋2.35）。小窓は1回も切らない"
+  "use": "本人の3.00〜11.65秒を、この動画の0〜8.65秒に（本人の秒＝この動画の秒＋3.00）。小窓は1回も切らない。上の lines は Gemini の読みで、それに合わせた 2.35 の案は、届いた動画で測って直した（measured_1206）",
+  "measured_1206": {
+   "how": "12/6 夜に届いた動画（720×1280・30fps・13.90秒）の声を Kim_Vocal_2 で分け、大きさ（50ミリ秒ごと）と faster-whisper medium の単語の秒で測った",
+   "lines": [
+    ["0.70-1.70", "Just cutting some trees."],
+    ["3.50-4.00", "Um...（小さい）"],
+    ["6.64-6.94", "Oh wait,"],
+    ["7.18-7.60", "um..."],
+    ["8.80-10.80", "How did he just turn around upside down like that?"]
+   ],
+   "vs_gemini": "Gemini の読みより約0.8秒遅かった",
+   "facecam": "上の 0〜400px。401px からは黒い帯に白い字幕（Just cutting some trees）、その下が本人の見ている動画",
+   "watched_clip_upside_down": "本人の見ている動画は、本人の5.9〜11.7秒に逆さま。「Oh wait」はその約0.7秒あと",
+   "in_this_video": "Oh wait 3.64〜3.94・um 4.18〜4.60・How did he 5.80〜7.80。入れる声は本人の 6.56〜7.85・8.72〜11.05秒（この動画の 3.56〜4.85・5.72〜8.05）。それぞれ −19 LUFS"
+  }
  }
 }

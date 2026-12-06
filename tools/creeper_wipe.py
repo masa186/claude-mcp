@@ -8,12 +8,17 @@ docs/creeper/final.md 3-4・6節の手順6
     # 2. 測る：書き起こし（単語ごとの秒）・声の大きさ・顔カメラと字幕の帯の位置
     python3 tools/creeper_wipe.py measure <ny9.mp4> <声.wav> <作業フォルダ>
     # 3. 作る：小窓＋声の mp4（720×402・30fps・8.65秒）と、声だけの wav
-    python3 tools/creeper_wipe.py build <ny9.mp4> <声.wav> <出力.mp4> --offset 2.35 --crop X,Y,W,H --voice 5.70-7.60,7.95-11.00
+    python3 tools/creeper_wipe.py build <ny9.mp4> <声.wav> <出力.mp4> --offset 3.00 --crop 0,0,720,400 --voice 6.56-7.85,8.72-11.05
 
-- 本人の動画の OFFSET〜OFFSET+8.65秒を、この動画の 0〜8.65秒に置く。小窓は1回も切らないので、口と声はもとから合う
-- 顔カメラは本人の動画の上の約22%。その下に白い帯の字幕（Just cutting some trees）があるので、切り出しに入れない
-- 声は「Oh wait, um...」と「how did he just turn around upside down like that?」の2つだけ入れる（--voice は本人の動画の秒）。
-  ほか（Just cutting some trees・小さい Um...）は無音。言っていないことは足さない
+12/6 夜に届いた動画（720×1280・30fps・13.90秒）で測った値
+- 声（声の wav の大きさと書き起こし）：Just cutting some trees.（0.70〜1.70）・小さい Um...（3.50〜4.00）・
+  Oh wait,（6.64〜6.94）um...（7.18〜7.60）・How did he just turn around upside down like that?（8.80〜10.80。書き起こしは 8.88〜10.98）。
+  Gemini の読み（5.7〜・8.0〜）より約0.8秒遅かった
+- 本人の動画の 3.00〜11.65秒を、この動画の 0〜8.65秒に置く（--offset 3.00）。「How did…」は5.80秒（逆さまのクリーパーが映った直後）に始まる。
+  小窓は1回も切らないので、口と声はもとから合う
+- 顔カメラは本人の動画の上の 0〜400px。401px からは黒い帯に白い字幕（Just cutting some trees）なので入れない
+- 声は「Oh wait, um...」と「How did he just turn around upside down like that?」の2つだけ入れる（--voice は本人の動画の秒）。
+  ほか（Just cutting some trees・小さい Um...）は無音。言っていないことは足さない。声ごとに大きさを −19 LUFS にそろえる
 - 出力の小窓は 720×402（恐怖と同じ大きさ）。見本では 325×182 に縮めて、上部タイトルの帯のすぐ下（x0・y258）に置く
 """
 import argparse
@@ -115,8 +120,10 @@ def measure(mp4, voc, work, offset):
 
     # 書き起こし（単語ごとの秒）
     from faster_whisper import WhisperModel
-    model = WhisperModel('small.en', device='cpu', compute_type='int8')
-    segs, _ = model.transcribe(voc, language='en', word_timestamps=True, vad_filter=False)
+    model = WhisperModel('medium', device='cpu', compute_type='int8')   # ここに入っている型（small・medium・large-v3-turbo）
+    import librosa
+    a16, _ = librosa.load(voc, sr=16000, mono=True)   # ファイル名で渡すと、ここの av の版で止まる
+    segs, _ = model.transcribe(a16.astype(np.float32), language='en', word_timestamps=True, vad_filter=False)
     print('書き起こし（本人の秒 → この動画の秒）')
     words = []
     for sg in segs:
@@ -127,14 +134,26 @@ def measure(mp4, voc, work, offset):
         json.dump(words, f, ensure_ascii=False, indent=1)
 
 
-def build(mp4, voc, out, offset, crop, voice):
+def lufs(x):
+    """ffmpeg の ebur128 で、声の大きさ（LUFS）を測る"""
+    import tempfile
+    with tempfile.NamedTemporaryFile(suffix='.wav') as f:
+        sf.write(f.name, np.stack([x, x], 1), SR)
+        r = subprocess.run(['ffmpeg', '-v', 'info', '-i', f.name, '-af', 'ebur128', '-f', 'null', '-'],
+                           capture_output=True, text=True)
+    v = [ln for ln in r.stderr.splitlines() if ln.strip().startswith('I:')]
+    return float(v[-1].split()[1])
+
+
+def build(mp4, voc, out, offset, crop, voice, target):
     w, h, fps, dur = probe(mp4)
     if offset + TOTAL > dur + 0.01:
         sys.exit('本人の動画が足りない：%.2f + %.2f > %.2f' % (offset, TOTAL, dur))
     cx, cy, cw, ch = crop
     wav = out.rsplit('.', 1)[0] + '_voice.wav'
 
-    # 声：本人の秒 a〜b を、この動画の a−offset 秒に置く。ほかは無音
+    # 声：本人の秒 a〜b を、この動画の a−offset 秒に置く。ほかは無音。
+    # 声ごとに大きさを target（LUFS）にそろえる（叫んだ「Oh wait」だけ大きくならないように）
     y = load_mono(voc)
     track = np.zeros(int(round(TOTAL * SR)))
     for a, b in voice:
@@ -142,13 +161,18 @@ def build(mp4, voc, out, offset, crop, voice):
         fi, fo = int(0.02 * SR), int(0.08 * SR)
         part[:fi] *= np.linspace(0, 1, fi)
         part[-fo:] *= np.linspace(1, 0, fo)
+        before = lufs(part)
+        part *= 10 ** ((target - before) / 20)
         i = int(round((a - offset) * SR))
         if i < 0:
             part, i = part[-i:], 0
         part = part[:len(track) - i]
         track[i:i + len(part)] += part
-        print('声 %.2f〜%.2f → この動画 %.2f〜%.2f' % (a, b, a - offset, b - offset))
-    track *= 10 ** (-1 / 20) / max(np.abs(track).max(), 1e-9)   # 一番大きい所を -1dB に
+        print('声 %.2f〜%.2f → この動画 %.2f〜%.2f（%.1f → %.1f LUFS）' % (a, b, a - offset, b - offset, before, target))
+    peak = np.abs(track).max()
+    if peak > 10 ** (-1 / 20):                                   # 割れないように
+        track *= 10 ** (-1 / 20) / peak
+        print('一番大きい所が -1dB をこえたので、全体を下げた')
     sf.write(wav, np.stack([track, track], 1), SR)
 
     vf = ('trim=start=%.4f,setpts=PTS-STARTPTS,fps=%d,trim=end_frame=%d,crop=%d:%d:%d:%d,'
@@ -171,9 +195,10 @@ def main():
     ap.add_argument('mp4')
     ap.add_argument('voc')
     ap.add_argument('out', help='measure：作業フォルダ／build：出力の mp4')
-    ap.add_argument('--offset', type=float, default=2.35, help='本人の秒 − この動画の秒')
+    ap.add_argument('--offset', type=float, default=3.00, help='本人の秒 − この動画の秒')
     ap.add_argument('--crop', default=None, help='顔カメラの切り出し X,Y,W,H（本人の動画のピクセル）')
-    ap.add_argument('--voice', default='5.70-7.60,7.95-11.00', help='入れる声（本人の動画の秒）a-b,a-b')
+    ap.add_argument('--voice', default='6.56-7.85,8.72-11.05', help='入れる声（本人の動画の秒）a-b,a-b')
+    ap.add_argument('--target', type=float, default=-19.0, help='声ごとの大きさ（LUFS）。ナレーションの所は −18.9')
     o = ap.parse_args()
     if o.mode == 'measure':
         measure(o.mp4, o.voc, o.out, o.offset)
@@ -182,11 +207,11 @@ def main():
     if o.crop:
         crop = [int(v) for v in o.crop.split(',')]
     else:
-        ch = int(h * 0.22) // 2 * 2                      # 上の22%
+        ch = int(h * 400 / 1280) // 2 * 2                # 上の 400/1280（届いた動画で測った顔カメラ）
         cw = min(w, int(ch * OW / OH)) // 2 * 2          # 325×182 と同じ形にする
         crop = [(w - cw) // 2, 0, cw, ch]
     voice = [tuple(float(x) for x in seg.split('-')) for seg in o.voice.split(',')]
-    build(o.mp4, o.voc, o.out, o.offset, crop, voice)
+    build(o.mp4, o.voc, o.out, o.offset, crop, voice, o.target)
 
 
 if __name__ == '__main__':
