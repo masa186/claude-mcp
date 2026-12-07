@@ -29,7 +29,7 @@ import sys
 import numpy as np
 import soundfile as sf
 
-TOTAL = 8.65      # この動画の長さ（元の 2.50〜11.15秒）
+TOTAL = 8.65      # この動画の長さ（元の 2.50〜11.15秒）。--total で変えられる（メテオTNT は 12.23。docs/meteor/plan.md 8節）
 FPS = 30
 OW, OH = 720, 402  # 小窓の出力（325×182 と同じ形）
 SR = 48000
@@ -199,7 +199,9 @@ def main():
     ap.add_argument('--crop', default=None, help='顔カメラの切り出し X,Y,W,H（本人の動画のピクセル）')
     ap.add_argument('--voice', default='6.56-7.85,8.72-11.05', help='入れる声（本人の動画の秒）a-b,a-b')
     ap.add_argument('--target', type=float, default=-19.0, help='声ごとの大きさ（LUFS）。ナレーションの所は −18.9')
+    ap.add_argument('--total', type=float, default=TOTAL, help='小窓の長さ（この動画の長さ）。クリーパーは 8.65・メテオは 12.23')
     o = ap.parse_args()
+    globals()['TOTAL'] = o.total
     if o.mode == 'measure':
         measure(o.mp4, o.voc, o.out, o.offset)
         return

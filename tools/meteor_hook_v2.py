@@ -2,7 +2,7 @@
 
     python3 -I tools/meteor_hook_v2.py <元の動画.mp4> <作業フォルダ> <出力.mp4>
         [--start 1.30] [--pre 6.37-7.17] [--narr 声.wav --cuts 0.73,1.25] [--count 5]
-        [--wipe ドーナツ.mp4 --wipe-at 3.0] [--board 絵コンテ.jpg]
+        [--wipe ドーナツ.mp4 --wipe-at 3.0 | --dd 小窓.mp4] [--board 絵コンテ.jpg]
 
 - C（この案）：元の START 秒から最後まで。先出しはしない。頭の 0〜START 秒（外のドア・入口）を切る
   - 1.30 から始めると、0.30秒に TNT が友達の目の前に置かれ、0.45秒に消える
@@ -10,6 +10,9 @@
 - 画面は元の動画の位置のまま（ゲーム画面 y240〜1039）。上の 0〜239 を黒でかくし（元の英語の題が消える）、
   上部タイトル2行（黄・赤）を置く。下の黒（1040〜1279）もそのまま
 - ドーナツの小窓：x0〜325・y240〜420。--wipe の動画の上 720×400 を音なしで置き、「仮」と出す。無ければ灰色の箱
+  - --dd：本番の小窓（DrDonut「bro got hit my meteor」の 4.58〜16.81秒を切らずに。声つき。
+    `tools/creeper_wipe.py build ... --offset 4.58 --crop 0,0,720,400 --voice 10.40-16.80 --total 12.23` で作る）。
+    本人の声が約5.9秒から最後まで入るので、赤の「シーン…」「恐竜もこれで滅んだ」を外し、水色の字幕（本人が言った言葉だけ）を出す（plan.md 6節・8節）
 - 字の大きさと位置は、今までの10本を測った値（plan.md 13-2）
   - 白字幕：字の高さ約56px・中心 y752・0.07秒から（9本とも0.07秒に出ている）
   - 上部タイトル：1行目 黄・字の高さ約47px・中心 y140 ／ 2行目 赤・約58px・中心 y207
@@ -35,6 +38,7 @@ ap.add_argument('--cuts', default='0.73,1.25', help='声の中で、白字幕を
 ap.add_argument('--count', type=int, default=None, help='「N秒後」の N（無ければ、穴に切り替わる秒から決める）')
 ap.add_argument('--wipe', default=None, help='ドーナツの小窓にする動画（見本では仮の顔）')
 ap.add_argument('--wipe-at', type=float, default=3.0)
+ap.add_argument('--dd', default=None, help='本番のドーナツの小窓（720×402・声つき。本人の 4.58秒＝この動画の0秒）')
 ap.add_argument('--board', default=None)
 ap.add_argument('--top1', default='友達の家にTNTを1個置いたら')
 ap.add_argument('--top2', default='最後の2秒で友情崩壊')
@@ -72,13 +76,30 @@ SUBS = [(NA, NA + c1, '%d秒後' % COUNT),
         (NA + c1, NA + c2, 'この家が'),
         (NA + c2, NEND + 0.08, '跡形もなく消えます')]
 # 赤文字（元の秒）。SMP の型：赤は「編集者の声」。見せ場（落ちてくる〜穴に切り替わる）は文字を消す
+DD_OFF = 4.58                  # --dd の小窓：本人の秒 − この動画の秒（先出しなし）
+# 水色（本人の秒・本人が言った言葉の訳だけ）。書き起こしは faster-whisper の medium・large-v3-turbo・small で3回
+CYANS = [(10.50, 11.48, 'なんてこった'),        # Oh my gosh.（落ちて穴に切り替わった直後）
+         (12.04, 12.92, 'オーマイガー'),        # Oh my God.（穴の全体が見える所）
+         (12.96, 13.56, 'うそだろ'),            # Oh, you're kidding.
+         (13.62, 14.64, '冗談だろ、マジで'),     # You're actually kidding me.
+         (15.34, 15.78, '終わった…')]           # I'm dead.（友達の顔）
+# 字幕にしない声：14.62〜15.30（3回とも "I'm gonna lie" と書き起こされ、言葉がはっきりしない）・16.06〜16.70 Oh my God.（赤の答えを優先）
+REDS_DD = [(None, 4.90, '*TNTどこ行った？*'),
+           (5.20, 6.20, '*上から何か来てる*'),
+           (12.54, END, '*これは許してない顔*')]  # この動画の11.24秒〜。「終わった…」のあと。本人は Oh my God と言って口を手でおさえる
 REDS = [(None, 4.90, '*TNTどこ行った？*'),        # 声のすぐあと〜外に出る所。0.45秒に TNT が消えたのを思い出させる
         (5.20, 6.20, '*上から何か来てる*'),       # 空だけの1秒。5.4秒に小さな点
         (7.75, 8.85, '*シーン…*'),               # 7.7秒から最後まで無音
         (8.95, 11.30, '*恐竜もこれで滅んだ*'),    # 穴の全体（たとえる）
         (11.60, END, '*これは許してない顔*')]     # 友達の顔。上部2行目「最後の2秒で友情崩壊」の答え
 
-COL = {'white': (255, 255, 255, 255), 'red': (255, 45, 45, 255), 'yellow': (255, 230, 0, 255), 'black': (0, 0, 0, 255)}
+if o.dd:
+    REDS = REDS_DD
+else:
+    CYANS = []
+
+COL = {'white': (255, 255, 255, 255), 'red': (255, 45, 45, 255), 'yellow': (255, 230, 0, 255), 'black': (0, 0, 0, 255),
+       'cyan': (61, 232, 255, 255)}
 
 
 def font(size):
@@ -112,7 +133,7 @@ def band(im, d):
     s2 = fit(d, o.top2, 62, 660)
     heavy(d, (W // 2, 140), o.top1, s1, COL['yellow'], out=0, thick=2)
     heavy(d, (W // 2, 207), o.top2, s2, COL['red'], out=0, thick=2)
-    if not o.wipe:
+    if not o.wipe and not o.dd:
         x, y, w, h = FACE
         d.rectangle([x, y, x + w - 1, y + h - 1], fill=(90, 90, 90, 255), outline=COL['white'], width=2)
         d.text((x + w // 2, y + h // 2), 'ドーナツの小窓', font=font(30), fill=COL['white'], anchor='mm')
@@ -138,6 +159,12 @@ def red(text):
     return f
 
 
+def cyan(text):
+    def f(im, d):
+        heavy(d, (W // 2, 780), text, fit(d, text, 46, W - 60), COL['cyan'], out=6, thick=1)
+    return f
+
+
 overlays = [(save('band.png', band), 0, DUR)]
 if o.wipe:
     overlays.append((save('tag.png', tag), 0, DUR))
@@ -146,6 +173,8 @@ for i, (s, e, text) in enumerate(SUBS):
 for i, (s, e, text) in enumerate(REDS):
     s = NEND + 0.12 if s is None else new(s)
     overlays.append((save('r%02d.png' % i, red(text)), s, new(e)))
+for i, (s, e, text) in enumerate(CYANS):
+    overlays.append((save('c%02d.png' % i, cyan(text)), s - DD_OFF + PL, e - DD_OFF + PL))
 
 segs = ([(P0, P1)] if o.pre else []) + [(o.start, END)]
 fc, vp, apart = [], [], []
@@ -164,12 +193,23 @@ if o.narr:
     fc.append('[src][na]amix=inputs=2:duration=first:normalize=0[aout]')
 else:
     fc.append('[src]anull[aout]')
+if o.dd:
+    di = len(inputs) // 2
+    inputs += ['-i', o.dd]
+    fc[-1] = fc[-1].replace('[aout]', '[amain]')
+    fc.append('[%d:a]aformat=sample_rates=48000:channel_layouts=stereo,adelay=%d:all=1[dv]' % (di, int(PL * 1000)))
+    fc.append('[amain][dv]amix=inputs=2:duration=first:normalize=0[aout]')
 last = 'vc'
 if o.wipe:
     wi = len(inputs) // 2
     inputs += ['-i', o.wipe]
     x, y, w, h = FACE
     fc.append('[%d:v]trim=start=%.3f,setpts=PTS-STARTPTS,fps=30,crop=720:400:0:0,scale=%d:%d,setsar=1[wp]' % (wi, o.wipe_at, w, h))
+    fc.append("[vc][wp]overlay=%d:%d:eof_action=repeat[vw]" % (x, y))
+    last = 'vw'
+if o.dd:
+    x, y, w, h = FACE
+    fc.append('[%d:v]scale=%d:%d:flags=lanczos,setsar=1,tpad=start_duration=%.3f:start_mode=clone[wp]' % (di, w, h, PL))
     fc.append("[vc][wp]overlay=%d:%d:eof_action=repeat[vw]" % (x, y))
     last = 'vw'
 base = len(inputs) // 2
@@ -194,12 +234,19 @@ for s, e, t in SUBS:
 for p, s, e in overlays:
     if os.path.basename(p).startswith('r'):
         print('  赤 %.2f〜%.2f %s' % (s, e, REDS[int(os.path.basename(p)[1:3])][2]))
+    if os.path.basename(p).startswith('c'):
+        print('  水色 %.2f〜%.2f %s' % (s, e, CYANS[int(os.path.basename(p)[1:3])][2]))
 
 if o.board:
     import numpy as np
     story = [(new(1.60), 'TNTを置く'), (new(1.80), 'TNTが消える'), (new(2.90), '友達が走り回る'), (new(4.60), '外へ'),
              (new(5.70), '空に点'), (new(6.95), '落ちてくる'), (new(7.40), '穴・こっちを見る'), (new(8.40), 'シーン…'),
              (new(9.80), '穴の全体'), (new(12.40), '許してない顔'), (DUR - 0.08, '→ 頭へループ')]
+    if o.dd:
+        story = [(new(1.60), 'TNTを置く'), (new(1.80), 'TNTが消える'), (new(2.90), '友達が走り回る'), (new(4.60), '外へ'),
+                 (new(5.70), '空に点'), (new(6.95), '落ちてくる'), (6.20 + PL, 'なんてこった'), (7.80 + PL, 'オーマイガー'),
+                 (8.60 + PL, 'うそだろ'), (9.50 + PL, '冗談だろ、マジで'), (10.95 + PL, '終わった…'),
+                 (11.80 + PL, '口をおさえる'), (DUR - 0.08, '→ 頭へループ')]
     if o.pre:
         first = [(0.00, '0秒：先出し'), (0.40, '先出し'), (PL + 0.05, '本編へ'), (1.00, '1秒')]
     else:
