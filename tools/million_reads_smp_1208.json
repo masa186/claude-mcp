@@ -1,0 +1,5765 @@
+{
+ "ichRl_cub_U": {
+  "summary": "マイクラ史上最長の20マスジャンプに挑戦した配信者だったが、何者かによるトラップによって失敗させられてしまう。犯人を突き止めた配信者はトラップを破壊して復讐を果たす。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "最長ジャンプ",
+  "first_frame": "マインクラフトで水の上をボートで進む画面と、ワイプにヘッドホンをした男性の顔が映っている。",
+  "first2s_voice": "マインクラフト史上最長のジャンプ記録を更新するドクタードーナツ",
+  "promise": "マイクラ史上最長となる20マスのジャンプに成功する瞬間を見せる。",
+  "first_event_t": 4.0,
+  "first_event": "1回めのジャンプに失敗して水に落ちる。",
+  "main_payoff_t": 33.0,
+  "main_payoff": "地下の回路を破壊して、いたずらを仕掛けた相手を爆破する。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 4.0,
+    "what": "1回目の20マスジャンプ挑戦失敗"
+   },
+   {
+    "t": 14.0,
+    "what": "2回目の20マスジャンプ挑戦で謎の爆発"
+   },
+   {
+    "t": 33.0,
+    "what": "地下のトロッコ爆弾の回路を破壊して仕返し"
+   }
+  ],
+  "dead_time": [
+   [
+    21.0,
+    31.0
+   ]
+  ],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜37.0",
+  "narration_chars": 26,
+  "text_amount": "普通",
+  "music": "緊張感をあおるBGMと、ボートの走行音や爆発音などの効果音がついている。",
+  "rewatch": true,
+  "rewatch_why": "友人のイタズラに対する見事な反撃のオチが面白いから。",
+  "share": true,
+  "share_why": "マルチプレイでのユーモラスなドッキリと仕返しという、カジュアルに楽しめるドラマがあるから。",
+  "why": "ゲームの専門知識がなくても、挑戦から失敗、そしてユーモラスな仕返しという一連の流れが直感的に楽しめるから。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "20マスジャンプ",
+   "views": 12132564,
+   "sec": 38,
+   "at": "2026-04-14T08:00:48Z"
+  }
+ },
+ "EUUVfOuOU1A": {
+  "summary": "配信者がマイクラのサーバー内で何者かに追跡される。追いついてきた相手の正体がサーバーの開発者本人であることが判明する。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "サーバーの開発者とプレイヤーの関係性",
+  "non_player_ok": true,
+  "top_title": "ドーナツSMP／開発者に追われる",
+  "first_frame": "配信者の顔ワイプとマイクラの空の上をエリトラで飛んでいる画面",
+  "first2s_voice": "見えない何かに追われてるのを身抜くドクタードーナツ",
+  "promise": "追っ手が誰なのか、何が目的で追われているのかが分かることを期待させる",
+  "first_event_t": 8.5,
+  "first_event": "後ろからエリトラで追ってくるプレイヤー影が現れる",
+  "main_payoff_t": 52.0,
+  "main_payoff": "倒した相手がサーバーの開発者だったことが分かる",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 22.0,
+    "what": "追っ手が建物の中に侵入してくる"
+   },
+   {
+    "t": 52.0,
+    "what": "開発者のペドロを倒してしまい正体が発覚する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜59.0",
+  "narration_chars": 120,
+  "text_amount": "普通",
+  "music": "緊張感のあるBGMとマイクラの環境音、SE",
+  "rewatch": true,
+  "rewatch_why": "開発者だと気づかずに倒してしまう瞬間を確認したくなるから",
+  "share": true,
+  "share_why": "マルチプレイで開発者を誤って倒してしまうというユーモラスなハプニングだから",
+  "why": "ゲームのシステムや開発者という特殊な関係性を知らなくても、追いかけっこからオチまでの展開がシンプルに楽しめるから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ストーカー",
+   "views": 9994174,
+   "sec": 59,
+   "at": "2026-05-09T06:25:18Z"
+  }
+ },
+ "6ros2NR2Bzc": {
+  "summary": "実況者が自分のサーバーでチートを使っているプレイヤーを見つけ、問い詰める様子を描いた動画です。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "チートだな／震えて眠れや",
+  "first_frame": "マイクラの地下を歩くプレイヤーと、それを画面ワイプで見つめる配信者の姿",
+  "first2s_voice": "ドクタードーナツが自身のサーバーでチータを発見します",
+  "promise": "配信者がチートプレイヤーをどうやって追い詰めるのかを見せる",
+  "first_event_t": 3.0,
+  "first_event": "プレイヤーの不自然な動きを配信者が「100%チートだ」と確信する",
+  "main_payoff_t": 26.0,
+  "main_payoff": "プレイヤーが振り返ってからかうような仕草を見せる",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 26.0,
+    "what": "チートプレイヤーが振り返ってからかう仕草をする"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0秒〜31.0秒",
+  "narration_chars": 120,
+  "text_amount": "多い",
+  "music": "緊張感のあるBGMとリアクションを強調する効果音",
+  "rewatch": true,
+  "rewatch_why": "チートを見つけた時の配信者の反応と相手のコミカルな動きが面白いから",
+  "share": true,
+  "share_why": "チートプレイヤーとのシュールなやり取りが笑えるから",
+  "why": "ゲームのルールを破るプレイヤーと配信者のシュールなやり取りは、マイクラを知らなくても面白いからです。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドーナツSMPの管理者ドクタードーナツがチーター発見",
+   "views": 8228478,
+   "sec": 32,
+   "at": "2025-12-06T10:56:12Z"
+  }
+ },
+ "aGjehKMJgjc": {
+  "summary": "ドクター・ドーナツが、世界一快感を味わえるという一風変わったドロッパーに挑戦するショート動画。奇妙でクセになる動きのダンジョンをクリアしていく。",
+  "kind": "その他",
+  "emotion": "気持ちいい",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ドロッパー変な感じになる／ドクタードーナツ",
+  "first_frame": "プレイヤーが映るワイプと、ピンク色のブロックで作られた幾何学的なドロッパーの内部の視点",
+  "first2s_voice": "世界一快感を／感じるドロッパーに降りるドクタードーナツ",
+  "promise": "世界一快感というドロッパーが一体どんなふうに変な動きをするのか見せてくれるという期待",
+  "first_event_t": 6.8,
+  "first_event": "ドロッパーの中に飛び込み、万華鏡のように景色が次々と変わる落下が始まる",
+  "main_payoff_t": 22.5,
+  "main_payoff": "落下を終えて水流エレベーターで上に上がっていく",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 22.5,
+    "what": "無事にドロッパーを抜けて水流エレベーターに到着する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.3秒〜24.0秒の全編にわたるワイプの表情と声",
+  "narration_chars": 24,
+  "text_amount": "普通",
+  "music": "ゲーム内の落下音や仕掛けの音、プレイヤーのリアクションボイスがメイン",
+  "rewatch": true,
+  "rewatch_why": "カラフルで万華鏡のような独特なドロッパーの動きが視覚的に面白いから",
+  "share": true,
+  "share_why": "一風変わったマインクラフトの仕掛けとして友達にシェアしやすいから",
+  "why": "マインクラフトを遊ばない人でも、映像のユニークな視覚効果とプレイヤーの驚く様子だけで直感的に楽しめるから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツ、ドロッパーに降りるだけで特に深い意味はありません。",
+   "views": 5097727,
+   "sec": 26,
+   "at": "2025-11-29T00:00:00Z"
+  }
+ },
+ "Fid2JmyVIEQ": {
+  "summary": "DreamがDaquavisの「やらせ動画」の動きをノーコマンドで完璧に再現していく様子を配信者が検証・解説する動画です。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "Dream",
+  "needs_context": true,
+  "needs_context_what": "元ネタとなったDaquavisの動画や、Dreamのプレイスタイルに関する知識がないと、何がパロディなのか理解できません。",
+  "non_player_ok": false,
+  "top_title": "ヤラセ動画を／ヤラセなしで再現？",
+  "first_frame": "インベントリを開いたマイクラの画面と、それを見つめる配信者の顔が上下に映っている",
+  "first2s_voice": "Dreamに向けたDaquavisのやらせ動画をDreamは軽々と再現して冷笑します",
+  "promise": "Dreamがどうやってやらせ動画をそのまま再現したのかが見られることを期待させます。",
+  "first_event_t": 5.1,
+  "first_event": "DreamがDaquavisと同じような演出の動きを始める",
+  "main_payoff_t": 25.4,
+  "main_payoff": "Dreamがチートやtickコマンドを使わずに、やらせ動画の奇抜な動きをすべて再現していたことが判明します。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 6.8,
+    "what": "DreamがDaquavisと同じ動きを真似て見せる"
+   },
+   {
+    "t": 16.2,
+    "what": "三人称視点でサクサクとコンボを決める"
+   },
+   {
+    "t": 29.1,
+    "what": "次々と奇抜な再現アクションを披露する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.4秒から配信者の顔や声が入っている",
+  "narration_chars": 165,
+  "text_amount": "普通",
+  "music": "アップテンポなBGMとマイクラの効果音がついている",
+  "rewatch": true,
+  "rewatch_why": "映像のテンポが非常に速いため、細かい再現部分をもう一度じっくり見たくなります。",
+  "share": true,
+  "share_why": "有名プレイヤーの驚異的なテクニックとパロディの面白さが詰まっているからです。",
+  "why": "マイクラの高度な技術や元ネタを知らないと、何がすごいのか理解しにくいため刺さりません。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "冷笑系Dream",
+   "views": 4823354,
+   "sec": 37,
+   "at": "2025-11-26T06:00:12Z"
+  }
+ },
+ "Q3iXO-wRon0": {
+  "summary": "DrDonutがPVPで負けて猫の鳴きマネをする罰ゲームを受けさせられる様子が描かれています。",
+  "kind": "対決・PVP",
+  "emotion": "笑える",
+  "people": "DrDonut, ItzRealMe",
+  "needs_context": true,
+  "needs_context_what": "PVPで負けて猫のフリをする罰ゲームをさせられている背景",
+  "non_player_ok": false,
+  "top_title": "これってAI？現実？",
+  "first_frame": "AI画像に見えるマップアートと、それを見て激怒しているDrDonutの配信画面",
+  "first2s_voice": "ホアンが挑発されて激怒するドクタードーナツですが、本人がAI画像と主張しているマップアートであり、ドーナツは見る度にガチ効きしています",
+  "promise": "AI画像に見えるマップアートの真相が明かされるのを見届ける期待感",
+  "first_event_t": 5.2,
+  "first_event": "マップアートの映像とそれに対するナレーションの進行",
+  "main_payoff_t": 28.5,
+  "main_payoff": "罰ゲームとして猫の鳴きマネをするコミカルな瞬間",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 18.0,
+    "what": "ゲーム内で負けて死亡する画面"
+   },
+   {
+    "t": 28.5,
+    "what": "猫の鳴きマネをする配信者"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0~30.0",
+  "narration_chars": 165,
+  "text_amount": "多い",
+  "music": "ゲーム音と実況者の声に合わせた効果音",
+  "rewatch": true,
+  "rewatch_why": "罰ゲームのシュールなやり取りが印象的だから",
+  "share": true,
+  "share_why": "友人とシェアして笑える要素があるから",
+  "why": "マイクラのPVPや配信者の文化についての事前知識が必要だから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツの黒歴史",
+   "views": 4593793,
+   "sec": 31,
+   "at": "2026-03-25T08:00:21Z"
+  }
+ },
+ "5mgN8E2aCNc": {
+  "summary": "AIが配信者の年齢や誕生日などの個人情報を暴露し、配信者がリアクションに困惑する様子を描いた動画。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "Verity, ドクタードーナツ",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ベリティに／本名をばらされたドクタードーナツ",
+  "first_frame": "上が配信者の顔、下がマインクラフトの画面",
+  "first2s_voice": "ベリティに本名をばらされたドクタードーナツ",
+  "promise": "配信者の個人情報がどこまでバラされるのかという展開を待つことになる。",
+  "first_event_t": 2.2,
+  "first_event": "配信者が自分の年齢を当てられて笑いだす。",
+  "main_payoff_t": 39.5,
+  "main_payoff": "居住地までバラされて配信者がパニックになる。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 2.2,
+    "what": "年齢を言い当てられて驚く"
+   },
+   {
+    "t": 23.0,
+    "what": "誕生日を言い当てられて静まり返る"
+   },
+   {
+    "t": 39.5,
+    "what": "居住地まで言い当てられて椅子から転げ落ちるほど動揺する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜45.0",
+  "narration_chars": 150,
+  "text_amount": "多い",
+  "music": "前半は通常のゲーム音と音声、途中から不気味なオルゴール調のBGMに切り替わる。",
+  "rewatch": true,
+  "rewatch_why": "配信者のリアルな動揺とリアクションの面白さがあるから。",
+  "share": true,
+  "share_why": "AIに個人情報を次々と暴かれて慌てるシュールなやり取りが面白いから。",
+  "why": "マイクラの知識がなくても、AIと配信者のやり取りだけで十分に楽しめる内容だから。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ベリティがドクタードーナツの個人情報を暴露",
+   "views": 4175126,
+   "sec": 44,
+   "at": "2026-07-15T12:00:51Z"
+  }
+ },
+ "xeG4jHsduUc": {
+  "summary": "クリスタルで作られた奇妙な建築物に入るとどうなるかの検証。しかしそれは罠で、プレイヤーは空中へ吹き飛ばされる。",
+  "kind": "いたずら・トラップ",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "クリスタル史上／最大の核実験？",
+  "first_frame": "インベントリを開いているプレイヤーの姿と、左上に配信者の顔。",
+  "first2s_voice": "ドーナツSMPで例のブツが出ました",
+  "promise": "クリスタルの中に入ると何が起きるのか",
+  "first_event_t": 6.0,
+  "first_event": "プレイヤーがクリスタルの中に入る",
+  "main_payoff_t": 27.0,
+  "main_payoff": "トラップが発動して空中に吹き飛ばされる",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 27.0,
+    "what": "仕掛けられたトラップが発動する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-37.0",
+  "narration_chars": 20,
+  "text_amount": "普通",
+  "music": "コミカルなBGMと爆発音",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": true,
+  "share_why": "友人に引っ掛けられたときのリアクションが面白いから",
+  "why": "マイクラの建築を使ったドッキリと、それに対するベタなリアクションは誰が見ても分かりやすいから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "エンドクリスタル核兵器、再び",
+   "views": 3886834,
+   "sec": 39,
+   "at": "2025-12-20T04:15:35Z"
+  }
+ },
+ "3avSCQpgeFA": {
+  "summary": "MinecraftのPvP中にDauquavisが地下から脱出しようとする様子を見守るが、最後に意外な展開が訪れる。配信者の驚きのリアクションで締めくくられる。",
+  "kind": "対決・PVP",
+  "emotion": "笑える",
+  "people": "Dream, Dauquavis",
+  "needs_context": true,
+  "needs_context_what": "Dauquavisがどのような状況でどこから脱出しようとしているかの前提",
+  "non_player_ok": false,
+  "top_title": "1v1中に決めた／エリトラメス",
+  "first_frame": "タイトルの文字と、Discord画面で驚いた表情をする人物、そしてMinecraftのゲーム画面",
+  "first2s_voice": "DreamがDauquavisに決めた奇跡のクラッチを見るDrDonut",
+  "promise": "Dauquavisがどのように地下から脱出を試み、どんな結末を迎えるのかを見届ける",
+  "first_event_t": 4.1,
+  "first_event": "Dauquavisがエリトラを使って穴から脱出しようとする",
+  "main_payoff_t": 58.7,
+  "main_payoff": "Dauquavisの予想外の脱出成功と、プレイヤーの激しいリアクション",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 17.1,
+    "what": "一度は脱出に失敗して絶望する"
+   },
+   {
+    "t": 44.1,
+    "what": "再び花火を使って脱出を試みる"
+   },
+   {
+    "t": 58.7,
+    "what": "地上への脱出に成功し、長文のツッコミテロップが表示される"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.5, 58.7",
+  "narration_chars": 35,
+  "text_amount": "多い",
+  "music": "緊張感をあおるBGMとマイクラの効果音",
+  "rewatch": true,
+  "rewatch_why": "後半の長文テロップのネタと、それに対する配信者の大きなリアクションをもう一度確認したくなるから",
+  "share": true,
+  "share_why": "予想外の展開とコミカルな長文ツッコミが面白いため、友人に共有したくなるから",
+  "why": "マイクラのルールやPvPの文脈を理解していないと、なぜその脱出がすごいのか、なぜツッコミが面白いのかが伝わりにくいから",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "DreamがDaquavisに決めたエリトラメイスを見るドクタードーナツ",
+   "views": 3803373,
+   "sec": 62,
+   "at": "2025-12-18T06:00:03Z"
+  }
+ },
+ "5CH2Kl9k1_g": {
+  "summary": "Wemmbuが世界最大のハードコアマイクラサーバー「Unstable SMP」で自らの死を偽装し、別人のふりをして生き延びようと企む。友人に頼み込み、自身のキルログを発生させることでサーバー全体を欺こうとする。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "Wemmbu, MinuteTech",
+  "needs_context": true,
+  "needs_context_what": "ハードコアサーバーでの死亡による永久BANのルールと、キルログの仕組み。",
+  "non_player_ok": false,
+  "top_title": "Wemmbuが／自らの死を偽装",
+  "first_frame": "暗い城の前で、ネザライト装備を身にまとったキャラクターがミルクバケツを持っている画面。",
+  "first2s_voice": "Wemmbuが自らの死を偽装します",
+  "promise": "Wemmbuがどのようにして死を偽装し、サーバーを欺くのかを見届けること。",
+  "first_event_t": 4.0,
+  "first_event": "通常のマイクラサーバーと「Unstable SMP」のルールの違いの説明が始まる。",
+  "main_payoff_t": 54.0,
+  "main_payoff": "Wemmbuが意図的に死亡し、ドクロマークのエフェクトと共に死を偽装することに成功する。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 54.0,
+    "what": "Wemmbuが自ら死亡し、チャットにキルログを表示させて死を偽装する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "44.0",
+  "narration_chars": 650,
+  "text_amount": "普通",
+  "music": "緊張感をあおる劇伴と、ゲーム内の環境音・効果音",
+  "rewatch": true,
+  "rewatch_why": "死を偽装するトリックの全貌や周囲のプレイヤーの反応を確認したくなるため。",
+  "share": true,
+  "share_why": "ハードコアサーバーで死を偽装するという巧妙な企みが面白いから。",
+  "why": "マイクラのハードコアサーバーのルールを知らないと、死を偽装することの重大さや緊迫感が伝わりづらい。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "WemmbuがハードコアSMPで死を偽造する(Unstable SMP)",
+   "views": 3390703,
+   "sec": 56,
+   "at": "2025-12-10T06:00:04Z"
+  }
+ },
+ "QsPdz-tor6o": {
+  "summary": "全マイクラプレイヤーランキング1位のItzRealMeに対し、天才プレイヤーParrotを含む10人のプレイヤーが戦いを挑み、襲いかかる様子が描かれています。",
+  "kind": "対決・PVP",
+  "emotion": "すごい",
+  "people": "ItzRealMe",
+  "needs_context": true,
+  "needs_context_what": "ItzRealMeがマイクラ最強のプレイヤーであるという事実を知る必要がある。",
+  "non_player_ok": false,
+  "top_title": "天才プレイヤーParrot／vs ItzRealMe",
+  "first_frame": "夜の平地でツルハシを持ったプレイヤーが立っている画面。上部に赤と黒のテーマカラーのタイトルが記載されている。",
+  "first2s_voice": "鉱石採掘しようと出かけると目の前にいたのは世界最強プレイヤーでした",
+  "promise": "最強プレイヤーのItzRealMeに対して、多数のプレイヤーがどのように立ち向かい勝負の行方がどうなるのかを見せる。",
+  "first_event_t": 4.1,
+  "first_event": "ItzRealMeの紹介と、10人に囲まれた状況が説明される。",
+  "main_payoff_t": 33.7,
+  "main_payoff": "ItzRealMeを倒そうと多人数で襲いかかる戦闘シーン。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 33.7,
+    "what": "10人に囲まれたItzRealMeが襲撃され、激しい戦闘が始まる。"
+   }
+  ],
+  "dead_time": [
+   [
+    26.5,
+    32.5
+   ]
+  ],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": false,
+  "reaction_t": "無し",
+  "narration_chars": 88,
+  "text_amount": "多い",
+  "music": "緊張感あふれるBGMと戦闘の効果音、英語のナレーションが組み合わさっている。",
+  "rewatch": true,
+  "rewatch_why": "最強プレイヤーと多くの敵との戦闘の結末を確認したくなるため。",
+  "share": false,
+  "share_why": "無し",
+  "why": "マインクラフトのPvP文化やランキング制度に関する背景知識が必要なため、未経験者には状況が理解しづらい。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "パロットが最強プレイヤーItzRealMeに出会う（Unstable SMP）",
+   "views": 3274761,
+   "sec": 37,
+   "at": "2025-11-30T03:00:37Z"
+  }
+ },
+ "cHQjcIgKJhI": {
+  "summary": "実生活の様々な物や場所をマイクラのアイテムやアクションに見立てて、リアルに再現したRTA風のパロディ動画。配信者がその映像を視聴しながらツッコミを入れている。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "実写版マイクラRTAを見るドクタードーナツ",
+  "first_frame": "上が男性配信者の上半身の画面、下が眼鏡をかけた男性がのぞき込むような実写マイクラ動画の切り抜き。中央に「マイクラRTA」の字幕。",
+  "first2s_voice": "実写版マイクラRTAを見るドクタードーナツ",
+  "promise": "実写でどのようにマインクラフトのRTAを再現するのかという期待感を生む。",
+  "first_event_t": 3.3,
+  "first_event": "観葉植物の木をハンマーで叩いて木を採掘するシーン",
+  "main_payoff_t": 41.2,
+  "main_payoff": "鶏のぬいぐるみを見立てたエンダードラゴンに対し、部屋のドアを通り抜けた直後に武器で決定打を繰り出す。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 16.0,
+    "what": "石を割って入手したパーツをエンダーパールに見立てる"
+   },
+   {
+    "t": 36.9,
+    "what": "椅子に置かれた鶏のぬいぐるみをエンダードラゴンとして攻撃する"
+   },
+   {
+    "t": 47.7,
+    "what": "椅子の隙間に剣を突き刺してフィニッシュする"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-50.0",
+  "narration_chars": 84,
+  "text_amount": "多い",
+  "music": "マイクラのBGMや効果音、および打撃音やコミカルな効果音がシンクロして流れている。",
+  "rewatch": true,
+  "rewatch_why": "現実のアイテムをどうマイクラに見立てているか細部のアイデアをもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "シュールでクスッと笑える発想のパロディだから友人に見せたくなる。",
+  "why": "マインクラフトの基本的なアイテムや進行を知らなくても、日常の物でゲームを再現しているユーモアが直感的に伝わるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "マインクラフトRTA",
+   "views": 3179725,
+   "sec": 51,
+   "at": "2026-07-02T09:55:43Z"
+  }
+ },
+ "IOtgUWDVQX8": {
+  "summary": "海外の人気配信者が自分の切り抜き動画を日本のアカウントで発見し、驚きながら視聴する。配信者の顔が映った動画が中国語風の合成音声でナレーションされている様子に戸惑う。",
+  "kind": "ネタ・寸劇",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "海外の人気配信者DrDonutがマイクラ界隈で有名であることや、彼の動画の切り抜き文化があること。",
+  "non_player_ok": true,
+  "top_title": "SMPクリップ／本人巡回済み",
+  "first_frame": "海外の配信者がヘッドフォンをつけてPC画面を見ている映像と、マイクラの建築映像が分割して映っている。",
+  "first2s_voice": "日本人が運営してるドクタードナツ切り抜きアカウントを見るべ",
+  "promise": "配信者が自分の切り抜き動画を見つけてどう反応するのかを見届ける。",
+  "first_event_t": 4.1,
+  "first_event": "配信者が「よ、待てと！俺、この垢見たことあるぞ」と気づく。",
+  "main_payoff_t": 122.0,
+  "main_payoff": "チャットから「めっちゃ悪口言われてるぞ！」と聞いた配信者が頭を抱えてショックを受ける。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 4.1,
+    "what": "自分の切り抜きチャンネルを見つけて驚く"
+   },
+   {
+    "t": 55.4,
+    "what": "自分の顔カメラ映像が高画質で勝手に使われていることに気づく"
+   },
+   {
+    "t": 122.0,
+    "what": "悪口を言われていると聞いて頭を抱える"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜127.0",
+  "narration_chars": 515,
+  "text_amount": "多い",
+  "music": "東北ずん子等の四国めたん風の読み上げ音声と、配信者の生声、ゲームの効果音やリアクション音声が重なる。",
+  "rewatch": true,
+  "rewatch_why": "配信者が戸惑いながら自分の切り抜きを見るリアクションが面白いから。",
+  "share": true,
+  "share_why": "海外の有名配信者が日本のミーム化された切り抜きに遭遇するシュールな瞬間だから。",
+  "why": "マイクラのプレイ内容ではなく、配信者のパニックとリアクションが中心なので、マイクラを知らなくても楽しめる。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "SMPクリップを見るドクタードーナツ",
+   "views": 3063100,
+   "sec": 89,
+   "at": "2026-02-01T10:52:47Z"
+  }
+ },
+ "nrPBlAgD7Fg": {
+  "summary": "旅行中のゲームセンターでクリスタルPVPをするマイクラプレイヤーと、それを冷ややかに見つめる友人の一幕を描く切り抜き。ゲームに夢中になりすぎて周りが見えていない様子がコミカルに描かれている。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "クリスタルPVPの激しさと、PCゲームに対する一般的な没入度に関する前提知識",
+  "non_player_ok": true,
+  "top_title": "マイクラ版Peterbot",
+  "first_frame": "ヘッドホンをつけてパソコンの画面を見つめるプレイヤーの横顔",
+  "first2s_voice": "ドクターナッツがゲームセンターでクリスタルPVPをプレイします",
+  "promise": "旅行中のゲーミングカフェで、プレイヤーがどれだけ熱中して騒ぐのかというドタバタ劇を見せること",
+  "first_event_t": 3.8,
+  "first_event": "隣に座っている友人が「おいドーナツ！」と大声を出す",
+  "main_payoff_t": 13.1,
+  "main_payoff": "「今俺たち旅行中だぞ？」と冷静に突っ込む友人に対して、ゲームから離れられないプレイヤーのやり取り",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 13.1,
+    "what": "旅行中にもかかわらず熱中してゲームを続けるプレイヤーとそれに呆れる友人のやり取り"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "3.8",
+  "narration_chars": 26,
+  "text_amount": "普通",
+  "music": "ゲームプレイ中の効果音と、現場のリアルな会話音声のみ",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": true,
+  "share_why": "旅行中なのにゲーミングカフェで熱中するゲーマーの姿がユーモラスだから",
+  "why": "マイクラの専門知識がなくても、旅行先でゲームに没頭する友人へのツッコミという普遍的なシチュエーションとして楽しめるから",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "旅行先でもマイクラやめられないドクタードーナツ",
+   "views": 2960701,
+   "sec": 22,
+   "at": "2025-12-06T04:00:35Z"
+  }
+ },
+ "_nQMnwqMcPo": {
+  "summary": "配信者がアップデートで追加されたばかりの「メイス」を使って、村人やウォーデン、プレイヤー、エンダードラゴンを一撃で倒せるか検証する動画。次々と敵をワンパンしていく様子がコミカルに描かれている。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "当時追加されたばかりのメイスを試す",
+  "first_frame": "ヘッドフォンをつけた配信者の男性の顔と、夜空のゲーム画面",
+  "first2s_voice": "どんな敵もワンパンできるメイスを生めて初めて使うドクタードーナツ",
+  "promise": "新アイテム「メイス」を使えば、どんな強力な敵でも一撃で倒せるのか、という検証の結果を見せる。",
+  "first_event_t": 3.7,
+  "first_event": "村人をメイスで一撃で倒す",
+  "main_payoff_t": 137.8,
+  "main_payoff": "300ブロックの高さから落下し、メイスでエンダードラゴンを一撃で倒した。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 39.8,
+    "what": "ウォーデンをメイスで一撃で倒した"
+   },
+   {
+    "t": 110.0,
+    "what": "プレイヤーをメイスで一撃で倒した"
+   },
+   {
+    "t": 137.8,
+    "what": "エンダードラゴンをメイスで一撃で倒した"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜144.0",
+  "narration_chars": 200,
+  "text_amount": "多い",
+  "music": "ゲームの環境音と、アクションに合わせた効果音と歓声",
+  "rewatch": true,
+  "rewatch_why": "次々と強力な敵が一撃で倒される爽快感をもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "ゲームの最強アイテムで敵を圧倒する様子がシンプルに面白いから。",
+  "why": "ゲームのルールを知らなくても、最強の武器で敵が次々にあっさり倒される様子は直感的に楽しめるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "メイス 初見プレイ",
+   "views": 2596400,
+   "sec": 105,
+   "at": "2026-02-16T09:00:56Z"
+  }
+ },
+ "nNezmkt19t4": {
+  "summary": "DrDonutが目を瞑ってクリスタルPvPを行い、見事に勝利する。プレイヤー自身もその結果に驚く。",
+  "kind": "対決・PVP",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "クリスタルPvPの難易度やルールを知らないと、目隠し（目を瞑る）状態で勝つことの凄さが分からない。",
+  "non_player_ok": false,
+  "top_title": "PvPは視るのではなく／感覚で感じ取るんだ",
+  "first_frame": "配信者の顔とマインクラフトのPvP対戦画面",
+  "first2s_voice": "ドクタードーナツが目を瞑りながらクリスタルPvPをプレイします",
+  "promise": "目を瞑った状態でPvP対決にどう勝つのか、その結末を見せること。",
+  "first_event_t": 6.8,
+  "first_event": "戦闘が始まり、爆発と炎が飛び交う中での激しい攻防が始まる。",
+  "main_payoff_t": 16.0,
+  "main_payoff": "目を瞑っていたにもかかわらず「VICTORY」の文字が表示され、プレイヤー自身が驚愕する。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 16.0,
+    "what": "目を瞑りながら勝利し、プレイヤーが驚く"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "17.5",
+  "narration_chars": 35,
+  "text_amount": "普通",
+  "music": "盛り上がるBGMと戦闘の爆発音",
+  "rewatch": true,
+  "rewatch_why": "本当に目を瞑ってプレイしていたのか、手元や視点を確認したくなるから。",
+  "share": true,
+  "share_why": "目隠し（目を瞑る）状態での神プレイと驚きのリアクションが面白いから。",
+  "why": "マイクラのルールが分からないと、いかに異常なプレイであるかが伝わりにくい。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "目を瞑っても勝てるドクタードーナツ",
+   "views": 2400822,
+   "sec": 21,
+   "at": "2025-12-10T10:16:48Z"
+  }
+ },
+ "9LNg69gbyGw": {
+  "summary": "マイクラ史上最高取引の村人を守るため、配信者が超大掛かりなセキュリティ施設を次々と建築する様子を描いた動画。最後は自身の顔のリアクションで終わる。",
+  "kind": "建築・作品",
+  "emotion": "すごい",
+  "people": "無し",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "全ては村民／保護のために",
+  "first_frame": "インベントリ画面と左上にプレイヤーの顔が映っている場面",
+  "first2s_voice": "マイクラ史上最高取引の村人を見つけたらそれ相応のセキュリティが必要です",
+  "promise": "最高取引の村人を守るためにどんなすごいセキュリティを作るのかを見せる",
+  "first_event_t": 6.8,
+  "first_event": "超規模監獄の映像が映る",
+  "main_payoff_t": 13.0,
+  "main_payoff": "軌道爆撃砲など過剰すぎるセキュリティの数々が次々と披露される",
+  "payoffs": 7,
+  "payoff_list": [
+   {
+    "t": 6.8,
+    "what": "超規模監獄の建設"
+   },
+   {
+    "t": 8.0,
+    "what": "マグマの壁の設置"
+   },
+   {
+    "t": 9.1,
+    "what": "無限城の要塞化"
+   },
+   {
+    "t": 10.3,
+    "what": "ウォールマリア風の壁の構築"
+   },
+   {
+    "t": 11.5,
+    "what": "存在しない世界への扉の設置"
+   },
+   {
+    "t": 12.8,
+    "what": "軌道爆撃砲の配備"
+   },
+   {
+    "t": 14.0,
+    "what": "護衛部隊の配置"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-16.0",
+  "narration_chars": 51,
+  "text_amount": "普通",
+  "music": "テンポの速いBGMと爆発音や警告音などの効果音が合わさっている",
+  "rewatch": true,
+  "rewatch_why": "次々に登場する過剰なセキュリティの種類やスケールをもう一度確認したくなるから",
+  "share": true,
+  "share_why": "一つの村人を守るためにここまでやるという発想のバカバカしさとスケールの大きさが面白いから",
+  "why": "マイクラの建築スケールが大きすぎて、ゲームを知らなくても圧倒的な映像として楽しめるから",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "理論値村人",
+   "views": 2281668,
+   "sec": 17,
+   "at": "2026-06-22T08:27:44Z"
+  }
+ },
+ "liqCpcVWwLc": {
+  "summary": "最強プレイヤーのDrDonutを倒した相手がmodを使った偽物だと判明し、本人のDrDonutがその不正を論破する。その後、二人のプレイ速度の比較が行われる。",
+  "kind": "対決・PVP",
+  "emotion": "すごい",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "TAS（ツールアシステッドスピードラン）や動画の速度変更の仕組み、マイクラのPvPの前提知識",
+  "non_player_ok": false,
+  "top_title": "ヤラセプレイヤーになりすましされた",
+  "first_frame": "砂漠でネザライト装備のキャラクターがクリスタルを設置して戦っているシーン",
+  "first2s_voice": "ドリームを超える最強プレイヤー、ダークアビスがドクタードーナツを倒します。",
+  "promise": "偽物のヤラセプレイヤーに対して、本物のドクタードーナツがどう反論し、どれほど上手いのかを見せること",
+  "first_event_t": 0.8,
+  "first_event": "クリスタルが爆発し、プレイヤーが倒れるシーン",
+  "main_payoff_t": 22.0,
+  "main_payoff": "ドクタードーナツが通常の速度での自身のプレイの方が相手のスロー再生より速いと証明し、実力の差を見せつける。",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 8.0,
+    "what": "本人（ドクタードーナツ）が登場して反論する"
+   },
+   {
+    "t": 24.0,
+    "what": "スロー再生と通常プレイの比較で圧倒的な実力差を示す"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "8.0",
+  "narration_chars": 150,
+  "text_amount": "多い",
+  "music": "緊張感のあるBGMとクリスタルの爆発音、ボイスオーバー",
+  "rewatch": true,
+  "rewatch_why": "プレイの比較と本人のキレのある反論を細かく見たいため",
+  "share": true,
+  "share_why": "有名なプレイヤー同士の暴露と爽快な論破のやり取りが面白いから",
+  "why": "マイクラのPvP文化や有名プレイヤーの文脈を知らないと、何が問題になっているのか理解しづらいから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "Daquavisからなりすまし被害を受けたドクタードーナツ",
+   "views": 2149490,
+   "sec": 35,
+   "at": "2025-11-28T06:00:49Z"
+  }
+ },
+ "-9YZF_-MOiU": {
+  "summary": "Jettismとドクタードナッツを巡るマイクラでの出来事や検証について、配信者のリアクションを交えて紹介する動画。",
+  "kind": "対決・PVP",
+  "emotion": "意外・驚き",
+  "people": "Jettism, ドクタードナッツ",
+  "needs_context": true,
+  "needs_context_what": "Jettismとドクタードナッツの間の経緯や人間関係、マイクラのMod・仕様の文脈",
+  "non_player_ok": false,
+  "top_title": "Jettism vs ドクタードナッツ",
+  "first_frame": "青い防具を着たプレイヤーがベッドの前に立ち、剣を持っている様子と、ワイプにヘッドフォンをした男性の顔が映っている。",
+  "first2s_voice": "ベッドを使ってドクタードナッツの全装備を破壊するJettismを見るドクタードナッツ",
+  "promise": "Jettismがベッドを使ってドクタードナッツの装備をどう破壊するのか、その結末がどうなるのかを見届けることになる。",
+  "first_event_t": 3.4,
+  "first_event": "ベッドが爆発するかのように緑色のパーティクルと文字が表示される。",
+  "main_payoff_t": 32.4,
+  "main_payoff": "Jettismのキャラクターが不敵な笑みを浮かべ、最後にテロップで今回の出来事の背景が詳細に解説される。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 3.4,
+    "what": "ベッドの周囲で爆発のエフェクトと文字が出る"
+   },
+   {
+    "t": 7.0,
+    "what": "落下中にベッドで寝ようとして失敗し死亡する画面が映る"
+   },
+   {
+    "t": 32.4,
+    "what": "事件の背景や経緯を説明する長文のテロップが出る"
+   }
+  ],
+  "dead_time": [
+   [
+    33.0,
+    34.4
+   ]
+  ],
+  "ending": "余韻・説明で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-34.4",
+  "narration_chars": 230,
+  "text_amount": "多い",
+  "music": "ゲーム内の効果音と、リアクションを盛り上げるBGMが使われている。",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "マイクラのコミュニティや特定の配信者の人間関係に大きく依存しているため、知らない人には文脈が伝わりにくい。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "Jettismのワンパン装備破壊を見るドクタードーナツ",
+   "views": 2025541,
+   "sec": 35,
+   "at": "2025-12-23T10:33:17Z"
+  }
+ },
+ "4l5k8jW3Luw": {
+  "summary": "トラップに嵌まって脱出できなくなったプレイヤーが、味方にエンダーパールを引き上げてもらうよう叫ぶ。間一髪で救出されて胸をなでおろす。",
+  "kind": "いたずら・トラップ",
+  "emotion": "笑える",
+  "people": "DrDonut, Farex",
+  "needs_context": true,
+  "needs_context_what": "エンダーパールを投げておき、他人にパールを回収してもらうことでテレポート救出する仕様",
+  "non_player_ok": false,
+  "top_title": "Farex引け!!!",
+  "first_frame": "トラップにハマっているプレイヤーの視点と左上の配信者ワイプ",
+  "first2s_voice": "ドクタードーナツをトラップに仕掛ける瞬間",
+  "promise": "トラップにハマったプレイヤーが無事救出されるかどうか",
+  "first_event_t": 15.0,
+  "first_event": "トラップから抜け出せず焦って味方に救出を求め始める",
+  "main_payoff_t": 26.0,
+  "main_payoff": "Farexがパールを引き上げて無事に救出される",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 15.0,
+    "what": "トラップにハメられパニックになって大声で叫び始める"
+   },
+   {
+    "t": 26.0,
+    "what": "Farexによって引き上げられ無事救出される"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0",
+  "narration_chars": 18,
+  "text_amount": "普通",
+  "music": "緊張感のあるBGMと緊迫したプレイヤーの叫び声",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "エンダーパールによる遠隔テレポート（パール引き）のシステムを知らないと状況が理解しにくいため。",
+  "_model": "gemini-3.6-flash",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツの救世主",
+   "views": 1877053,
+   "sec": 31,
+   "at": "2026-05-18T06:00:04Z"
+  }
+ },
+ "NBpeWY8ADfc": {
+  "summary": "実況者がドーナツSMPの座標00地点を目指して移動する。周囲に水が満ちる場所で戦いや探索を繰り広げ、ついに00のブロックを発見した直後に落とし穴のような罠で爆破される。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ドーナツSMPの／座標00地点",
+  "first_frame": "インカメラに写るヘッドホンをつけた男性の顔と、マインクラフトで高所から下を見下ろしているゲーム画面",
+  "first2s_voice": "ドーナツSMPの座標00地点へ向かうドクタードーナツ",
+  "promise": "座標00地点にたどり着いたとき、何が起きるのかが見た人に期待される。",
+  "first_event_t": 3.0,
+  "first_event": "下方の水とブロックが崩れた不気味な00地点の全景が見える。",
+  "main_payoff_t": 31.0,
+  "main_payoff": "「見つけたぞ！！」と叫んで座標00のブロックに到達した直後、足元で爆発が起きて死亡する。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 16.5,
+    "what": "他のプレイヤーに攻撃されて討伐される"
+   },
+   {
+    "t": 31.0,
+    "what": "座標00のブロックをようやく見つけて歓声を上げる"
+   },
+   {
+    "t": 38.0,
+    "what": "到達した瞬間に仕掛けられていた罠で爆死する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜39.0",
+  "narration_chars": 64,
+  "text_amount": "普通",
+  "music": "緊張感のあるゲームプレイ中の効果音や、大喜びから一転して爆発する瞬間のインパクトのあるサウンド。",
+  "rewatch": true,
+  "rewatch_why": "目的地にたどり着いた瞬間に爆発してオチるコントのような展開が面白いから。",
+  "share": true,
+  "share_why": "苦労して目的地にたどり着いた瞬間の見事なオチを友達と共有したくなるから。",
+  "why": "ゲームのルールを知らなくても、苦労して辿り着いた瞬間に罠で爆破されるという展開のシュールさが直感的に伝わるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドーナツSMPの中心地点",
+   "views": 1851508,
+   "sec": 41,
+   "at": "2025-12-16T21:00:32Z"
+  }
+ },
+ "vapbiCcX7pc": {
+  "summary": "マイクラのサーバー最大の拠点が特定班に荒らされ、所有者の配信者が物資を失ってパニックに陥る様子をとらえた動画。物資を奪い合うカオスな乱闘と、配信者の絶叫リアクションが展開される。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "サーバー最大級の拠点が数学を使って特定され荒らされている状況や、マルチプレイの仕様（tpautoなど）の文脈。",
+  "non_player_ok": true,
+  "top_title": "サーバー最大の拠点／特定班に荒らされる",
+  "first_frame": "インベントリが開かれたマインクラフトの画面と、左上にゲーム画面を見つめる配信者の顔がワイプで映っている。",
+  "first2s_voice": "自分の拠点が荒らされている事に気づいたドクタードーナツ",
+  "promise": "サーバー最大の拠点がどのように荒らされ、配信者がどうパニックになるのかを見届けること。",
+  "first_event_t": 1.9,
+  "first_event": "チェストやアイテムが散乱し、プレイヤーが入り乱れる拠点内部が映し出される。",
+  "main_payoff_t": 27.6,
+  "main_payoff": "配信者が「お前やめろって！」と叫びながら物資を奪われ、すべての全物資を失うオチ。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 1.9,
+    "what": "拠点内部の荒らされた惨状が明らかになる"
+   },
+   {
+    "t": 14.1,
+    "what": "荒らしのプレイヤーが座標を教えろと要求する"
+   },
+   {
+    "t": 27.6,
+    "what": "物資を奪われ絶叫する配信者の全ロスエンド"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-67.0",
+  "narration_chars": 204,
+  "text_amount": "多い",
+  "music": "緊張感をあおる不穏なBGMと、緊迫したゲーム内の効果音・プレイヤーのボイス。",
+  "rewatch": true,
+  "rewatch_why": "画面いっぱいのカオスな状況や配信者のパニックリアクションの細部をもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "大拠点が荒らされて絶叫する配信者のリアクションがドラマチックで面白いから。",
+  "why": "マイクラの知識がなくても、プレイヤーがパニックになって物を奪い合うカオスな状況と叫び声だけで直感的に楽しめるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "1億ドルの拠点がレイドされたドクタードーナツ",
+   "views": 1800584,
+   "sec": 68,
+   "at": "2025-12-07T21:01:06Z"
+  }
+ },
+ "SfrBX6FZesc": {
+  "summary": "実力者プレイヤーのDrDonutが、大勢のプレイヤーからの攻撃を余裕の態度でいなし、次々と返り討ちにする動画。",
+  "kind": "対決・PVP",
+  "emotion": "すごい",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "PvPの技術の高さやクリスタルPvPのルール",
+  "non_player_ok": false,
+  "top_title": "長年培ってきたPvPの実力",
+  "first_frame": "マイクラのPvP戦闘画面と、画面左上に実況者の顔が映っている",
+  "first2s_voice": "ドクタードーナツが6人のプレイヤーと戦います",
+  "promise": "DrDonutが多勢に無勢の状況でどうやって敵を倒すのかが見られること",
+  "first_event_t": 1.0,
+  "first_event": "周囲のプレイヤーから攻撃を受け始める",
+  "main_payoff_t": 18.0,
+  "main_payoff": "相手の攻撃を盾で防ぎながら反撃を叩き込む",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 6.0,
+    "what": "1人目の相手を攻撃して撃破"
+   },
+   {
+    "t": 11.0,
+    "what": "追ってくる相手に余裕の態度を見せる"
+   },
+   {
+    "t": 18.0,
+    "what": "最後の1人を圧倒してダウンさせる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-19.0",
+  "narration_chars": 85,
+  "text_amount": "多い",
+  "music": "戦闘の高揚感をあおるBGMと打撃音",
+  "rewatch": true,
+  "rewatch_why": "圧倒的な戦闘技術を細かく確認したくなるから",
+  "share": true,
+  "share_why": "華麗なPvPの立ち回りが爽快だから",
+  "why": "マイクラのPvPルールや技術に馴染みがないと、何がすごいのか理解しづらいため。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "全員かかってこい",
+   "views": 1710309,
+   "sec": 21,
+   "at": "2025-12-28T00:00:30Z"
+  }
+ },
+ "Ym0h4HYylBk": {
+  "summary": "橋掛けに挑戦する自称最強プレイヤーを配信者が観察する。しかし予想外の結末が訪れる。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "Daquavis, DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "橋掛けに挑戦する／自称最強の男",
+  "first_frame": "マイクラの画面とワイプの男性、上部に「橋掛けに挑戦する自称最強の男」のテロップ",
+  "first2s_voice": "ブロックで橋をかけようとするマイクラ最強プレイヤーDaquavisを監視する配信者ドクター・ドーナツ",
+  "promise": "最強プレイヤーの橋掛けがどうなるかを見せる",
+  "first_event_t": 19.0,
+  "first_event": "プレイヤーが突然サーバーから退出する",
+  "main_payoff_t": 31.0,
+  "main_payoff": "チャットコマンドでチート検知によりBANされたことが確認され、配信者が爆笑する",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 19.0,
+    "what": "プレイヤーがサーバーから退出する"
+   },
+   {
+    "t": 31.0,
+    "what": "チート検知によるBANが判明し配信者が笑う"
+   }
+  ],
+  "dead_time": [
+   [
+    23.0,
+    25.0
+   ]
+  ],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "5.0-7.0, 23.0-24.0, 33.0-37.0",
+  "narration_chars": 90,
+  "text_amount": "普通",
+  "music": "のんびりしたBGMと効果音",
+  "rewatch": true,
+  "rewatch_why": "自称最強のプレイヤーがチートでBANされるオチをもう一度確認したくなるから",
+  "share": true,
+  "share_why": "自称最強が即BANされるコミカルな展開が分かりやすいから",
+  "why": "マイクラの知識がなくても、自称最強を名乗る人物が直後にチートでBANされる展開のシュールさが直感的に伝わるから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "Daquavis最強！ｗ",
+   "views": 1669589,
+   "sec": 38,
+   "at": "2025-10-24T06:00:29Z"
+  }
+ },
+ "uTHEN4N4m6I": {
+  "summary": "マイクラの世界でプレイヤーにつきまとう奇妙な黄色いキャラクターが、不気味な姿に変貌してホラーな展開を迎える。配信者のリアクションと不気味なキャラクターの掛け合いを描いた動画。",
+  "kind": "こわい",
+  "emotion": "こわい",
+  "people": "LookOut3D",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "承認欲求",
+  "first_frame": "マイクラの地面と、プレイヤーの周りをうろつく黄色い顔のキャラクター、左上のワイプに映る配信者の顔",
+  "first2s_voice": "ネザーに52秒間触られる男",
+  "promise": "奇妙なキャラクターとプレイヤーの間で、この後どんなシュールまたは怖いやり取りが起きるのかを見せること",
+  "first_event_t": 1.0,
+  "first_event": "黄色いキャラクターが奇妙な表情で大口を開けて近づいてくる",
+  "main_payoff_t": 44.0,
+  "main_payoff": "黄色いキャラクターが巨大化してホラーな顔つきになり、「ボクの望み…ドッチ…？」と語りかける",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 11.0,
+    "what": "プレイヤーに置いていかれてキャラクターが驚く"
+   },
+   {
+    "t": 35.0,
+    "what": "窓越しにキャラクターが不気味に顔を近づけて叫ぶ"
+   },
+   {
+    "t": 44.0,
+    "what": "キャラクターがホラーな巨人に変貌する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-53.0",
+  "narration_chars": 200,
+  "text_amount": "多い",
+  "music": "ホラー風の効果音と配信者の大声、ゲーム内の環境音が混ざっている",
+  "rewatch": true,
+  "rewatch_why": "後半のホラーな変貌のインパクトが強いため、そこに至るやり取りをもう一度見たくなるから",
+  "share": true,
+  "share_why": "不気味でインパクトのあるキャラクターの変貌と、それに対する配信者の反応が面白いから",
+  "why": "マイクラの知識がなくても、キャラクターの奇妙な動きや急なホラー展開、配信者のリアクションだけで十分に楽しめる内容になっている",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ベリティに52秒間理解らされる",
+   "views": 1573753,
+   "sec": 53,
+   "at": "2026-07-01T22:41:44Z"
+  }
+ },
+ "Es02VBRmZSM": {
+  "summary": "マイクラのPvP配信中に敗北した配信者が、対戦相手の配信を見ながら精神的に追い詰められ、泣き言を漏らしてゲームを諦める様子を描いた動画です。",
+  "kind": "対決・PVP",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "???「メンタル?っせえええ!!!／限界超えてんだよおおお!!!／何がメンタル強えだよバカ!!!／クソかテメェは!!!」",
+  "first_frame": "草原の上にマイクラのプレイ画面と、左上にゲームをプレイする男性のウェブカメラ映像が映っている。",
+  "first2s_voice": "ガキまみれのチャット欄に限界を迎えるドクタードーナツ",
+  "promise": "限界を迎えたドクタードーナツの様子がどのように展開するのかを見せる。",
+  "first_event_t": 5.0,
+  "first_event": "配信者が机を叩いて悔しがる様子を見せる。",
+  "main_payoff_t": 22.0,
+  "main_payoff": "配信者が自分の精神状態に耐え切れず、「もうこんなゲームやーめた」と投げ出す。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 22.0,
+    "what": "ゲームを辞める発言をする。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜27.0",
+  "narration_chars": 20,
+  "text_amount": "普通",
+  "music": "緊張感や感情を煽る効果音と悲しげなBGMが使用されている。",
+  "rewatch": true,
+  "rewatch_why": "配信者の極端なメンタル崩壊の様子がコミカルで面白いため。",
+  "share": true,
+  "share_why": "ゲーム実況での面白いメンタル崩壊シーンとして友人に送りたくなるから。",
+  "why": "ゲームの勝敗による強烈なメンタルブレイクは、マイクラを知らなくても人間味のあるコミカルな映像として楽しめるからです。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "限界を超えるドクタードーナツ",
+   "views": 1409642,
+   "sec": 29,
+   "at": "2026-03-02T12:34:47Z"
+  }
+ },
+ "7TDky2Ip_SY": {
+  "summary": "統合版のRealm限定の裏技で、通常手に入らない気泡ブロックのアイテムを入手して活用する様子を描いている。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "統合版のRealm限定のバグや気泡ブロックの特殊な仕様について。",
+  "non_player_ok": false,
+  "top_title": "統合版再評価路線",
+  "first_frame": "マイクラの画面内でブロックを壊している様子と、左上の小窓にプレイヤーの顔が映っている。",
+  "first2s_voice": "マインクラフトで最もレアなアイテムを発見した",
+  "promise": "マインクラフトの統合版で、最もレアとされる特殊なアイテムを入手する方法を見せること。",
+  "first_event_t": 6.9,
+  "first_event": "統合版でしかできない裏技の解説が始まる。",
+  "main_payoff_t": 28.9,
+  "main_payoff": "シルクタッチのツルハシでランタンを掘ると、バブルカラムのアイテムがドロップする。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 28.9,
+    "what": "バブルカラムアイテムがドロップする"
+   },
+   {
+    "t": 32.5,
+    "what": "アイテムを設置してジャンプのブースト効果を得る"
+   },
+   {
+    "t": 38.0,
+    "what": "高い壁を登る移動手段として活用する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜41.0",
+  "narration_chars": 150,
+  "text_amount": "多い",
+  "music": "ゲームの環境音とナレーション、プレイヤーのボイスが含まれている。",
+  "rewatch": true,
+  "rewatch_why": "手順がシンプルで実際に試したくなるから。",
+  "share": true,
+  "share_why": "友人に教えたくなる意外な裏技だから。",
+  "why": "マイクラの知識がないとアイテムのレアさや裏技の凄さが伝わりにくい。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "レアアイテム",
+   "views": 1385594,
+   "sec": 42,
+   "at": "2026-02-20T08:00:11Z"
+  }
+ },
+ "VdDJZ8VqZnw": {
+  "summary": "マイクラのモンスター「ベリティ」が現実世界にも現れてプレイヤーを追い詰めるホラー演出の動画。ゲームと現実を行き来しながら不気味な存在に翻弄される様子を描いている。",
+  "kind": "ネタ・寸劇",
+  "emotion": "こわい",
+  "people": "LookOut3D",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ベリティは現実も追ってくる",
+  "first_frame": "マイクラのゲーム画面と、右上にヘッドホンをした配信者の小窓、画面中央に黄色いスマイルマークのキャラクターが映っている。",
+  "first2s_voice": "ベリティから逃げることは現実世界でもできません",
+  "promise": "ゲーム上の恐ろしい存在「ベリティ」が、どのように現実世界にも迫ってくるのかを見せること。",
+  "first_event_t": 3.0,
+  "first_event": "マイクラのゲーム内でプレイヤーが謎のモンスターに遭遇して逃げ出す。",
+  "main_payoff_t": 37.0,
+  "main_payoff": "現実世界の部屋に戻ってきたプレイヤーの前に、不気味なモンスターが再び現れてパニックになる。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 3.0,
+    "what": "ゲーム内でベリティに襲われる"
+   },
+   {
+    "t": 37.0,
+    "what": "現実世界の部屋でベリティに遭遇する"
+   },
+   {
+    "t": 140.0,
+    "what": "ランプの置物のベリティと会話する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "余韻・説明で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜152.0",
+  "narration_chars": 0,
+  "text_amount": "普通",
+  "music": "ホラー映画のような不気味な環境音や緊迫感をあおる効果音が使われている。",
+  "rewatch": true,
+  "rewatch_why": "ゲームと現実がリンクする演出や伏線を確認したくなるから。",
+  "share": true,
+  "share_why": "ホラー演出のクオリティが高く、友人にも見せたくなめらかだから。",
+  "why": "マイクラのゲーム画面と現実のシチュエーションが交互に描かれるため、マイクラを知らなくてもホラーサスペンスとして楽しめる。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ベリティ vs 現実世界",
+   "views": 1340829,
+   "sec": 152,
+   "at": "2026-06-26T10:43:22Z"
+  }
+ },
+ "v6imLwjk0PE": {
+  "summary": "配信者がマイクラのアイテムを使って足し算の歌の数字や歌詞を表現する。最後にはニワトリや馬が登場して音楽に合わせて踊る。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "海外の「20+20+20+20+7」という定番の足し算ミーム曲（ポルチュガル語の教育的ミーム）のネタを知っている必要がある。",
+  "non_player_ok": false,
+  "top_title": "ガキ大喜び",
+  "first_frame": "額縁にアイテムを入れた木製の看板、左上に配信者の顔のワイプ、上に「ガキ大喜び」のタイトル。",
+  "first2s_voice": "世界一流行った数字を表現するドクタードーナツ",
+  "promise": "アイテムや動物を使って流行りの数字の歌がどう再現されるのか、そのコミカルな演出を期待させる。",
+  "first_event_t": 3.7,
+  "first_event": "アイテムがスリングやクワから鶏や馬のスポーンエッグへと切り替わる。",
+  "main_payoff_t": 6.0,
+  "main_payoff": "馬や鶏がダンスするようにぴょんぴょん跳ね回り、ミーム曲のリズムと見事に同期する。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 3.7,
+    "what": "アイテムを数字にみたてたパズル表示から動物のスポーンエッグに切り替わる"
+   },
+   {
+    "t": 6.0,
+    "what": "馬がカメラの前で激しく動き、リズムに合わせたダンスを始める"
+   },
+   {
+    "t": 8.0,
+    "what": "鶏や馬が複数登場して音楽に合わせて画面内で暴れ回る"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜11.0",
+  "narration_chars": 23,
+  "text_amount": "多い",
+  "music": "「20 + 20 + 20 + 20 + 7」のテンポの良い海外のミーム曲が流れ続ける。",
+  "rewatch": true,
+  "rewatch_why": "馬や鶏のシュールな動きと音楽のシンクロ具合をもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "元ネタのミームを知っている友人や配信好きの人に送りたくなる面白さがあるから。",
+  "why": "マイクラの建築やアイテム、あるいは元ネタのミーム曲を知らないと、何が面白いのか理解しづらいため。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "世界一流行った数字",
+   "views": 1295302,
+   "sec": 12,
+   "at": "2026-05-19T06:41:05Z"
+  }
+ },
+ "HOUPrnNAoZE": {
+  "summary": "マイクラの配信中に不気味なキャラクターが出現し、プレイヤーを追い詰めていくホラー仕立ての動画。ホラー演出と歌のミスマッチが特徴。",
+  "kind": "こわい",
+  "emotion": "こわい",
+  "people": "無し",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "これ日本でも流行ります",
+  "first_frame": "木造の部屋の中で、黄色い球体がテーブルの上に置かれている場面",
+  "first2s_voice": "3日後に何かが来ると黄色い球体ベリティに忠告されて3日経った結果",
+  "promise": "3日後に何が起きるのかを見届ける",
+  "first_event_t": 3.7,
+  "first_event": "夜の暗闇の中に不気味な長身のキャラクター（ベリティ）が現れた。",
+  "main_payoff_t": 17.5,
+  "main_payoff": "家の中に侵入してきたベリティと遭遇し、プレイヤーが絶叫した。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 3.7,
+    "what": "ベリティの出現"
+   },
+   {
+    "t": 17.5,
+    "what": "家の中への侵入と絶叫"
+   },
+   {
+    "t": 31.0,
+    "what": "部屋の中での突然の遭遇"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-37.5",
+  "narration_chars": 200,
+  "text_amount": "多い",
+  "music": "前半は緊迫感のある不気味な音楽、途中からポップな曲調に変わる",
+  "rewatch": true,
+  "rewatch_why": "ホラー展開と音楽のギャップや、細かな演出を確認したくなるから。",
+  "share": true,
+  "share_why": "びっくり系ホラーと音楽の組み合わせがシュールで面白いから。",
+  "why": "ホラーゲームのような分かりやすい恐怖とユーモアの要素があり、マイクラ未経験者でも楽しめるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ベリティ",
+   "views": 1241300,
+   "sec": 36,
+   "at": "2026-06-21T18:35:41Z"
+  }
+ },
+ "ddL_cE9TkI4": {
+  "summary": "マイクラ実況者配信中に、「ベリティ」というヤンデレ風の黄色い顔のクリーチャーが現れ、プレイヤーを束縛したり奇妙なやり取りをする動画です。",
+  "kind": "ネタ・寸劇",
+  "emotion": "意外・驚き",
+  "people": "無し",
+  "needs_context": true,
+  "needs_context_what": "ベリティというキャラクターの設定や、マイクラの雨や音楽の仕様",
+  "non_player_ok": false,
+  "top_title": "ベリティは／ヤンデレなのか",
+  "first_frame": "木造の家の窓の外に黄色い顔の不気味なキャラクター（ベリティ）が覗いている画面",
+  "first2s_voice": "ベリティに注意…なにかから逃げる",
+  "promise": "この黄色いキャラクター（ベリティ）とプレイヤーがどうなっていくのか",
+  "first_event_t": 1.9,
+  "first_event": "ベリティが家の中に入ってきてプレイヤーを追いかける",
+  "main_payoff_t": 117.8,
+  "main_payoff": "ベリティがジュークボックスで音楽を流し、プレイヤーを囲い込む",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 11.9,
+    "what": "ベリティがプレイヤーをドア越しに追い詰める"
+   },
+   {
+    "t": 101.5,
+    "what": "ベリティの横で雨が降って作物を育てる"
+   },
+   {
+    "t": 117.8,
+    "what": "ベリティがジュークボックスで曲を流す"
+   }
+  ],
+  "dead_time": [],
+  "ending": "余韻・説明で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.1秒付近から随所",
+  "narration_chars": 0,
+  "text_amount": "多い",
+  "music": "ホラーゲームのような不穏な音楽と、マイクラ内の音楽や効果音",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "マイクラのモディフィケーションや専用キャラクターの文脈を知らないと、状況が十分に理解できないため。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ベリティから逃げる",
+   "views": 1223206,
+   "sec": 131,
+   "at": "2026-06-25T12:29:10Z"
+  }
+ },
+ "fSWDpY4SCBA": {
+  "summary": "ドクター・ドーナツがチーターを見つけて管理者権限で次々と公開処刑する。しかし友人も巻き添えにしてしまい、倫理的な問答が起きる。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ドーナツ監視中！",
+  "first_frame": "洞窟の中でダイヤモンドの防具を着たプレイヤーと、画面左上に男性の配信中の顔が映っている",
+  "first2s_voice": "管理者権限でチーターを公開処刑するドクター・ドーナツ",
+  "promise": "管理者権限を持ったドクター・ドーナツがチートを使っているプレイヤーをどのように見つけて処刑するのか見守る",
+  "first_event_t": 1.5,
+  "first_event": "洞窟内を移動しながらプレイヤーの追跡と監視を始める",
+  "main_payoff_t": 44.0,
+  "main_payoff": "チーターを処刑した後に友人まで巻き込んで次々とキルしてしまうハプニングが起きる",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 14.0,
+    "what": "/spawnstashコマンドを入力しようとして失敗する"
+   },
+   {
+    "t": 39.0,
+    "what": "/offendコマンドでチーターの処刑を次々と実行する"
+   },
+   {
+    "t": 51.0,
+    "what": "友人のプレイヤーも巻き込んで2キルしてしまう"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜54.0",
+  "narration_chars": 200,
+  "text_amount": "多い",
+  "music": "緊張感のある低音が響き、不穏な空気を演出するBGM",
+  "rewatch": true,
+  "rewatch_why": "テンポよくコマンドで処刑が実行される爽快感と、友人を巻き込む展開の意外性を見返したくなる",
+  "share": true,
+  "share_why": "管理者権限の暴走と友達まで消してしまうコミカルな結末がわかりやすく面白いから",
+  "why": "マインクラフトの知識がなくても、管理者がチートプレイヤーを次々と罰するドタバタ劇として十分に楽しめる",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "チーターBAN",
+   "views": 1207303,
+   "sec": 53,
+   "at": "2026-05-18T08:00:44Z"
+  }
+ },
+ "J3AeGYYD2KE": {
+  "summary": "DrDonutの拠点レイド動画を見た配信者が、自身の拠点ではないと主張しチートであると指摘する。しかし動画の続きで言葉を詰まらせる。",
+  "kind": "ネタ・寸劇",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ガチか／捏造か",
+  "first_frame": "洞窟内で緑色のブロックに囲まれた通路を進むマインクラフトの映像と、左下にヘッドフォンをした男性の映像、上に「ガチか捏造か」の文字。",
+  "first2s_voice": "ドクタードーナツが自身の拠点をレイドされた動画を見ます",
+  "promise": "DrDonutの拠点レイド動画が本物かどうか、配信者がどう反応してどう結論づけるかを見る。",
+  "first_event_t": 5.0,
+  "first_event": "画面が赤く点滅し、配信者が「Yeah, bro」と話し始める。",
+  "main_payoff_t": 12.0,
+  "main_payoff": "配信者が「第三に…」と言った後、言葉に詰まって口ごもる。",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 7.0,
+    "what": "配信者が「チートを使っている」「こんな適正なgm鯖ではプレイしない」と主張する。"
+   },
+   {
+    "t": 12.0,
+    "what": "配信者が「第三に…」のあと「I don't know」と言葉に詰まる。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "途中で切れる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜14.0",
+  "narration_chars": 35,
+  "text_amount": "普通",
+  "music": "ゲーム内の環境音と、配信者の英語のリアクション音声。効果音やBGMは控えめ。",
+  "rewatch": true,
+  "rewatch_why": "配信者がなぜ言葉を詰まらせたのか、その後の展開を確認したくなるから。",
+  "share": true,
+  "share_why": "自信満々に否定していた配信者が急に言い淀むコミカルなリアクションが笑えるから。",
+  "why": "配信者の分かりやすい焦りや動揺は、ゲームの知識がなくても人間のリアクションとして面白いため伝わる。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "チート荒らし襲撃捏造",
+   "views": 1132995,
+   "sec": 15,
+   "at": "2025-12-14T12:14:45Z"
+  }
+ },
+ "IPIw7glNSzM": {
+  "summary": "黄色いニコちゃんマークの怪異がマイクラの世界に現れ、不気味な予言を告げてプレイヤーに恐怖を与える。最後は怪異の恐ろしい姿が画面いっぱいに現れて終わる。",
+  "kind": "こわい",
+  "emotion": "こわい",
+  "people": "無し",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ベリティ。",
+  "first_frame": "黒い背景の中央に黄色い笑顔のアイコンがあり、上部に黄色い文字で「ベリティ。」と書かれている。",
+  "first2s_voice": "なんでも聞いて ボクは全部知ってるから",
+  "promise": "黄色いニコちゃんマークの怪異がどのような予言や恐怖をもたらすのかを見る期待感。",
+  "first_event_t": 6.8,
+  "first_event": "黄色いニコちゃんマークが突然画面に大きく迫ってくる。",
+  "main_payoff_t": 16.5,
+  "main_payoff": "不気味な顔の怪物が窓の向こうから突然現れる。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 6.8,
+    "what": "黄色い顔が画面いっぱいに拡大する"
+   },
+   {
+    "t": 9.1,
+    "what": "夜のフィールドに異様な怪物が現れる"
+   },
+   {
+    "t": 16.5,
+    "what": "窓から恐ろしい顔の怪物が覗き込む"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0~17.0",
+  "narration_chars": 51,
+  "text_amount": "普通",
+  "music": "不穏な電子音とホラー調の効果音。",
+  "rewatch": true,
+  "rewatch_why": "恐怖演出の細かい描写を確認したくなるから。",
+  "share": true,
+  "share_why": "ホラー演出が印象的で友達を驚かせるのに向いているから。",
+  "why": "マイクラのシステムを知らなくても純粋なホラーとして楽しめるから。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ベリティ。",
+   "views": 1121576,
+   "sec": 18,
+   "at": "2026-06-27T13:46:30Z"
+  }
+ },
+ "BcWKSGmKM4M": {
+  "summary": "ドクタードーナツがマイクラの穴に水を流し込み、深部へ飛び込む。しかし息継ぎができなくなり、トランスフォーマー風のパロディ演出で暗転して終わる。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ドクタードーナツ／天才的な神業",
+  "first_frame": "マイクラの地面の穴を見下ろすプレイヤーと、その様子を見る配信者の映像、画面上部に「ドクタードーナツ的天才的な神業」「drop and fails」の文字",
+  "first2s_voice": "ドクタードーナツは穴があったら入りたいようです",
+  "promise": "ドクタードーナツが穴に飛び込んでどんな結末を迎えるのかを見届ける",
+  "first_event_t": 3.0,
+  "first_event": "プレイヤーが穴に向かって水を流し始める",
+  "main_payoff_t": 17.5,
+  "main_payoff": "息が続かなくなり、マイクラのゲーム画面からトランスフォーマー風の映画パロディ画面に切り替わる",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 17.5,
+    "what": "マイクラの水中で溺れそうになった直後、トランスフォーマー風のパロディ画面になり映画のスタッフロールとサイバトロンの変形音が流れる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0秒〜20.0秒の全編にわたり、画面上の配信者の驚きや笑いのリアクションが入っている",
+  "narration_chars": 52,
+  "text_amount": "普通",
+  "music": "歌謡曲風のBGMからマイクラの効果音を経て、トランスフォーマー風の映画予告BGMと変形音に変わる",
+  "rewatch": true,
+  "rewatch_why": "後半の映画パロディへの急な切り替わりのインパクトが大きいため。",
+  "share": true,
+  "share_why": "マイクラのプレイから映画のパロディへ急展開するギャップが面白いため。",
+  "why": "マイクラの専門知識がなくても、水に入って溺れそうになったら映画のパロディが始まるという単純明快なボケが誰にでも理解できるから。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツが賢いアイディアを思いつく?",
+   "views": 1084589,
+   "sec": 21,
+   "at": "2025-11-30T07:58:51Z"
+  }
+ },
+ "VNH4Y0jkzbY": {
+  "summary": "配信者がドクター・ドーナツのトラップに次々と引っかかり、叫び声をあげて翻弄される様子をとらえた動画。最後は倒されて画面が切り替わる。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "Dream, DrDonut, Bubby",
+  "needs_context": true,
+  "needs_context_what": "DreamやDonutSMPサーバーでのプレイヤー同士の関係性",
+  "non_player_ok": true,
+  "top_title": "Dreamのトラップに引っかかる",
+  "first_frame": "雪景色の中でネザーラックや黒曜石のトラップらしき構造物の前に立つプレイヤーの視点と、左上にゲーム中の配信者のワイプ映像。",
+  "first2s_voice": "不明",
+  "promise": "Dreamの仕掛けたトラップにプレイヤーがどう引っかかり、どんなリアクションをするのか見届けることになる。",
+  "first_event_t": 5.0,
+  "first_event": "プレイヤーが狭い空間に閉じ込められ、叫び声をあげる。",
+  "main_payoff_t": 130.0,
+  "main_payoff": "最後についに倒されて画面が赤くなり、「Title Screen」のメニューが表示される。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 5.0,
+    "what": "トラップに閉じ込められて叫ぶ"
+   },
+   {
+    "t": 19.0,
+    "what": "アイテムを失いながら必死にもがく"
+   },
+   {
+    "t": 130.0,
+    "what": "ついに倒されてゲームオーバー画面になる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜132.0",
+  "narration_chars": 0,
+  "text_amount": "多い",
+  "music": "ゲーム内の効果音や足音、プレイヤーの叫び声が中心。",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": true,
+  "share_why": "配信者の激しいリアクションが面白いため、友達に送りたくなる。",
+  "why": "マイクラのルールを知らなくても、絶叫するリアクションの面白さが直感的に伝わるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "Dreamがドクタードーナツを倒す",
+   "views": 1060310,
+   "sec": 94,
+   "at": "2025-12-07T09:47:24Z"
+  }
+ },
+ "w4vASqlDIKw": {
+  "summary": "「ドーナツSMP」にて黒曜石50万個で作られた宇宙船が配信者に披露され、その圧倒的なクオリティと規模に驚愕する様子が収められています。最後に9.96点という高評価が与えられます。",
+  "kind": "建築・作品",
+  "emotion": "すごい",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "ドーナツSMPというサーバーや、黒曜石を大量に使って建築する文脈",
+  "non_player_ok": true,
+  "top_title": "理想の船",
+  "first_frame": "黒曜石の壁の上をダイヤモンド装備のキャラクターが歩いている場面",
+  "first2s_voice": "総ブロック数50万、荒らし対策のために黒曜石で作られた宇宙戦艦をドーナツSMPで作った視聴者たち",
+  "promise": "黒曜石で作られた巨大な宇宙戦艦がどのようなものか見せること",
+  "first_event_t": 8.0,
+  "first_event": "黒曜石で作られた巨大な宇宙戦艦の全体像が映し出される",
+  "main_payoff_t": 26.0,
+  "main_payoff": "作られた宇宙戦艦に対して10点中9.96点という異例の高得点がつけられる",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 8.0,
+    "what": "黒曜石で作られた巨大な宇宙戦艦の全体像の披露"
+   },
+   {
+    "t": 10.0,
+    "what": "配信者が驚きと笑いの声を上げるリアクション"
+   },
+   {
+    "t": 26.0,
+    "what": "看板に9.96点という高得点が書き込まれる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "余韻・説明で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "10.0",
+  "narration_chars": 51,
+  "text_amount": "多い",
+  "music": "盛り上がるゲーム実況風のBGMとリアクションを引き立てる効果音",
+  "rewatch": true,
+  "rewatch_why": "巨大な建築物のディテールを細かく見たくなるため",
+  "share": true,
+  "share_why": "圧倒的な規模のマイクラ建築に驚いた感動を共有できるため",
+  "why": "マイクラを知らなくても、50万個のブロックで作られた巨大な宇宙戦艦のビジュアルとそのクオリティの高さがひと目で伝わるため",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドーナツSMP史上最大戦艦",
+   "views": 1006359,
+   "sec": 29,
+   "at": "2026-04-17T08:50:19Z"
+  }
+ },
+ "jibUjrFjNgg": {
+  "summary": "配信者がマイクラ内で視聴者に対して過激な嫌がらせ（ベリ虐）を行い、最後はホラーゲームのような演出で返り討ちにあう動画です。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "LookOut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ベリ虐という概念",
+  "first_frame": "暗い夜のマイクラの雪原で、チャットやスマイルマークのキャラクターが浮かび、左上に配信者の顔のワイプ画面がある",
+  "first2s_voice": "リリティを58秒間ブチギレさせるという男",
+  "promise": "配信者が視聴者をどのように怒らせて、どんな結末を迎えるのかを見る人が待つことになります。",
+  "first_event_t": 1.5,
+  "first_event": "配信者がマイクラ内で相手を挑発する言葉を放つ。",
+  "main_payoff_t": 46.0,
+  "main_payoff": "ホラーゲームのような不気味な敵が襲いかかってきて、ショットガンで撃退する。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 11.0,
+    "what": "上空から雷のような攻撃を落として笑う"
+   },
+   {
+    "t": 22.0,
+    "what": " gravelで相手を埋めて追い詰める"
+   },
+   {
+    "t": 46.0,
+    "what": " 突如現れたホラーゲームの敵をショットガンで撃ち倒す"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜59.0",
+  "narration_chars": 0,
+  "text_amount": "多い",
+  "music": "ゲーム内の足音や銃声、ホラー演出の効果音、笑い声が使われています。",
+  "rewatch": true,
+  "rewatch_why": "後半のホラー展開への急な切り替わりや、配信者のオーバーなリアクションをもう一度確認したくなるからです。",
+  "share": true,
+  "share_why": "シュールで激しいやり取りと突然のホラー展開のギャップが面白いため、友人に送りたくなるからです。",
+  "why": "マイクラのゲーム画面だけでなく、実写のリアクションやホラーゲームのパロディ要素が含まれており、ゲームを知らなくても勢いで楽しめます。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ベリティを58秒間ブチギレさせる",
+   "views": 11478704,
+   "sec": 58,
+   "at": "2026-06-29T19:16:18Z"
+  }
+ },
+ "N16RhQNzL6Q": {
+  "summary": "クリエイティブモードにしても容赦なく襲ってくるベリティという存在に、配信者がパニックになりながらエリトラで逃げ惑う様子を描いています。",
+  "kind": "こわい",
+  "emotion": "こわい",
+  "people": "不明",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ベリティに／クリエの意味ない",
+  "first_frame": "怪物の不気味な顔と、左上に配信者のワイプ、画面下に操作メニューと体力バーが表示されている場面",
+  "first2s_voice": "ベリティにクリエで対抗しようと",
+  "promise": "クリエイティブモードを使っても安全ではない状況で、怪物のベリティからどう逃げるのか期待させる",
+  "first_event_t": 2.0,
+  "first_event": "配信者がメニューを開いてゲームモードをクリエイティブに変更し、チートを有効にした",
+  "main_payoff_t": 46.0,
+  "main_payoff": "クリエイティブモードにしてエリトラで空を飛んで逃げようとするも、ベリティがどこまでも追いかけてくる",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 19.0,
+    "what": "クリエイティブモードなのにベリティが覚醒して襲ってきた"
+   },
+   {
+    "t": 36.0,
+    "what": "家に逃げ帰ってショットガンで撃退しようとしたが失敗した"
+   },
+   {
+    "t": 46.0,
+    "what": "再びクリエイティブとエリトラで空へ逃げたが執拗に追跡されている"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0秒〜",
+  "narration_chars": 0,
+  "text_amount": "多い",
+  "music": "不気味なホラー風の音楽と、緊迫感をあおる叫び声や効果音が使われている",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "ホラーゲーム的な恐怖とパニックの様子が直感的に伝わるため、マイクラを知らない人でも楽しめます。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ベリティ vs クリエイティブモード",
+   "views": 8563928,
+   "sec": 82,
+   "at": "2026-06-25T20:00:29Z"
+  }
+ },
+ "SEsuAjIkDJM": {
+  "summary": "ドクター・ドゥナッツがエンドクリスタルを5分以上重ねて巨大な爆発を起こす。空高く吹き飛ばされて3100ブロック以上の高さに到達する。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "すごい",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "クリスタル史上最大の核実験",
+  "first_frame": "ドクター・ドゥナッツがエンドクリスタルを重ねている様子",
+  "first2s_voice": "ドクター・ドゥナッツがエンドクリスタルを5分間重ねて爆発させます。",
+  "promise": "エンドクリスタルを大量に重ねてどれほどの爆発が起きるのか見届ける。",
+  "first_event_t": 10.0,
+  "first_event": "カウントダウンが終了して実験が始まる。",
+  "main_payoff_t": 33.0,
+  "main_payoff": "巨大な爆発によりプレイヤーが空高く打ち上げられ、3100ブロックを超える高さまで一瞬で到達した。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 33.0,
+    "what": "エンドクリスタルの爆発で3100ブロック以上の高さまで吹き飛ばされる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜52.0",
+  "narration_chars": 26,
+  "text_amount": "普通",
+  "music": "緊張感のあるカウントダウンのBGMから爆発音へと切り替わる。",
+  "rewatch": true,
+  "rewatch_why": "どこまで高く飛ばされるのか、数字のインフレの凄まじさをもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "あり得ない高さまで吹き飛ばされる瞬間が直感的で分かりやすく、笑えるから。",
+  "why": "マイクラの知識がなくても、爆発で一瞬にして空の彼方まで吹き飛ばされる異常な光景だけで十分に楽しめるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツのエンドクリスタル核兵器",
+   "views": 6243222,
+   "sec": 53,
+   "at": "2025-12-12T21:00:35Z"
+  }
+ },
+ "7anq2Q8qWSw": {
+  "summary": "岩盤の下の奈落に落ちてしまったDrDonutが、視聴者のアドバイスを受けながらエンダーパールで脱出を試みる動画です。絶望的な状況から奇跡的に生還し、その動画が100万いいねを獲得したという結末で締めくくられます。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "岩盤の下（奈落）は通常死ぬ場所であることや、エンダーパールを使って壁を抜けるテクニックの存在。",
+  "non_player_ok": false,
+  "top_title": "奈落に落ちた男／衝撃な末路",
+  "first_frame": "岩盤の上に置かれたトロッコと、左上に配信者の顔が映っている画面。",
+  "first2s_voice": "岩盤の上に置かれたトロッコになぜか乗って",
+  "promise": "奈落に落ちてしまった男が、どのようにしてその危機を脱するのかを見届けること。",
+  "first_event_t": 8.0,
+  "first_event": "トロッコから降りた瞬間に岩盤をすり抜け、奈落へと落下し始める。",
+  "main_payoff_t": 115.0,
+  "main_payoff": "何度も失敗を繰り返した末、エンダーパールで岩盤の上へとワープし生還を果たす。",
+  "payoffs": 5,
+  "payoff_list": [
+   {
+    "t": 8.0,
+    "what": "岩盤を突き抜けて奈落に落ち、配信者が絶叫する。"
+   },
+   {
+    "t": 40.0,
+    "what": "エンダーパールを投げて岩盤のブロック内にめり込む。"
+   },
+   {
+    "t": 105.0,
+    "what": "岩盤の中で窒息ダメージを受け、不死のトーテムが発動する。"
+   },
+   {
+    "t": 115.0,
+    "what": "岩盤の上に戻ることに成功し、配信者が驚愕する。"
+   },
+   {
+    "t": 120.0,
+    "what": "この一連の動画が100万いいねを獲得したことが明かされる。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "余韻・説明で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": 8.0,
+  "narration_chars": 335,
+  "text_amount": "普通",
+  "music": "緊迫したナレーションに、後半は視聴者が流したゲーム内のレコード音楽が重なる。",
+  "rewatch": true,
+  "rewatch_why": "絶望的な状況から生還するまでの細かい手順や、配信者のリアクションを再度確認したくなるため。",
+  "share": true,
+  "share_why": "100万いいねという驚異的な数字と、それに見合う劇的な脱出劇を共有したくなるため。",
+  "why": "マイクラの「岩盤」や「奈落」という仕様を知らないと、どれほど絶望的な状況からの生還なのかが伝わりづらいため。",
+  "_model": "gemini-3-flash-preview",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "奈落脱出",
+   "views": 5097367,
+   "sec": 82,
+   "at": "2025-10-23T06:00:13Z"
+  }
+ },
+ "Sl6kP-APNto": {
+  "summary": "絶体絶命のトラップに落とされたプレイヤーが、アイテムを駆使して生き残り、仕掛けた相手を返り討ちにする動画です。",
+  "kind": "いたずら・トラップ",
+  "emotion": "スカッと",
+  "people": "無し",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "不死身と呼ばれた男／vs キッズのトラップ",
+  "first_frame": "マイクラの家の前で、入り口のドアに向かっている画面",
+  "first2s_voice": "家に入ろうと心のドアを開けたら待っていたのはキッズ達が作ったトラップでした",
+  "promise": "深い穴のトラップに落とされたプレイヤーが、無事に生還できるかを見守ること",
+  "first_event_t": 0.2,
+  "first_event": "家の床が抜けて、深い奈落の底へと落下し始める",
+  "main_payoff_t": 44.0,
+  "main_payoff": "ウィンドチャージを足元に連射して穴を駆け上がり、見事に地上への脱出を果たす",
+  "payoffs": 4,
+  "payoff_list": [
+   {
+    "t": 0.2,
+    "what": "隠しトラップで深い穴に落とされる"
+   },
+   {
+    "t": 17.0,
+    "what": "落下死寸前で水バケツを使い、着地ダメージを回避する"
+   },
+   {
+    "t": 44.0,
+    "what": "ウィンドチャージを駆使して穴から飛び出す"
+   },
+   {
+    "t": 62.0,
+    "what": "待ち伏せていた敵プレイヤーたちを全員返り討ちにする"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": 17.0,
+  "narration_chars": 210,
+  "text_amount": "多い",
+  "music": "緊迫感のあるBGMと、パニックになる敵プレイヤーたちの叫び声",
+  "rewatch": true,
+  "rewatch_why": "水バケツ着地やウィンドチャージによる上昇など、高度なテクニックを再確認するため",
+  "share": true,
+  "share_why": "卑怯な罠を仕掛けた相手を実力で圧倒する、勧善懲悪な結末が非常に爽快だから",
+  "why": "言葉がわからなくても「絶体絶命からの逆転劇」という構図が視覚的に分かりやすく、アクションとしての見応えがあるため。",
+  "_model": "gemini-3-flash-preview",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "flamefragsがハードコアSMPでトラップを仕掛けたキッズをBANさせる(Unstable SMP)",
+   "views": 4737772,
+   "sec": 64,
+   "at": "2025-12-02T06:00:25Z"
+  }
+ },
+ "HtTJSjhshm8": {
+  "summary": "配信者がマイクラのサーバー内で最大の建築物を発見し、中にいる他のプレイヤーたちに驚きつつも交流する様子。サーバーの広大さや偶然の出会いが描かれている。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "サーバーの規模感や、半無法地帯という特殊なルールの文脈を知っている必要がある。",
+  "non_player_ok": false,
+  "top_title": "理想の拠点",
+  "first_frame": "エリトラで空を飛ぶプレイヤーの画面と、左上にリアクションする男性の顔ワイプ",
+  "first2s_voice": "ドーナッツSMP史上最大の神建築を見つけたドクター・ドーナッツ",
+  "promise": "ドクター・ドーナッツが発見した巨大な拠点の中で何が起きるのかを見せる。",
+  "first_event_t": 11.0,
+  "first_event": "空の彼方に巨大な建築物のシルエットを発見する。",
+  "main_payoff_t": 38.0,
+  "main_payoff": "巨大な拠点の内部で、他のプレイヤーたちに偶然遭遇して驚く。",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 17.0,
+    "what": "巨大なタワー状の建築物の全景が画面に映る"
+   },
+   {
+    "t": 38.0,
+    "what": "内部に複数のプレイヤーがいて会話になる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜52.0",
+  "narration_chars": 51,
+  "text_amount": "普通",
+  "music": "緊張感のあるBGMとゲーム内の効果音",
+  "rewatch": true,
+  "rewatch_why": "広大な建築物のスケールと、突然のプレイヤーとの遭遇の驚きをもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "マルチプレイでこんな巨大な建築物に偶然遭遇するドラマチックな展開が面白いから。",
+  "why": "マインクラフトの建築のスケールやマルチプレイならではの偶然のドラマが伝わるが、ルールや背景の文脈を少し知る必要がある。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドーナツSMP史上最大建築",
+   "views": 4416232,
+   "sec": 51,
+   "at": "2026-04-13T07:00:22Z"
+  }
+ },
+ "OikKeTokbYE": {
+  "summary": "配信者がマイクラ内で出会った黄色の球体「ベリティ」の不気味な予言や行動に翻弄され、恐怖の結末へと向かう。ベリティの言動や不穏な雰囲気が徐々にシュールからホラーへと変化していく。",
+  "kind": "こわい",
+  "emotion": "こわい",
+  "people": "不明",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ベリティとの／出会い",
+  "first_frame": "引っ越し用の段ボール箱とダンボールのテクスチャが置かれたマイクラの森の風景",
+  "first2s_voice": "ボクはベリティ！ おたすけフレンドだよ。何でも聞いて、ボクは全部知ってるから",
+  "promise": "黄色い球体ベリティとの奇妙なやり取りや、その予言がどうなるのかを見届ける",
+  "first_event_t": 8.0,
+  "first_event": "配信者がベリティにフランスの首都を尋ねると「パリ！」と答えた",
+  "main_payoff_t": 105.0,
+  "main_payoff": "ベッドで眠ろうとするとベリティが近くにいて眠れず、画面に不気味な化け物が現れる",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 33.0,
+    "what": "ベリティが「3日後に何かが来る」と不吉な予言をする"
+   },
+   {
+    "t": 56.0,
+    "what": "ベリティの姿が見えなくなり不穏な音楽が流れる"
+   },
+   {
+    "t": 105.0,
+    "what": "外に不気味な細長い化け物が現れ、ベリティの「ハロー！」という声が響く"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜130.0",
+  "narration_chars": 350,
+  "text_amount": "多い",
+  "music": "不穏で緊張感を煽るBGMと状況に応じた効果音",
+  "rewatch": true,
+  "rewatch_why": "ベリティの不気味な予言や伏線を確認したくなるため",
+  "share": true,
+  "share_why": "短編ホラーとして展開が面白く、誰かに見せたくなるから",
+  "why": "マイクラのシステムを利用した不気味なホラー演出が誰にでもわかりやすく伝わるから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ハロー ボクはベリティ!",
+   "views": 4127082,
+   "sec": 89,
+   "at": "2026-06-24T21:00:19Z"
+  }
+ },
+ "8sGEwroL68U": {
+  "summary": "Dreamが披露した空中でのボート作成と着地に、DrDonutが挑戦する動画です。最初は失敗しますが、コマンドで速度を落として見事に成功させます。",
+  "kind": "技・神プレイ",
+  "emotion": "すごい",
+  "people": "Dream, DrDonut",
+  "needs_context": true,
+  "needs_context_what": "Dreamが過去に披露した、落下中に作業台でボートを作って着地する神業の難易度",
+  "non_player_ok": true,
+  "top_title": "ヤラセを疑う／伝説の着地",
+  "first_frame": "左上に実況者の顔、中央にマイクラの塔、下に「空中クラフト」の文字",
+  "first2s_voice": "Dream's mid-air craft boat landing, attempting DrDonut",
+  "promise": "落下中にボートをクラフトして着地できるかどうか",
+  "first_event_t": 0.4,
+  "first_event": "一回目の挑戦でボートを作れずに落下死する",
+  "main_payoff_t": 21.0,
+  "main_payoff": "スローモーションの中で正確にボートをクラフトし、地面スレスレで設置して着地に成功する",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 0.4,
+    "what": "落下死する失敗シーン"
+   },
+   {
+    "t": 21.0,
+    "what": "空中クラフト着地に成功する"
+   }
+  ],
+  "dead_time": [
+   [
+    5.0,
+    8.0
+   ]
+  ],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": 0.0,
+  "narration_chars": 0,
+  "text_amount": "普通",
+  "music": "失敗時は静かだが、成功時は緊迫感のあるリズムの音楽が流れる",
+  "rewatch": true,
+  "rewatch_why": "スローモーションでのクラフトの手さばきが鮮やかで何度も見たくなるため",
+  "share": true,
+  "share_why": "マイクラ史上最も有名な神業の一つを再現しているため",
+  "why": "落下しながらアイテムを作るという視覚的な凄さが、ゲームのルールを知らなくても伝わるため",
+  "_model": "gemini-3-flash-preview",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "神業",
+   "views": 3844793,
+   "sec": 23,
+   "at": "2026-06-20T04:41:32Z"
+  }
+ },
+ "h09GaCbmq_g": {
+  "summary": "配信者がマイクラの地下を掘っていると、偶然にも荒らされていない他人の拠点を発見する。チェストの中身を見て驚愕する。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "マルチプレイサーバーで他人の拠点を荒らされずに見つけることがどれほど稀で幸運であるか",
+  "non_player_ok": true,
+  "top_title": "掘って5分で／拠点発見",
+  "first_frame": "上がっている配信者の顔の映像、下がマイクラの地下を暗い通路を歩いている視点映像、上に「掘って5分で拠点発見」の見出し",
+  "first2s_voice": "野良の拠点を荒らされてない状態で発掘するドクタードーナッツ",
+  "promise": "荒らされていない拠点を発見して、中から何が見つかるのかを見せる",
+  "first_event_t": 3.7,
+  "first_event": "エンダーパールを投げて壁の向こうに移動する",
+  "main_payoff_t": 13.0,
+  "main_payoff": "壁の向こうに他人の綺麗に建てられた秘密基地を発見し、チェストの中身を確認して驚く",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 3.7,
+    "what": "エンダーパールを使って壁の向こうへ移動する"
+   },
+   {
+    "t": 13.0,
+    "what": "荒らされていない他人の拠点を発見し、チェストのアイテムを確認する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜22.4",
+  "narration_chars": 34,
+  "text_amount": "多い",
+  "music": "緊張感のあるマイクラのゲームBGMと効果音",
+  "rewatch": true,
+  "rewatch_why": "拠点の中身や偶然の発見の驚きをもう一度確認したくなるから",
+  "share": true,
+  "share_why": "マルチプレイで奇跡的なレア拠点を見つける瞬間の驚きを共有したくなるから",
+  "why": "ゲームのルールを細かく知らなくても、隠された秘密基地を偶然見つけるワクワク感がダイレクトに伝わるから",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "拠点",
+   "views": 3729218,
+   "sec": 23,
+   "at": "2026-05-22T13:19:43Z"
+  }
+ },
+ "x4_mssmyhMc": {
+  "summary": "ドクター・ドーナツが積み上げた砂の芸術が崩れる様子を見守る動画です。",
+  "kind": "建築・作品",
+  "emotion": "気持ちいい",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "視聴者維持率高そうな砂のジャンプ台",
+  "first_frame": "配信者のワイプと、ピラミッド状に積み上げられた大量の砂ブロック、足元の溶岩などが映っている。",
+  "first2s_voice": "ドクター・ドーナツが満足感の高い建築というかアートを見るで",
+  "promise": "この大量の砂がどのように崩れるのか、あるいはジャンプ台としてどう機能するのかを見るのを待つことになる。",
+  "first_event_t": 1.0,
+  "first_event": "上層の砂が崩れ始める。",
+  "main_payoff_t": 10.0,
+  "main_payoff": "積まれていた砂が次々と崩落し、最後に特定の砂だけが残る。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 10.0,
+    "what": "大量の砂が崩れて消え、一部の砂だけが残る"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0〜12.0",
+  "narration_chars": 28,
+  "text_amount": "普通",
+  "music": "リズミカルなBGMが流れている",
+  "rewatch": true,
+  "rewatch_why": "砂が崩れていく心地よいビジュアルをもう一度見たくなるため。",
+  "share": true,
+  "share_why": "砂が崩落する映像の気持ちよさを共有したくなるため。",
+  "why": "マインクラフトの砂の物理挙動と崩落の美しさは、マイクラを遊ばない人にも直感的に伝わるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドーナツSMPで満足度高い建築を見るドクタードーナツ",
+   "views": 3384722,
+   "sec": 14,
+   "at": "2025-12-12T23:01:22Z"
+  }
+ },
+ "0wtDW0G06wY": {
+  "summary": "Parrotが家に仕掛けた感圧板とチェストの仕組みを使い、侵入者がまだ家の中にいることを推理する動画です。1回しか感圧板が踏まれていないことから、入ったきり出ていないことに気づき、実際に家の中で侵入者を見つけます。",
+  "kind": "いたずら・トラップ",
+  "emotion": "意外・驚き",
+  "people": "Parrot, Leo, Itz",
+  "needs_context": true,
+  "needs_context_what": "感圧板を踏むと信号が出るというマイクラの基本仕様と、Parrotという有名なプレイヤーの背景。",
+  "non_player_ok": true,
+  "top_title": "家の中に人がいるのを／Parrotが当てる",
+  "first_frame": "穴の中に大量の豚が詰め込まれている様子",
+  "first2s_voice": "天才プレイヤーParrotの推測は非常に正確です。",
+  "promise": "Parrotがどのようにして家の中の侵入者を特定するのかを見守ること。",
+  "first_event_t": 3.5,
+  "first_event": "家の建築時に地下に隠したレッドストーン回路の解説が始まる。",
+  "main_payoff_t": 54.0,
+  "main_payoff": "家の窓から中を覗くと、透明化が解けた侵入者が立っているのを見つける。",
+  "payoffs": 4,
+  "payoff_list": [
+   {
+    "t": 11.0,
+    "what": "玄関の感圧板が地下を通って遠くのチェストに繋がっていることが明かされる。"
+   },
+   {
+    "t": 19.0,
+    "what": "誰かがドアを通るたびに、チェストに土ブロックが1つ追加される仕組みが示される。"
+   },
+   {
+    "t": 37.0,
+    "what": "「普通は入って出るから2つ増えるはずが、1つしか増えていない」という鋭い推理が披露される。"
+   },
+   {
+    "t": 54.0,
+    "what": "窓から家の中を覗くと、実際に侵入者が潜んでおり、ジャンプスケアのようなオチになる。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": false,
+  "reaction_t": "無し",
+  "narration_chars": 380,
+  "text_amount": "多い",
+  "music": "謎解きのようなミステリアスなBGMから、最後は不穏な音に変わる。",
+  "rewatch": true,
+  "rewatch_why": "推理のロジックが完璧なので、その仕組みをもう一度確認したくなる。",
+  "share": true,
+  "share_why": "鮮やかな推理と、シンプルながら強力なトラップのアイデアが面白いから。",
+  "why": "算数のような単純な論理で侵入者を追い詰める様子が、ゲームの知識がなくても理解しやすく面白い。",
+  "_model": "gemini-3-flash-preview",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "パロットの天才的な推理(Unstable SMP)",
+   "views": 3261220,
+   "sec": 58,
+   "at": "2025-12-03T06:00:00Z"
+  }
+ },
+ "4RLf4uSpAss": {
+  "summary": "Wemmbuが軌道爆撃砲を使って街を破壊し、ライバルを脅して楽しむ動画。",
+  "kind": "いたずら・トラップ",
+  "emotion": "笑える",
+  "people": "Wemmbu, FlameFrags",
+  "needs_context": true,
+  "needs_context_what": "サーバーの人間関係や軌道爆撃砲というMod要素",
+  "non_player_ok": true,
+  "top_title": "Wemmbuが軌道爆撃砲で破壊",
+  "first_frame": "マイクラの村の外観とWemmbuのキャラクターアバター",
+  "first2s_voice": "軌道爆撃砲を使ってWemmbuが街を破壊します",
+  "promise": "軌道爆撃砲でどのように街が破壊されるのかを見せること",
+  "first_event_t": 2.5,
+  "first_event": "空に円形のブロック（軌道爆撃砲）が出現し始める",
+  "main_payoff_t": 113.3,
+  "main_payoff": "別の城のような建物も軌道爆撃砲で爆撃される",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 2.5,
+    "what": "軌道爆撃砲の出現"
+   },
+   {
+    "t": 24.1,
+    "what": "街の上空での爆撃"
+   },
+   {
+    "t": 113.3,
+    "what": "別の城への爆撃"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "5.6, 28.0, 109.1",
+  "narration_chars": 0,
+  "text_amount": "多い",
+  "music": "緊張感をあおるBGMと爆発の効果音",
+  "rewatch": true,
+  "rewatch_why": "圧倒的な破壊のスケールとプレイヤー間のコミカルなやり取りが面白いから",
+  "share": true,
+  "share_why": "チート級の武器で街を破壊するシュールで派手な映像だから",
+  "why": "マイクラに詳しくなくても、街が派手に粉々に破壊される様子は視覚的なインパクトが大きいから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "Wemmbuが軌道爆撃砲でUnstable SMPを破壊",
+   "views": 3111993,
+   "sec": 76,
+   "at": "2025-12-05T06:00:03Z"
+  }
+ },
+ "E6K123Unu8A": {
+  "summary": "マイクラ非公式ランキング1位で「世界最強」とされるMarlowと、ドクター・ドーナツがPvP対決をする。ドクター・ドーナツがエリトラを使った奇襲で世界最強に勝利する。",
+  "kind": "対決・PVP",
+  "emotion": "すごい",
+  "people": "Marlow, ドクター・ドーナツ",
+  "needs_context": true,
+  "needs_context_what": "MarlowがクリスタルPvPの世界最強プレイヤーであること",
+  "non_player_ok": true,
+  "top_title": "世界最強MarlowのクリスタルPvP...／ドクター・ドーナツ vs Marlow",
+  "first_frame": "マインクラフトのPvPの様子と、上部に「世界最強MarlowのクリスタルPvP...」という見出し",
+  "first2s_voice": "トリーモを遥かに超える実力を持つ世界最強プレイヤーMarlowのプレイ動画",
+  "promise": "世界最強のプレイヤーのクリスタルPvPの戦いと、その対戦結果が見られること",
+  "first_event_t": 11.0,
+  "first_event": "ドクター・ドーナツとMarlowの対戦が始まる",
+  "main_payoff_t": 28.0,
+  "main_payoff": "ドクター・ドーナツがエリトラで突撃して世界最強のMarlowを撃破する",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 28.0,
+    "what": "ドクター・ドーナツが世界最強のMarlowに勝利する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "13.0秒から",
+  "narration_chars": 120,
+  "text_amount": "多い",
+  "music": "緊張感のあるBGMとPvPの爆発音・戦闘音が鳴り響く",
+  "rewatch": true,
+  "rewatch_why": "世界最強プレイヤーがどうやって倒されるのかの瞬間をもう一度確認したくなるから",
+  "share": true,
+  "share_why": "格上の世界最強プレイヤーを下剋上する瞬間がドラマチックだから",
+  "why": "ゲームのルールを細かく知らなくても、ランキング1位の最強プレイヤーを相手が逆転勝ちする爽快感が伝わるから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツ vs 世界最強プレイヤーMarlow",
+   "views": 3043040,
+   "sec": 32,
+   "at": "2025-11-29T03:00:17Z"
+  }
+ },
+ "thUaSFECndY": {
+  "summary": "Geometry Dashの世界一難しいステージに挑む配信者の挑戦を描いた動画。幾度もの失敗を経てついにクリアを達成する。",
+  "kind": "技・神プレイ",
+  "emotion": "すごい",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "Geometry Dashというゲームの難しさや、このステージの異常な難度",
+  "non_player_ok": true,
+  "top_title": "世界一難しい／ステージ",
+  "first_frame": "配信者のワイプ画面とGeometry Dashのゲーム画面、および「世界一難しいステージ」というテロップ",
+  "first2s_voice": "世界一難しいゲームで世界一難しいステージを攻略するドクタードーナツ",
+  "promise": "世界一難しいゲームの世界一難しいステージをクリアする瞬間を見届けること",
+  "first_event_t": 4.1,
+  "first_event": "152回目のジャンプに失敗してブロックに激突する",
+  "main_payoff_t": 32.1,
+  "main_payoff": "ついにステージをクリアし、「オーマイガッシュ」と歓声をあげて大喜びする",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 32.1,
+    "what": "ステージをクリアする"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "24.5",
+  "narration_chars": 47,
+  "text_amount": "多い",
+  "music": "緊張感のあるゲームBGMと、クリア時の効果音・歓声",
+  "rewatch": true,
+  "rewatch_why": "凄まじい回数の挑戦の果てに本当にクリアできる瞬間をもう一度見たくなるため",
+  "share": true,
+  "share_why": "ゲームの圧倒的な難度とクリアの瞬間のドラマチックな喜びが伝わるため",
+  "why": "ゲームのルールや背景を詳しく知らなくても、カウンターの数字の大きさとクリア時の喜びから凄さが直感的に伝わるため",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "世界一難しいゲーム",
+   "views": 2764383,
+   "sec": 35,
+   "at": "2026-02-14T06:00:55Z"
+  }
+ },
+ "yKVh_uHSX4I": {
+  "summary": "管理者が作成した偽拠点にチート使用者が一直線に向かい、奇跡的に見破ってスホナーを回収して逃走する動画です。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut, NoLimitDash",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "管理者監視中",
+  "first_frame": "洞窟内でオレンジ色の服を着たプレイヤーと、画面左上のウェブカメラに映る男性の姿",
+  "first2s_voice": "異次元拠点てチーたーを釣るドクターキドーナツSMP期間にし、一攫千金狙い拠点をさがしているこのオーガ離席拠点に直線でたどり着けばちと確定します魚",
+  "promise": "管理者が仕掛けた偽拠点に、チート使用者が本当にやってくるのかという期待を生じさせます。",
+  "first_event_t": 6.0,
+  "first_event": "チート使用者が偽拠点へ一直線に向かい始める",
+  "main_payoff_t": 32.0,
+  "main_payoff": "チート使用者が偽拠点をスルーしかけた後に引き返し、スホナーを強奪して即座にログアウトします。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 6.0,
+    "what": "チート使用者が偽拠点へ向かう"
+   },
+   {
+    "t": 19.0,
+    "what": "偽拠点を一度スルーして通り過ぎる"
+   },
+   {
+    "t": 27.0,
+    "what": "戻ってきてスホナーを破壊しログアウトする"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "35.0",
+  "narration_chars": 78,
+  "text_amount": "多い",
+  "music": "緊張感のあるBGMとゲーム内の環境音、驚きの効果音",
+  "rewatch": true,
+  "rewatch_why": "スルーしたと見せかけて戻ってくる一連の予想外の展開を確認したくなるからです。",
+  "share": true,
+  "share_why": "管理者の監視を潜り抜けてチート使用者が巧妙にアイテムを強奪するハプニングが面白いからです。",
+  "why": "管理者が罠を仕掛けて監視しているというシチュエーションがドラマ仕立てで分かりやすいためです。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "んん〜どなｧｧウｯｯ!!!!🤏😎",
+   "views": 2507801,
+   "sec": 37,
+   "at": "2026-05-18T06:30:33Z"
+  }
+ },
+ "bVn5aOhyFCM": {
+  "summary": "クッションを使ったマイクラの最速移動方法を検証し、その驚異的な速さに配信者が驚く動画。新アイテムであるクッションの意外な移動性能が明かされる。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "新アイテムクッションを使った最速移動方法を見るとくたあどなっつ",
+  "first_frame": "インカメラに映るヘッドホンをつけた配信者の顔と、その下のクッションを使ったマイクラの移動映像。",
+  "first2s_voice": "新アイテムクッションを使った最速移動方法を見るとくたあどなっつ",
+  "promise": "クッションを使った最速移動方法がどれほど速いのかが見られるという期待。",
+  "first_event_t": 3.8,
+  "first_event": "プレイヤーがクッションの上を進み始める。",
+  "main_payoff_t": 11.2,
+  "main_payoff": "馬やボート、さらにはエリトラより速く見えるほどの高速移動を配信者が目撃して驚愕する。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 11.2,
+    "what": "エリトラより速く見えるほどの高速移動に配信者が驚く。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-15.0",
+  "narration_chars": 35,
+  "text_amount": "普通",
+  "music": "ゲームプレイ音と実況の音声が中心で、BGMは控えめ。",
+  "rewatch": true,
+  "rewatch_why": "クッションの移動速度が本当にそこまで速いのか、映像の動きをもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "マイクラの新しい移動テクニックとして友達に教えたくなるから。",
+  "why": "ゲームの移動スピードという誰にでも分かりやすい驚きがメインであるため、マイクラを知らなくても直感的に楽しめる。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "クッションのつかいかた",
+   "views": 2375832,
+   "sec": 16,
+   "at": "2026-07-09T10:14:26Z"
+  }
+ },
+ "awqev6zsXRY": {
+  "summary": "管理者がチーター疑惑のあるプレイヤーを疑い、証拠を問い詰めるショート動画。プレイヤーは言い逃れしようとするが、管理者の厳しい追求にタジタジになる。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "DrDonut, Dream",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "管理者の圧",
+  "first_frame": "マイクラの暗い洞窟にいるプレイヤーと、ワイプ画面で不安そうな表情を浮かべる実況者の男性。",
+  "first2s_voice": "チーターか冤罪するドクタードーナツ検察官",
+  "promise": "管理者に疑われたプレイヤーがどうやって言い逃れるのか、それともBANされるのか見届けることになる。",
+  "first_event_t": 1.0,
+  "first_event": "プレイヤーの不審な動きを発見した実況者が、チャットやボイスチャットで問い詰め始める。",
+  "main_payoff_t": 41.0,
+  "main_payoff": "プレイヤーが使用している設計図の元ネタを聞かれ、思わず笑いながら白状してしまう。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 22.0,
+    "what": "設計図に必要な膨大な材料をペラペラと暗唱し始める"
+   },
+   {
+    "t": 41.0,
+    "what": "設計図の元ネタをバラしてしまい気まずそうに笑う"
+   },
+   {
+    "t": 53.0,
+    "what": "なぜか急にリログした理由をしどろもどろに説明する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜1:20",
+  "narration_chars": 200,
+  "text_amount": "普通",
+  "music": "緊張感をあおるようなBGMと、要所で使われる笑い声の効果音。",
+  "rewatch": true,
+  "rewatch_why": "プレイヤーの怪しい挙動と言い訳の噛み合わなさや、実況者の絶妙なツッコミをもう一度見たいため。",
+  "share": true,
+  "share_why": "管理者に追求されて焦るプレイヤーのやり取りがユーモラスで、ゲーム好きの友人に送りたくなるから。",
+  "why": "ゲーム特有の管理者とプレイヤーのやり取りや、言い訳をする人間臭い面白さが誰にでも伝わるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "逆転裁判",
+   "views": 2218922,
+   "sec": 81,
+   "at": "2026-05-21T08:23:09Z"
+  }
+ },
+ "Vld_G902cME": {
+  "summary": "エリトラとロケット花火を用いた新しい戦闘スタイル「エリトラメイス」で、プレイヤーが敵を瞬殺する様子を収めたクリスタルPvPの切り抜き動画です。",
+  "kind": "対決・PVP",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "クリスタルPvPにおけるエリトラメイスという戦術の新しさや強力さ",
+  "non_player_ok": false,
+  "top_title": "クリスタルPvPの／環境が変わった瞬間",
+  "first_frame": "上がマイクラのゲーム画面、下が配信者の顔と部屋の映像の縦長分割画面",
+  "first2s_voice": "ドクタードーナツがエリトラメイスという名の立体機動装置にボコされます",
+  "promise": "エリトラメイスと呼ばれる新戦術でどのような戦闘が繰り広げられるのか",
+  "first_event_t": 4.0,
+  "first_event": "プレイヤーが上空から急降下し、爆発とともに相手を倒す",
+  "main_payoff_t": 17.0,
+  "main_payoff": "高度な操作を駆使したエリトラメイスによる華麗なキルシーンが映し出される",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 4.0,
+    "what": "エリトラメイスで相手が倒される"
+   },
+   {
+    "t": 13.0,
+    "what": "視点を変えて攻撃側の動きが映る"
+   },
+   {
+    "t": 17.0,
+    "what": "相手を上空から急襲して撃破する瞬間"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜18.0",
+  "narration_chars": 86,
+  "text_amount": "多い",
+  "music": "PvPの緊迫感を高めるBGMと効果音",
+  "rewatch": true,
+  "rewatch_why": "一瞬で決まる高速な戦闘テクニックを細かく確認したくなるから",
+  "share": true,
+  "share_why": "マイクラのPvP環境を変えるほどの新しいテクニックの強さを友達に教えたくなるから",
+  "why": "マイクラのゲームシステムやPvPの文脈を理解していないと、何が起きているのかが視覚的に分かりづらいため",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "エリトラメイスがクリスタルに勝った",
+   "views": 2045637,
+   "sec": 19,
+   "at": "2025-12-14T22:11:48Z"
+  }
+ },
+ "C36PB8D5kmc": {
+  "summary": "配信中にドクタードーナツの本名がばれてしまい、それをからかわれて本人が笑ってしまう様子を収めた動画です。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "本名バレの瞬間",
+  "first_frame": "上が配信者のワイプ、下がマイクラの画面で「本名バレの瞬間」という見出しが大きく書かれています。",
+  "first2s_voice": "本名が配信中にばれたドクタードーナツ",
+  "promise": "配信中にドクタードーナツの本名がどのようにバレてしまうのかを見る人は待ちます。",
+  "first_event_t": 2.2,
+  "first_event": "マイクラのゲーム内でAI生成についての質問に答えながら進んでいます。",
+  "main_payoff_t": 10.9,
+  "main_payoff": "他のプレイヤーに本名をイジられて、配信者が抑えきれずに笑ってしまいます。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 10.9,
+    "what": "マイクラのゲーム内で他のプレイヤーに本名をイジられ、配信者が笑ってしまいます。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜16.1",
+  "narration_chars": 20,
+  "text_amount": "普通",
+  "music": "前半は通常のBGMですが、後半から歌入りの曲が流れます。",
+  "rewatch": true,
+  "rewatch_why": "配信者が急に名前をいじられて焦りながら笑ってしまう面白い瞬間をもう一度見たくなります。",
+  "share": true,
+  "share_why": "配信者の思わぬハプニングと面白リアクションは友人にシェアしたくなるからです。",
+  "why": "マイクラの専門知識がなくても、配信者のハプニングと面白いリアクションだけで十分に楽しめます。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツの本名",
+   "views": 2013325,
+   "sec": 18,
+   "at": "2026-03-29T03:00:11Z"
+  }
+ },
+ "ar3wg3QFFac": {
+  "summary": "ドラえもんがスマブラのような格闘ゲームに参戦し、強力な技やひみつ道具を次々と繰り出して戦う動画です。ゲーム実況者の映像とゲーム画面が上下に配置されています。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "無し",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "22世紀の兵器",
+  "first_frame": "上が実況者の男性のワイプ、下がドラえもんの格闘ゲームのセレクト画面のような背景で、中央に「ドラえもんが」という字幕が表示されています。",
+  "first2s_voice": "ドラえもんが参戦するとこうなります",
+  "promise": "ドラえもんが参戦した格闘ゲームで、どんなぶっ壊れた戦いが繰り広げられるのかを見せること。",
+  "first_event_t": 3.0,
+  "first_event": "赤く光るキャラクターが特殊なエフェクトと共に登場する",
+  "main_payoff_t": 13.0,
+  "main_payoff": "ドラえもんが「これでどうだ！！」の掛け声と共に猛ラッシュを仕掛け、最後はのび太が登場して相手を圧倒するコンボを決める。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 8.0,
+    "what": "ファイイトの合図で戦闘が始まる"
+   },
+   {
+    "t": 13.0,
+    "what": "ドラえもんが連続攻撃を仕掛ける"
+   },
+   {
+    "t": 18.0,
+    "what": "のび太が現れて強力な技を決める"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜28.0",
+  "narration_chars": 35,
+  "text_amount": "普通",
+  "music": "格闘ゲームらしい緊迫感のあるBGMと、打撃音や技のエフェクト音が重なっています。",
+  "rewatch": true,
+  "rewatch_why": "ドラえもんが容赦なく暴れるギャップの激しいコンボアクションをもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "誰もが知るドラえもんのキャラクターが格闘ゲームで無双するシュールで面白いネタ動画だから。",
+  "why": "マイクラの知識がなくても、ドラえもんが格闘ゲームで暴れるシュールなネタとして誰でも楽しめます。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "?",
+   "views": 1870112,
+   "sec": 29,
+   "at": "2026-06-23T10:43:14Z"
+  }
+ },
+ "glSdXhO-Guo": {
+  "summary": "賞金をかけられたプレイヤーが自殺することで賞金を二重取りする裏技を実演し、見事に成功させる。その後、満面の笑みで喜ぶ様子が映されている。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "賞金首システムやリスポーンの仕組み、なぜ自殺するとお金が増えるのかというゲーム内の仕様",
+  "non_player_ok": false,
+  "top_title": "10億円の入手方法",
+  "first_frame": "マイクラのゲーム画面と、ヘッドホンをつけたプレイヤーの顔が映っている",
+  "first2s_voice": "10億円の懸賞金をかけられて天才的な行動に出るドクタードーナツ",
+  "promise": "賞金をかけられたプレイヤーがどうやって10億円を手に入れるのか、その裏技が見られることを期待する",
+  "first_event_t": 6.0,
+  "first_event": "プレイヤーがコマンドで別の場所に移動する",
+  "main_payoff_t": 13.0,
+  "main_payoff": "自殺したことで所持金が2.01Bに増え、10億円の獲得に成功する",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 11.0,
+    "what": "自らエンドクリスタルで爆死する"
+   },
+   {
+    "t": 13.0,
+    "what": "所持金が増えて10億円を獲得する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "16.0",
+  "narration_chars": 51,
+  "text_amount": "普通",
+  "music": "リズミカルなBGMと爆発音などの効果音",
+  "rewatch": true,
+  "rewatch_why": "どのような仕組みでお金が増えたのかを確認したくなるから",
+  "share": true,
+  "share_why": "賞金の稼ぎ方としてユニークでずる賢い裏技だから",
+  "why": "マイクラの特殊なサーバーシステムやコマンドの知識が必要なため、未プレイの人には理解しづらい",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "10億",
+   "views": 1824661,
+   "sec": 22,
+   "at": "2026-04-08T09:20:45Z"
+  }
+ },
+ "kEH5wLvVfXE": {
+  "summary": "マイクラのサーバー管理者が「チート行為」を理由にBANされたことをきっかけに起きた一連の騒動を描いた切り抜き動画。BANされた管理者が戸惑う様子や仲間たちとのやり取りが映されている。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "サーバー管理者であるDrDonutがなぜチート扱いでBANされたのかという背景知識",
+  "non_player_ok": false,
+  "top_title": "管理者がBANされて／どないすんねん",
+  "first_frame": "PVP中のマインクラフトの画面と上部に配信者のワイプ映像、中央上にタイトル字幕",
+  "first2s_voice": "無し",
+  "promise": "管理者がBANされたことでどのような騒動やハプニングが起きるのかを見せる",
+  "first_event_t": 2.0,
+  "first_event": "DrDonutが「Back to Server List」の画面になり14日間のBANを言い渡される",
+  "main_payoff_t": 38.0,
+  "main_payoff": "準備を整えて戦場に戻った後、再び「チート」を理由にBANされてしまう",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 2.0,
+    "what": "1回目のBAN画面が表示される"
+   },
+   {
+    "t": 15.0,
+    "what": "仲間が次々と倒れていくハプニング"
+   },
+   {
+    "t": 38.0,
+    "what": "再びチートでBANされるオチ"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-44.0",
+  "narration_chars": 200,
+  "text_amount": "多い",
+  "music": "緊張感のある戦闘BGMと効果音",
+  "rewatch": true,
+  "rewatch_why": "短時間で何度もBANされる怒涛の展開を確認するため",
+  "share": true,
+  "share_why": "サーバー管理者が理不尽に何度もBANされるシュールなハプニングだから",
+  "why": "マイクラのサーバー運営やチートBANの仕組みを知らないと状況の理不尽さが伝わりにくい。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツ、BAN",
+   "views": 1773925,
+   "sec": 45,
+   "at": "2025-12-08T09:01:24Z"
+  }
+ },
+ "P6ISCCDOWns": {
+  "summary": "マイクラで確率2%の叫ぶヤギを探す男性が、ヤギを大量に繁殖させて一斉に角笛を吹かせる。すると大群のヤギが世界を埋め尽くすような大騒動が起きて叫び声を上げる。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "無し",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "意味分かる？",
+  "first_frame": "ゲーム画面とワイプの配信者の姿",
+  "first2s_voice": "2%の確率でドロップするボウレイの角笛を探す男",
+  "promise": "確率が低い角笛を探すためにどんな珍事が起きるのかを期待させる。",
+  "first_event_t": 6.0,
+  "first_event": "ヤギが角笛をドロップする",
+  "main_payoff_t": 28.0,
+  "main_payoff": "無数のヤギが一斉に角笛を吹き鳴らし、黒と白の世界を埋め尽くす大パニックが起きる。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 6.0,
+    "what": "角笛をドロップする"
+   },
+   {
+    "t": 16.0,
+    "what": "品種改良で別の角笛を手に入れる"
+   },
+   {
+    "t": 28.0,
+    "what": "大量のヤギによる大合唱と世界が埋まる演出"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-40.0",
+  "narration_chars": 70,
+  "text_amount": "普通",
+  "music": "ゲームの環境音に続き、角笛の音やヤギの鳴き声がシュールに重なる",
+  "rewatch": true,
+  "rewatch_why": "ヤギが大量発生するオチのインパクトとカオスな絵面をもう一度見たいため。",
+  "share": true,
+  "share_why": "後半のありえないほどの数のヤギによるカオスな展開がユーモラスだから。",
+  "why": "マイクラの細かい仕様を知らなくても、終盤のシュールで圧倒的なヤギの大群のインパクトだけで十分に笑えるから。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "地上 vs ネザー...",
+   "views": 1698498,
+   "sec": 42,
+   "at": "2026-12-04T08:50:23Z"
+  }
+ },
+ "igdg807nZig": {
+  "summary": "配信者が過去の自分のサーバー「ドクター・ドーナツ」の拠点跡地を訪れ、隠された驚きのトラップや構造を発見してリアクションする動画です。1年前のプレイと比較しながら進行します。",
+  "kind": "ネタ・寸劇",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "Donutsmpというマイクラサーバーの過去の出来事や、そこでドクター・ドーナツが行ったプレイの文脈",
+  "non_player_ok": false,
+  "top_title": "聖地巡礼",
+  "first_frame": "暗い地下空間で木材や砂ブロックが配置された場所をプレイヤーが歩いている様子",
+  "first2s_voice": "過去を思い出すドクタードーナツ",
+  "promise": "過去のサーバーの「聖地」でどんな懐かしい場所やネタが見つかるのかを見る",
+  "first_event_t": 1.9,
+  "first_event": "1年前のクリップ映像との比較が始まり、かつてのプレイヤーの行動が映し出される",
+  "main_payoff_t": 20.0,
+  "main_payoff": "過去の拠点跡地の地下で大量のトーテムや予想外の仕掛けを発見し、本物かどうか混乱して驚く",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 5.2,
+    "what": "1年前の自分と遭遇する過去の映像が流れる"
+   },
+   {
+    "t": 11.8,
+    "what": "現在の視点で同じ場所を歩いていて敵に襲われるかのようなハプニングが起きる"
+   },
+   {
+    "t": 20.0,
+    "what": "隠し部屋のような場所で大量のアイテムや仕掛けに驚愕する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "途中で切れる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-24.0",
+  "narration_chars": 16,
+  "text_amount": "多い",
+  "music": "感傷的なバックミュージックとマイクラの環境音、ショック時の効果音",
+  "rewatch": true,
+  "rewatch_why": "過去の映像と現在のリアクションの対比や、発見される仕掛けの細部をもう一度確認したくなるから",
+  "share": true,
+  "share_why": "マイクラ配信者としての過去の思い出や、サプライズ的な地下の仕掛けが面白いから",
+  "why": "マイクラのマルチサーバー文化や配信者の内輪ネタの文脈を知らないと、何に驚いているのか理解しにくいため",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "これって..",
+   "views": 1603220,
+   "sec": 25,
+   "at": "2026-04-10T07:00:46Z"
+  }
+ },
+ "zWsGaB-NV5E": {
+  "summary": "ドクタードーナツが竹を使った1v1のPvPで戦い、相手を倒して勝利する様子をとらえたマイクラのショート動画。",
+  "kind": "対決・PVP",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "今アツいeスポーツ／バンブーPvP",
+  "first_frame": "マイクラの砂漠のステージで、左上に配信者の顔、中央に竹を持ったプレイヤーが映っている。",
+  "first2s_voice": "ドクタードーナツが竹1v1で実践します",
+  "promise": "竹を使ったPvPバトルでどのような戦いが繰り広げられるのか。",
+  "first_event_t": 3.0,
+  "first_event": "プレイヤーが竹で攻撃を仕掛ける。",
+  "main_payoff_t": 19.0,
+  "main_payoff": "竹の連続攻撃で相手を撃破する。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 19.0,
+    "what": "竹の攻撃で相手プレイヤーを倒す"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-27.0",
+  "narration_chars": 35,
+  "text_amount": "多い",
+  "music": "PvPらしい効果音と、驚きのリアクションの声が入っている。",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "武器が竹というユニークな状況で戦うシュールな対決のため、マイクラを知らない人でも楽しめそう。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツの不正行為を暴露",
+   "views": 1499180,
+   "sec": 28,
+   "at": "2025-12-04T06:00:56Z"
+  }
+ },
+ "YyXJV_6meTs": {
+  "summary": "実況者がドロッパーの内部をドクター・ドゥナツの制作した迷路を落ちていきながら進んでいく。様々な色やデザインのループする空間を次々と通り抜けていく様子が映されている。",
+  "kind": "建築・作品",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "違和感",
+  "first_frame": "茶色のドロッパーの穴と、上に配置された実況者のカメラ映像",
+  "first2s_voice": "ドロッパーに降りるドクター・ドゥナツ",
+  "promise": "ドロッパーの中に作られた巨大な迷路を通り抜けていく様子が見られる。",
+  "first_event_t": 1.0,
+  "first_event": "色鮮やかな立体的な迷路の空間へと視点が切り替わった。",
+  "main_payoff_t": 22.0,
+  "main_payoff": "幾何学模様や色が変わる無限に続くような複雑な空間を次々とすり抜けていく。",
+  "payoffs": 5,
+  "payoff_list": [
+   {
+    "t": 1.0,
+    "what": "色鮮やかな迷路の内部へ落ちていく"
+   },
+   {
+    "t": 5.0,
+    "what": "色とりどりの円形のトンネルを通過する"
+   },
+   {
+    "t": 11.0,
+    "what": "溶岩や地上の高い塔から見下ろす視点に切り替わる"
+   },
+   {
+    "t": 16.0,
+    "what": "白黒や木目調などの様々な質感の部屋を通り抜ける"
+   },
+   {
+    "t": 22.0,
+    "what": "幾何学模様が連続する複雑な空間を進む"
+   }
+  ],
+  "dead_time": [],
+  "ending": "途中で切れる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-3.0",
+  "narration_chars": 34,
+  "text_amount": "多い",
+  "music": "リズミカルで不思議な雰囲気のBGM",
+  "rewatch": true,
+  "rewatch_why": "次々に変わる独特な迷路の構造や色合いの変化をもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "視覚的なインパクトが強く、不思議な空間の映像として楽しめるから。",
+  "why": "マイクラの建築や立体的な構造美は、ゲームを知らない人でも視覚的に楽しめるため。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドロッパー",
+   "views": 1399490,
+   "sec": 28,
+   "at": "2026-03-19T09:08:21Z"
+  }
+ },
+ "8Lnanqhgt1s": {
+  "summary": "マイクラに座れる椅子と藁のベッドが追加されたという海外配信者のリアクション動画。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "無し",
+  "needs_context": true,
+  "needs_context_what": "マイクラの既存の家具の仕様と、このアプデが「17年かかった」というネタ（実際はもっと新しい）を理解している必要があること",
+  "non_player_ok": false,
+  "top_title": "17年かかった／神アプデ",
+  "first_frame": "木の階段ブロックで作られた簡易的な椅子と、画面左上に映る驚いた顔をした配信者",
+  "first2s_voice": "マイクラに座れる椅子と藁のベッドが追加された海外の反応",
+  "promise": "マイクラに新しく追加された座れる椅子とベッドの機能がどのように紹介されるのかを見せること",
+  "first_event_t": 3.0,
+  "first_event": "海外の配信者が大げさなリアクションをしながら話し始める",
+  "main_payoff_t": 20.0,
+  "main_payoff": "クッションを置いて実際にキャラクターが椅子に座る",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 20.0,
+    "what": "クッションを置いてキャラクターが椅子に座る"
+   },
+   {
+    "t": 31.0,
+    "what": "クッションを階段やハーフブロックに重ねて自由な高さの椅子を作る"
+   },
+   {
+    "t": 43.0,
+    "what": "干し草で藁のベッドを作る新機能を紹介する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜62.0",
+  "narration_chars": 230,
+  "text_amount": "多い",
+  "music": "外国の配信者特有のテンションの高いリアクション声と笑い声",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "マイクラをプレイしていない人には、何が新機能でどこが面白いのかが伝わりづらいため。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "座れるクッションと藁のベッドきｔらあああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああああ",
+   "views": 1374809,
+   "sec": 60,
+   "at": "2026-07-08T10:22:28Z"
+  }
+ },
+ "3WA3DYk3F7w": {
+  "summary": "ドクター・ドーナツが、無防備な相手に負ける動画です。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "無防備なキッズに／完全敗北",
+  "first_frame": "配信者の顔とマインクラフトのゲーム画面。上のほうに「無防備なキッズに 完全敗北」という黄色い文字のタイトルが出ている",
+  "first2s_voice": "ドクター・ドーナツは、おすガキに負けました",
+  "promise": "ドクター・ドーナツが無防備な相手にどう負けるのかを見せる",
+  "first_event_t": 3.0,
+  "first_event": "相手のプレイヤーが画面のなかで「スクショ撮らせて～」と話しかける",
+  "main_payoff_t": 10.0,
+  "main_payoff": "相手が仕掛けたクリスタルで大爆発が起き、ドクター・ドーナツが叫び声をあげる",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 10.0,
+    "what": "不意打ちで大爆発を起こされ、配信者が驚いて叫ぶ"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0~12.0",
+  "narration_chars": 20,
+  "text_amount": "普通",
+  "music": "ゲームの効果音とプレイヤーの驚く叫び声が入っている",
+  "rewatch": true,
+  "rewatch_why": "可愛いふりをした騙し討ちの瞬間をもう一度確認したくなるから",
+  "share": true,
+  "share_why": "あっけない騙し討ちと配信者の大きなリアクションが面白いから",
+  "why": "ゲームの知識がなくても、騙されて驚く人のリアクションだけで十分に楽しめるからです",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "え～せんぱ～い♡こんなので負けちゃうんですか～♡ざ～こざぁ～こ♡されたドクタードーナツ",
+   "views": 1312884,
+   "sec": 14,
+   "at": "2025-12-09T10:08:42Z"
+  }
+ },
+ "GActDDjQmU8": {
+  "summary": "配信者のドクタードーナツが、ファンを巻き込んだサーバー内のチーターを特定しコマンドでBANする様子が描かれています。チーターのあからさまな不自然な動きや視点の変化が、笑いを誘うコミカルな展開となっています。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "永BANだな／震えて眠れや",
+  "first_frame": "インベントリやチャットログが表示されたマインクラフトの洞窟の映像と、画面左上に映る配信者の顔。",
+  "first2s_voice": "ドクタードーナツが視聴者を守るためにチーターをBANします。",
+  "promise": "配信者がチーターをどのように懲らしめてBANするのかという展開が気になる。",
+  "first_event_t": 3.0,
+  "first_event": "プレイヤー同士のやり取りや、不自然な挙動を見せるチーターの姿が映し出される。",
+  "main_payoff_t": 58.0,
+  "main_payoff": "配信者がコマンドを入力してチーターを永続BANする瞬間。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 17.0,
+    "what": "チーターの不自然な動きに気づいて配信者が爆笑する"
+   },
+   {
+    "t": 49.0,
+    "what": "チーターがアンチチートに攻撃をブロックされる瞬間"
+   },
+   {
+    "t": 58.0,
+    "what": "配信者がコマンドでハッカーをBANする瞬間"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜66.0",
+  "narration_chars": 26,
+  "text_amount": "普通",
+  "music": "ゲーム内の環境音に加え、配信者の笑い声や驚きの声がリアルタイムで入っている。",
+  "rewatch": true,
+  "rewatch_why": "チーターの滑稽な動きや配信者のリアクションの面白さをもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "チーターが成敗される瞬間のスカッとする展開が、ゲームを知らない人でも分かりやすく楽しめるから。",
+  "why": "ゲームの専門知識がなくても、チーターが成敗される分かりやすい因果応報の構図と配信者の面白いリアクションが直感的に楽しめるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドーナツSMPの管理者ドクタードーナツがチーターをBAN",
+   "views": 1273444,
+   "sec": 67,
+   "at": "2025-12-13T03:00:31Z"
+  }
+ },
+ "lTBuAyXne1Q": {
+  "summary": "マイクラのPvP最強プレイヤーがチート疑惑をかけられ、その検証と疑惑の真相に迫る動画。最後に彼女がそのtierリスト自体を所有していることが明かされる。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "Marlow, DrDonut, reefwon",
+  "needs_context": true,
+  "needs_context_what": "マインクラフトのPvP界隈におけるtierリストの仕組みや、チート検証の手法についての予備知識",
+  "non_player_ok": false,
+  "top_title": "世界最強の／チーター？",
+  "first_frame": "discordの画面とマイクラのゲーム画面、そして左上に配信者のリアクション顔が映っている",
+  "first2s_voice": "シート疑惑で暴露された世界最強プレイヤー",
+  "promise": "世界最強プレイヤーが本当にチーターなのかどうかを検証する結果を見せる",
+  "first_event_t": 4.0,
+  "first_event": "Marlowが総合最強プレイヤーとして紹介される",
+  "main_payoff_t": 116.0,
+  "main_payoff": "ランキング1位の理由が彼女自身のチート疑惑やプレイスキルではなく、tierリストの所有者だからではないかというオチが明かされる",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 11.0,
+    "what": "DrDonutによるチートの最初の指摘"
+   },
+   {
+    "t": 53.0,
+    "what": "Marlowによる手元カメラ動画の公開"
+   },
+   {
+    "t": 116.0,
+    "what": "ランキング1位である理由の衝撃的なオチ"
+   }
+  ],
+  "dead_time": [],
+  "ending": "余韻・説明で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜11.0",
+  "narration_chars": 570,
+  "text_amount": "多い",
+  "music": "緊張感を高めるミステリアスなBGM",
+  "rewatch": true,
+  "rewatch_why": "大量の証拠や検証結果の細部をもう一度確認したくなるから",
+  "share": true,
+  "share_why": "意外な結末とチート疑惑の真相がドラマチックだから",
+  "why": "マイクラのPvP文化やチート検証の手法を知らないと、なぜここまで問題視されているのか理解しづらいため",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "Marlowはチーターなのか?",
+   "views": 1236101,
+   "sec": 79,
+   "at": "2026-03-18T08:54:53Z"
+  }
+ },
+ "6NGD7Jfd2g0": {
+  "summary": "マイクラの変な都市伝説を再現するネタ動画。カボチャのエンティティに追われる様子を描いています。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "無し",
+  "needs_context": true,
+  "needs_context_what": "キッズの間で流行っているという設定のマイクラの都市伝説（ベリティ）",
+  "non_player_ok": true,
+  "top_title": "無理矢理再現",
+  "first_frame": "洞窟のような場所で作業台を壊すキャラクターと左上の配信者の顔",
+  "first2s_voice": "キッズの間でベリティごっこが流行ってるらしい",
+  "promise": "変な都市伝説をどう無理矢理再現するのかを見せる",
+  "first_event_t": 2.0,
+  "first_event": "カボチャからモンスターが召喚される",
+  "main_payoff_t": 10.0,
+  "main_payoff": "カボチャのエンティティが出現して家から逃げ回る",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 2.0,
+    "what": "カボチャからオレンジ色のモンスターが出現"
+   },
+   {
+    "t": 6.0,
+    "what": "溶岩に落ちてカボチャが燃える"
+   },
+   {
+    "t": 10.0,
+    "what": "カボチャのエンティティが出現して家の中で追われる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-19.0",
+  "narration_chars": 20,
+  "text_amount": "普通",
+  "music": "ゲーム内の足音や鳴き声、効果音が強調されている",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "マイクラの流行をネタにした寸劇なので、ルールを知らない人には少し分かりにくい部分があります。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ベリティ vs スマホ勢",
+   "views": 1213089,
+   "sec": 21,
+   "at": "2026-07-07T11:13:23Z"
+  }
+ },
+ "qrPBNyPqmc4": {
+  "summary": "海外のプレイヤーが作った巨大な屋根裏部屋のルームツアー動画を、ドクター・ドナッツが視聴して驚く様子が映されています。",
+  "kind": "ネタ・寸劇",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "放課後に／見る／ドクター・ドナッツ",
+  "first_frame": "手元を映した映像の背景が黄色の廊下のような空間で、上部にヘッドホンをつけた配信者の顔が映っている",
+  "first2s_voice": "放課後に見るドクター・ドナッツ",
+  "promise": "放課後に見るという屋根裏部屋がどのようなものか見せる",
+  "first_event_t": 10.0,
+  "first_event": "部屋のドアを開けて屋根裏部屋に入る",
+  "main_payoff_t": 16.0,
+  "main_payoff": "想像以上に広大で綺麗に整理されたデスク周りやベッドのある部屋全体が映し出された瞬間",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 16.0,
+    "what": "屋根裏部屋の圧倒的な広さと設備に驚く"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜24.0",
+  "narration_chars": 16,
+  "text_amount": "少ない",
+  "music": "テンポの速い洋楽のポップスBGM",
+  "rewatch": true,
+  "rewatch_why": "圧倒的な部屋の作り込みをもう一度確認したくなるから",
+  "share": true,
+  "share_why": "一般の家とは思えない豪華な屋根裏部屋の映像は友達に共有したくなるから",
+  "why": "マイクラの知識がなくても、実際のリアルなルームツアーとして純粋に部屋のすごさに驚けるから",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "帰宅",
+   "views": 1207275,
+   "sec": 25,
+   "at": "2026-05-11T07:00:50Z"
+  }
+ },
+ "hCqxH72t4qw": {
+  "summary": "海外の人気マイクラ配信者DrDonutが、自身のサーバーで作られた日本でのブームやネタ動画の切り抜きを見ながら驚き、ツッコミを入れる様子をまとめたショート動画。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "DrDonutが運営するサーバー（Donut SMP）や、海外の配信者のネタが日本でどのように切り抜かれブームになっているかという背景知識。",
+  "non_player_ok": false,
+  "top_title": "ドーナツSMPを広める日本人",
+  "first_frame": "海外配信者DrDonutの顔映像と、「ドクター・ドーナツ」「実力？」という大きな文字が並んだYouTubeの切り抜き画面。",
+  "first2s_voice": "ヨシヒデを見るドクター・ドーナツ",
+  "promise": "海外配信者のDrDonutが自分のネタが日本でどう扱われているかを見てどんな反応をするのかを見せる。",
+  "first_event_t": 8.1,
+  "first_event": "DrDonutが日本語の音声と字幕に対して「俺になにしたん？」「何が悪いのか全然分からん」と困惑し始める。",
+  "main_payoff_t": 113.0,
+  "main_payoff": "日本のサーバー独自の暗黒ルールや独特なネタ再現を見て、DrDonutが「What in the world!」と爆笑しツッコミを入れる。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 25.0,
+    "what": "日本のチャンネルの登録者急増を見てDrDonutが驚く"
+   },
+   {
+    "t": 105.0,
+    "what": "ロビーでのプレイヤーの奇妙なノリや暗黒ルールにDrDonutが驚愕する"
+   },
+   {
+    "t": 121.0,
+    "what": "日本のミームキャラ（与沢さんのような人物）が登場してDrDonutが笑う"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜114.0",
+  "narration_chars": 620,
+  "text_amount": "多い",
+  "music": "ゲームの環境音や配信者のリアクション音声が中心で、随所に効果音が挟まる。",
+  "rewatch": true,
+  "rewatch_why": "海外の人気者が日本のミーム文化に触れて混乱する様子がシュールで面白いから。",
+  "share": true,
+  "share_why": "海外ストリーマーの日本に対するシュールな反応が笑えるから。",
+  "why": "マイクラのプレイ内容そのものよりも、ストリーマーのリアクションと日本独自のネタの乖離を楽しむ動画なので、マイクラを知らない人には背景が伝わりにくい。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ヨシヒデを見るドクタードーナツ",
+   "views": 1124588,
+   "sec": 116,
+   "at": "2026-03-11T12:26:16Z"
+  }
+ },
+ "OQM-Ol312xA": {
+  "summary": "マイクラの有名ハンター企画にドクター・ドナッツが参戦するシミュレーション動画。最後はドジを踏んで不採用になるオチ。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "Dream, DrDonutt",
+  "needs_context": true,
+  "needs_context_what": "マインクラフトの人気企画「Manhunt（ハンターVSスピードランナー）」のルールを知っている必要がある。",
+  "non_player_ok": false,
+  "top_title": "ドクターードーナツ参戦？",
+  "first_frame": "宇宙のような背景の中に、王冠をかぶった青いスキンがブロックの上に立っている",
+  "first2s_voice": "ドリームの6人目ハンターにもしもドクター・ドナッツが参戦したら",
+  "promise": "ドクター・ドナッツがハンターとして大活躍するのかどうかを見せる",
+  "first_event_t": 6.8,
+  "first_event": "ハンターとDrimが野原を走り出し、ドナッツも参加する",
+  "main_payoff_t": 27.8,
+  "main_payoff": "カッコつけて登場したものの、自分でドジを踏んで失敗してしまい不採用になる",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 16.5,
+    "what": "ネザーで宝物を見つけて喜ぶドナッツ"
+   },
+   {
+    "t": 20.3,
+    "what": "エンドポータルに到達する"
+   },
+   {
+    "t": 27.8,
+    "what": "情けない失敗をして笑われる"
+   }
+  ],
+  "dead_time": [
+   [
+    31.1,
+    34.0
+   ]
+  ],
+  "ending": "余韻・説明で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "27.8秒",
+  "narration_chars": 28,
+  "text_amount": "普通",
+  "music": "緊張感のあるゲーム音楽とドタバタした効果音",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": true,
+  "share_why": "オチの滑りっぷりがコミカルでクスッと笑えるから",
+  "why": "マイクラの文脈やManhuntという企画を知らないと、なぜ集まっているのか意味が分からないから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツは6人目ハンターなのか?",
+   "views": 1119655,
+   "sec": 37,
+   "at": "2026-02-15T00:00:31Z"
+  }
+ },
+ "YqKdjuU_0bM": {
+  "summary": "視聴者が作ったマインクラフトの錯覚建築の数々を、実況者が体験して驚く動画。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ドナッツSMPでの目の錯覚4選",
+  "first_frame": "配信者の顔ワイプ、マインクラフトの遠隔にある怪しげなオブジェクト、タイトル文字",
+  "first2s_voice": "視聴者が作ったための錯覚に感動するドクタードーナッツ",
+  "promise": "どんな目の錯覚建築が、どのような見え方をするのかを見る期待感。",
+  "first_event_t": 3.0,
+  "first_event": "赤いブロックが手前にあるかと思いきや、実はミニブロックのミニチュアだった錯覚。",
+  "main_payoff_t": 134.0,
+  "main_payoff": "上から見ると全然繋がっていない構造物が、特定の角度から見ると完全に繋がって見える錯覚の種明かし。",
+  "payoffs": 4,
+  "payoff_list": [
+   {
+    "t": 15.0,
+    "what": "実はミニブロックだった錯覚"
+   },
+   {
+    "t": 36.0,
+    "what": "ワニの頭がこちらを向いて追ってくる錯覚"
+   },
+   {
+    "t": 102.0,
+    "what": "無限回廊に見える通路のトリック"
+   },
+   {
+    "t": 134.0,
+    "what": "繋がっていない柱が繋がって見えるトリックの種明かし"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "3.0〜",
+  "narration_chars": 20,
+  "text_amount": "普通",
+  "music": "不穏でありながら軽快な背景音楽と、驚きを強調する効果音。",
+  "rewatch": true,
+  "rewatch_why": "錯覚のタネや、カメラアングルと実際の構造のギャップをもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "マインクラフトでここまでの錯覚が作れる驚きを誰かと共有したくなるから。",
+  "why": "マインクラフトのシステムやプレイヤーの創意工夫による錯覚は、ゲームを知らなくても純粋な視覚の不思議として楽しめるから。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "錯覚",
+   "views": 1084196,
+   "sec": 108,
+   "at": "2026-02-13T06:00:23Z"
+  }
+ },
+ "KXczCSfYvO8": {
+  "summary": "配信者がUnstable SMPの最強プレイヤーを当てるゲームを行う。最後にはMarlowの名前が出るが、配信者の予想とは異なる展開になる。",
+  "kind": "対決・PVP",
+  "emotion": "意外・驚き",
+  "people": "DrDonut, Wemmbu, FlameFrags, conexion, FerreMC, ItzRealMe, Marlow",
+  "needs_context": true,
+  "needs_context_what": "Unstable SMPというサーバーや、登場するプレイヤー達の強さや関係性",
+  "non_player_ok": false,
+  "top_title": "Unstable SMP／最強は誰？",
+  "first_frame": "配信者の男性が頭に手を当てて考えているワイプと、紫色の防具を着たマイクラのキャラクターと「Wemmbu」「Unstable SMP」の文字",
+  "first2s_voice": "ドクタードーナツが",
+  "promise": "Unstable SMPの最強プレイヤーが誰なのかが分かること",
+  "first_event_t": 1.0,
+  "first": "Wemmbuの名前が画面に登場する",
+  "main_payoff_t": 24.0,
+  "main_payoff": "ItzRealMeではなくMarlowだったというオチが判明する",
+  "payoffs": 7,
+  "payoff_list": [
+   {
+    "t": 1.0,
+    "what": "Wemmbuの紹介"
+   },
+   {
+    "t": 5.0,
+    "what": "FlameFragsの紹介"
+   },
+   {
+    "t": 9.0,
+    "what": "conexionの紹介"
+   },
+   {
+    "t": 14.0,
+    "what": "FerreMCの紹介"
+   },
+   {
+    "t": 18.0,
+    "what": "別のプレイヤーの登場"
+   },
+   {
+    "t": 23.0,
+    "what": "ItzRealMeの名前が出る"
+   },
+   {
+    "t": 26.0,
+    "what": "Marlowの名前が出る"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜28.0のワイプ映像",
+  "narration_chars": 73,
+  "text_amount": "多い",
+  "music": "テンポの速いBGMと攻撃音",
+  "rewatch": true,
+  "rewatch_why": "次々と候補の名前が変わるテンポの良さと、最後のオチを確認したくなるから",
+  "share": false,
+  "share_why": "マイクラのコミュニティに特化しているため",
+  "why": "登場人物やサーバーの文脈を知らないと、プレイヤーの名前の意味や驚きが伝わらないから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "Unstable SMP最強プレイヤー",
+   "views": 1053566,
+   "sec": 29,
+   "at": "2025-12-06T04:44:05Z"
+  }
+ },
+ "tevjGm4Ln9M": {
+  "summary": "マイクラの友だちTwixkelと、奇妙なモブ「ベリティ」が出会う。不気味なやり取りの後、ベリティが怒りだして追いかけてくる。",
+  "kind": "こわい",
+  "emotion": "こわい",
+  "people": "Twixkel, ベリティ",
+  "needs_context": true,
+  "needs_context_what": "ベリティというモブの仕様や、動画内で何が起きているかの背景",
+  "non_player_ok": true,
+  "top_title": "Twixkel／vs ベリティ",
+  "first_frame": "草むらに立つ黒いキャラクター（Twixkel）と、画面上の実況者の顔ワイプ、ゲームのUI",
+  "first2s_voice": "ベリティの海の親だってモブの友達Twixkelがベリティに出会った瞬間",
+  "promise": "Twixkelが不気味なベリティとどう関わり、どんな展開になるのかを見る",
+  "first_event_t": 3.4,
+  "first_event": "ベリティが現れてピアノの不気味な音が鳴る",
+  "main_payoff_t": 152.0,
+  "main_payoff": "突然ベリティが恐ろしい姿に変貌し、プレイヤーを襲い始める",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 18.0,
+    "what": "ベリティが難しい計算問題を出す"
+   },
+   {
+    "t": 130.0,
+    "what": "ベリティが家にやってきてチャットで挨拶する"
+   },
+   {
+    "t": 152.0,
+    "what": "不気味な姿に変わったベリティに襲われる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜158.0",
+  "narration_chars": 620,
+  "text_amount": "多い",
+  "music": "ホラーゲームのような不気味なピアノ曲と、緊迫感のある効果音",
+  "rewatch": true,
+  "rewatch_why": "伏線や会話の内容をもう一度確認したくなるから",
+  "share": true,
+  "share_why": "ホラー演出とびっくりする展開が分かりやすいから",
+  "why": "ホラー演出や追いかけられる恐怖が視覚的に分かりやすいため、マイクラを知らなくても楽しめる。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ともだちは消すベリティ",
+   "views": 166439,
+   "sec": 137,
+   "at": "2026-12-06T00:00:27Z"
+  }
+ },
+ "SBRBNDbooEA": {
+  "summary": "実況者がTikTokで見かけたチートなしの鉱石透視裏技を検証する。その結果、本当にとんでもない地下の全体像が映し出され驚愕する。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "鉱石透視裏技",
+  "first_frame": "配信者の顔ワイプと木で作った仕掛けが画面に映っている。",
+  "first2s_voice": "チートなしで洞窟を透視する裏技の神技を試すドクタードーナッツ",
+  "promise": "チートなしの鉱石透視裏技が本当に成功するのかどうかを見せる。",
+  "first_event_t": 4.1,
+  "first_event": "裏技を発動して地下の洞窟が急に透けて見えるようになる。",
+  "main_payoff_t": 51.1,
+  "main_payoff": "サバイバルモードで裏技を再検証したところ、本当に画面全体に大量の地下地形が透けて映し出された。",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 4.1,
+    "what": "クリエイティブモードで裏技を試して地下が透ける。"
+   },
+   {
+    "t": 51.1,
+    "what": "サバイバルモードで試しても同じように透けることを確認して叫ぶ。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0~53.0",
+  "narration_chars": 35,
+  "text_amount": "普通",
+  "music": "前半はテンポの早いBGM、後半は驚きを強調する効果音。",
+  "rewatch": true,
+  "rewatch_why": "本当にこんな簡単にチート級の透視ができるのか信じがたいため、もう一度手順を確認したくなる。",
+  "share": true,
+  "share_why": "マインクラフトをやっている友達に「こんな裏技あるの知ってる？」と共有したくなるから。",
+  "why": "ゲームの知識がなくても「ボタンひとつで世界が裏返るようなチート級の秘密の技」という強いインパクトが誰にでも直感的に伝わるから。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "合法X-Ray",
+   "views": 10087853,
+   "sec": 54,
+   "at": "2026-03-11T07:11:56Z"
+  }
+ },
+ "8bn9CAWGzTs": {
+  "summary": "配信者がマイクラのドロッパーを模したトラップにはめられ、友人から攻撃されて罠にかかる様子を描いた動画。最後にはリベンジしようとするも倒されてしまう。",
+  "kind": "いたずら・トラップ",
+  "emotion": "笑える",
+  "people": "DrDonut, Farex",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ドロッパー／かと思ったら..",
+  "first_frame": "配信者の顔ワイプと「ドロッパーかと思ったら..」というテロップのあるマインクラフトの画面",
+  "first2s_voice": "ドロッパーに見せかけたトラップでドクタードーナツを罠にかけるダッシュ",
+  "promise": "ドロッパーを装ったトラップにプレイヤーがどう引っかかるのかが見られること。",
+  "first_event_t": 3,
+  "first_event": "1回目の挑戦で罠にかかって失敗する",
+  "main_payoff_t": 44,
+  "main_payoff": "リベンジしようとした結果、逆にやられてしまう",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 3,
+    "what": "1回目の落下でトラップに失敗"
+   },
+   {
+    "t": 11,
+    "what": "2回目の挑戦で下に無事着地"
+   },
+   {
+    "t": 44,
+    "what": "リベンジ失敗してキルされる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.4, 11.2, 44.1",
+  "narration_chars": 90,
+  "text_amount": "普通",
+  "music": "ゲーム音と笑い声や叫び声などのリアクション効果音",
+  "rewatch": true,
+  "rewatch_why": "友人の裏切りとドタバタのやり取りの展開がテンポ良いため。",
+  "share": true,
+  "share_why": "フレンド同士の面白いドッキリと失敗の瞬間を手軽に楽しめるから。",
+  "why": "ゲームのルールを知らなくても、友達をはめるドッキリとその失敗・逆転のコミカルな展開が直感的に伝わるから。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "親友のドロッパー",
+   "views": 8464526,
+   "sec": 47,
+   "at": "2026-04-09T07:00:08Z"
+  }
+ },
+ "7v8ZWXi6GWg": {
+  "summary": "配信者がX-Ray（チート）を疑う相手の動きを真似しながら追跡し、最終的に拠点を発見して本人を驚かせる様子を描いた動画です。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "マインクラフトのマルチプレイにおける「チート（X-Ray）」や、それを監視・摘発する状況の理解が必要です。",
+  "non_player_ok": true,
+  "top_title": "BAN回避の演技？",
+  "first_frame": "暗い地下の洞窟で、青い防具を着たプレイヤーと、画面上部にヘッドホンをつけた配信者のワイプ画面が映っている。",
+  "first2s_voice": "「未拠点でチーターを釣るドクター・ドナッツSMP、もしスポナーに気づいたらBAN確定です」",
+  "promise": "チートを疑われているプレイヤーがどうやってBANを回避しようとするのか、その滑稽な演技の結末がどうなるのかを期待させる。",
+  "first_event_t": 5.0,
+  "first_event": "プレイヤーが不自然な動きをしながら笑い出す。",
+  "main_payoff_t": 103.0,
+  "main_payoff": "5時間かけて見つけた拠点でプレイヤーに突然遭遇し、大声で驚かす。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 41.0,
+    "what": "プレイヤーがわざとらしい動きで隠れる様子を実況者が真似して笑う。"
+   },
+   {
+    "t": 63.0,
+    "what": "実況者が名前を叫んでプレイヤーを驚かせる。"
+   },
+   {
+    "t": 103.0,
+    "what": "プレイヤーが後ろから近づいてきた実況者を見てパニックになる。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0:00〜1:07",
+  "narration_chars": 350,
+  "text_amount": "多い",
+  "music": "緊迫感を煽るBGMと、笑い声や驚き声などの効果音が含まれている。",
+  "rewatch": true,
+  "rewatch_why": "プレイヤーのわざとらしい演技と、それを追う配信者のリアクションの面白さをもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "チート疑いの現場におけるシュールでユーモラスなやり取りが、マイクラを知らない人でも直感的に楽しめるから。",
+  "why": "ゲームのルールを知らなくても、追う側と追われる側のドタバタした鬼ごっこのような構図がコミカルで伝わりやすいから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ホンモノかチーターか",
+   "views": 5202141,
+   "sec": 68,
+   "at": "2026-05-21T10:18:10Z"
+  }
+ },
+ "lmVqprzsweM": {
+  "summary": "配信者のドクター・ドナッツがテレポートした先で数十人の視聴者に待ち伏せされ、絶体絶命のピンチからギリギリで生還する様子をとらえた動画。最後はランダムテレポートで奇跡的に生き延びて終わる。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "マルチプレイサーバーでのトラップやテレポート機能の仕様",
+  "non_player_ok": true,
+  "top_title": "ドクタードナッツ／vs 大勢の視聴者",
+  "first_frame": "マイクラのゲーム画面の背景と、ヘッドホンを装着した配信者の実況中の顔のワイプ",
+  "first2s_voice": "ドクタードナッツがテレポートした先は待ち伏せ中の視聴者数十人でした",
+  "promise": "数十人の視聴者に囲まれた配信者がどうやって切り抜けるのか、あるいはやられてしまうのかという結末",
+  "first_event_t": 3.4,
+  "first_event": "視聴者に囲まれてマグマと攻撃を受ける",
+  "main_payoff_t": 56.4,
+  "main_payoff": "ランダムテレポートでギリギリ生還し、本人が驚きすぎて頭を抱えて笑う",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 3.4,
+    "what": "待ち伏せしていた視聴者グループに囲まれてパニックになる"
+   },
+   {
+    "t": 31.0,
+    "what": "裏切った相手を倒して歓喜する"
+   },
+   {
+    "t": 56.4,
+    "what": "絶望的な状況からランダムテレポートで奇跡の生還を果たす"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜61.0",
+  "narration_chars": 350,
+  "text_amount": "多い",
+  "music": "緊張感をあおる劇伴と、プレイヤーの叫び声や笑い声、効果音",
+  "rewatch": true,
+  "rewatch_why": "絶望的なピンチから奇跡的に生還する瞬間のリアクションの面白さ",
+  "share": true,
+  "share_why": "大勢に囲まれたドッキリ的な修羅場と完璧なオチがエンタメとして優れているから",
+  "why": "マイクラの細かいルールを知らなくても、数人に囲まれて絶望し、奇跡的に生き残るリアクションだけで十分に笑えるから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツの生存力",
+   "views": 4860945,
+   "sec": 62,
+   "at": "2025-11-30T00:00:53Z"
+  }
+ },
+ "qDTBwrSQCAI": {
+  "summary": "ドクター・ドーナツが「緑に触れてはいけない」という自分で作ったルールのマイクライベントに挑戦し、何度も草や葉に触れてツッコミながらループする動画。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "み、どりも触れるな",
+  "first_frame": "配信者のDrDonutのワイプ画面と、マイクラの空中に浮かぶ一本橋のゲーム画面。",
+  "first2s_voice": "ゲーム実況に憧れた子どもを見るドクター・ドーナツ",
+  "promise": "主人公の子供が緑に触れてしまうハプニングや、シュールな実況の展開を期待させる。",
+  "first_event_t": 6.0,
+  "first_event": "緑（草）に触れて「Duck god fell from a high place」と表示されて死亡する。",
+  "main_payoff_t": 58.9,
+  "main_payoff": "同じセリフやループを何度も繰り返すシュールな展開で大爆笑が起きる。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 6.0,
+    "what": "緑に触れて落下死する"
+   },
+   {
+    "t": 30.1,
+    "what": "アイアンゴーレムを探して再び緑の草木に触れまくる"
+   },
+   {
+    "t": 58.9,
+    "what": "同じセリフの繰り返しに気づいて配信者が爆笑する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "ループで頭につながる",
+  "loop": true,
+  "reaction": true,
+  "reaction_t": "0:00〜1:05の各所で配信者のワイプリアクションと笑い声が入っている",
+  "narration_chars": 470,
+  "text_amount": "多い",
+  "music": "ゲーム音と配信者のボイスがメインで、コミカルな雰囲気を高めている。",
+  "rewatch": true,
+  "rewatch_why": "無限ループする構成と、配信者のツッコミの面白さを細部まで味わいたくなるため。",
+  "share": true,
+  "share_why": "子供のシュールなマイルール実況とリアクションが万人ウケする面白さだから。",
+  "why": "マイクラの知識がなくても「緑に触れてはいけないルールなのにすぐ触れてしまう」という分かりやすいシュールさで笑えるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "みどり",
+   "views": 4670787,
+   "sec": 68,
+   "at": "2026-03-24T07:01:57Z"
+  }
+ },
+ "3_BhuFNAC5w": {
+  "summary": "1億個の氷を敷き詰めた世界でシェーダーを起動し、マイクラとは思えないほど美しい雲海の絶景を見せる動画。",
+  "kind": "建築・作品",
+  "emotion": "すごい",
+  "people": "不明",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "美しい",
+  "first_frame": "左上に配信者のワイプ、中央にマイクラの氷ブロックが映っている。",
+  "first2s_voice": "ドパガキの心が浄化される絶景がこちら",
+  "promise": "予告された「心が浄化される絶景」がどのようなものかを確認すること。",
+  "first_event_t": 11.0,
+  "first_event": "配信者が「シェーダーをつけてくれ」と懇願する。",
+  "main_payoff_t": 20.0,
+  "main_payoff": "シェーダーが適用され、氷の地面が夕日に照らされたリアルな雲海に変わる。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 20.0,
+    "what": "氷のブロックがシェーダーの効果で美しい雲海に見える瞬間"
+   }
+  ],
+  "dead_time": [
+   [
+    13.0,
+    18.0
+   ]
+  ],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": 21.0,
+  "narration_chars": 20,
+  "text_amount": "普通",
+  "music": "ピアノの静かな曲から、絶景の瞬間に合わせて盛り上がるオーケストラ風の曲に変わる。",
+  "rewatch": true,
+  "rewatch_why": "景色が非常に美しく、一瞬の劇的な変化を何度も見たくなるため。",
+  "share": true,
+  "share_why": "マイクラのグラフィックの限界を超えたような映像美に驚きがあるため。",
+  "why": "ゲームの知識がなくても、映像の美しさと劇的な変化だけで十分に感動できるから。",
+  "_model": "gemini-3-flash-preview",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "氷が反社",
+   "views": 4200773,
+   "sec": 25,
+   "at": "2026-06-22T09:03:27Z"
+  }
+ },
+ "l-i2luVRm9c": {
+  "summary": "透明化ポーションで姿を消した泥棒に拠点のアイテムを盗まれるが、機転を利かせた罠で返り討ちにする。",
+  "kind": "いたずら・トラップ",
+  "emotion": "スカッと",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "透明化ポーションの効果や、エンドクリスタルが接触で大爆発するトラップとして使われること。",
+  "non_player_ok": true,
+  "top_title": "透明人間の／泥棒スナイプ",
+  "first_frame": "配信者の顔出し映像と、チェストやサトウキビが置かれたマイクラの拠点内。",
+  "first2s_voice": "ドクタードーナツが見えない何かに監視されている事に気づきます",
+  "promise": "姿の見えない侵入者をどうやって特定し、撃退するのか。",
+  "first_event_t": 5.0,
+  "first_event": "姿は見えないが足音が聞こえることに気づき、侵入者の存在を確信する。",
+  "main_payoff_t": 30.0,
+  "main_payoff": "地面に置いたアイテムを拾いに来た透明人間を、エンドクリスタルの爆発で仕留める。",
+  "payoffs": 5,
+  "payoff_list": [
+   {
+    "t": 5.0,
+    "what": "足音から敵の存在を察知して警戒する。"
+   },
+   {
+    "t": 12.0,
+    "what": "火を放って透明人間の位置をあぶり出そうとする。"
+   },
+   {
+    "t": 17.0,
+    "what": "貴重なスポナーブロックが目の前で盗まれたことに気づき絶叫する。"
+   },
+   {
+    "t": 25.0,
+    "what": "別のスポナーを餌として地面に置き、エンドクリスタルをセットして待ち構える。"
+   },
+   {
+    "t": 30.0,
+    "what": "罠にかかった透明人間を爆破殺害し、配信者が大喜びする。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": 0.0,
+  "narration_chars": 65,
+  "text_amount": "普通",
+  "music": "緊迫感のある一定のビートと、ゲーム内の爆発音や叫び声。",
+  "rewatch": true,
+  "rewatch_why": "透明人間がどのタイミングでどこにいたのか、罠を仕掛ける際の手際の良さを確認したくなる。",
+  "share": true,
+  "share_why": "泥棒を鮮やかにハメる逆転劇と、配信者のハイテンションなリアクションが面白い。",
+  "why": "「見えない敵を罠で倒す」という構図が視覚的に分かりやすく、成功した瞬間のカタルシスが大きいため。",
+  "_model": "gemini-3-flash-preview",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツ IQ200",
+   "views": 4064759,
+   "sec": 35,
+   "at": "2025-12-01T06:00:58Z"
+  }
+ },
+ "LT4g5FCgjiM": {
+  "summary": "実力者同士の対決動画に仕掛けられたヤラセの矛盾点を、視聴者が検証する動画。動画内の数字のズレを指摘し、フェイクであることを暴いている。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "Dream, Daquavis, DrDonut",
+  "needs_context": true,
+  "needs_context_what": "Dream や Daquavis といった有名マインクラフターたちの存在や、彼らの対決の背景",
+  "non_player_ok": false,
+  "top_title": "ヤラセだった／宣戦布告動画",
+  "first_frame": "男性の顔のワイプ映像と、マイクラでキャラクターが雪玉を投げているゲーム画面",
+  "first2s_voice": "Dreamに宣戦布告するDaquavisはヤラセです",
+  "promise": "どうやってヤラセだと証明されるのかという点を見る",
+  "first_event_t": 3.0,
+  "first_event": "崖の上に並んだキャラクターに向かってブロックや溶岩が落とされるシーン",
+  "main_payoff_t": 22.0,
+  "main_payoff": "キャラクターの数とクロスボウの数が一致しない矛盾を指摘するシーン",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 22.0,
+    "what": "キャラクターの数とアイテムの数が合わない矛盾の発見"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜28.0",
+  "narration_chars": 150,
+  "text_amount": "多い",
+  "music": "不穏なゲームBGMと効果音",
+  "rewatch": true,
+  "rewatch_why": "指摘された矛盾をもう一度画面で確認したくなるため",
+  "share": true,
+  "share_why": "ヤラセの裏付け検証という話題性があるため",
+  "why": "マイクラのプレイや有名配信者の文脈を理解していないと内容を十分に楽しめないから",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "Dreamを超える男Daquavisのヤラセ",
+   "views": 3812847,
+   "sec": 29,
+   "at": "2025-11-23T07:38:43Z"
+  }
+ },
+ "-H62lxu4u2c": {
+  "summary": "マイクラでアイテムを盗んだ相手に、素手で反撃して次々と倒していく様子を描いた動画です。",
+  "kind": "対決・PVP",
+  "emotion": "スカッと",
+  "people": "FlameFrags",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "不死身と呼ばれた男に武器は必要ない",
+  "first_frame": "たき火のそばに立つプレイヤーと、上空から落ちてくる壺、そして画面上部の文字",
+  "first2s_voice": "キャンプで休憩しているとクソガキ集団がわらわらと湧いてきました",
+  "promise": "武器を奪われた男が、武器なしでどうやって相手にやり返すのかを見せること",
+  "first_event_t": 8.0,
+  "first_event": "プレイヤーが武器を壺に入れられてしまい、相手にからかわれている",
+  "main_payoff_t": 29.0,
+  "main_payoff": "素手のプレイヤーが相手プレイヤーを次々と返り討ちにしていく",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 8.0,
+    "what": "武器を奪われて相手にバカにされる"
+   },
+   {
+    "t": 29.0,
+    "what": "素手で相手を攻撃して倒し始める"
+   },
+   {
+    "t": 36.0,
+    "what": "形勢逆転して相手が逃げ出す"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "9.0",
+  "narration_chars": 204,
+  "text_amount": "多い",
+  "music": "緊張感のあるゲームプレイ音と、コミカルな効果音や笑い声",
+  "rewatch": true,
+  "rewatch_why": "圧倒的な強さで形勢逆転する爽快なバトルをもう一度見たいため",
+  "share": true,
+  "share_why": "理不尽な状況から素手で相手をボコボコにする展開が分かりやすく面白いから",
+  "why": "マイクラの細かい仕様を知らなくても、「いじめてきた相手を主人公が素手で圧倒する」という分かりやすい勧善懲悪の構図を楽しめるからです。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "flamefragsが拳でクソガキ集団を壊滅させる(Unstable SMP)",
+   "views": 3662403,
+   "sec": 40,
+   "at": "2025-12-21T05:50:28Z"
+  }
+ },
+ "_Uv1goVmitQ": {
+  "summary": "実況者がマインクラフトの動画の怪しい挙動についてフレーム単位で検証する。その瞬間、ありえない伝説的な着地が決まり驚愕する。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "Dream",
+  "needs_context": true,
+  "needs_context_what": "Dreamという配信者のプレイにおける不正疑惑の文脈",
+  "non_player_ok": false,
+  "top_title": "ヤラセを疑う／伝説の着地",
+  "first_frame": "インベントリ画面と、上部にヘッドホンをつけた男性の顔、中央に黄色い文字のタイトルが映っている",
+  "first2s_voice": "ドリームの神業はヤラセです",
+  "promise": "動画の検証によって、本当にヤラセなのかそれともすごい技なのかが明らかになることを期待させる",
+  "first_event_t": 6.0,
+  "first_event": "実況者がカーソルを合わせる動作のフレーム数を数え始める",
+  "main_payoff_t": 24.0,
+  "main_payoff": "凄まじい勢いでキャラクターが落下し、奇跡的な着地を決めて実況者が大絶叫する",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 6.0,
+    "what": "木材を拾う動作のフレーム検証"
+   },
+   {
+    "t": 24.0,
+    "what": "ありえない着地の瞬間と驚きの絶叫"
+   }
+  ],
+  "dead_time": [
+   [
+    8.0,
+    10.0
+   ]
+  ],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-26.0",
+  "narration_chars": 61,
+  "text_amount": "多い",
+  "music": "ゲーム内の環境音や落下音に加え、実況者の大きな驚きの声と効果音が重なる",
+  "rewatch": true,
+  "rewatch_why": "一瞬で終わる伝説的な着地の瞬間をもう一度確認したくなるから",
+  "share": true,
+  "share_why": "信じられないような神業の瞬間を友だちに見せたくなるから",
+  "why": "マインクラフトの操作や不正疑惑の前提知識がないと、何がそんなに凄いのか理解しづらいから",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "Dreamのヤラセ空中クラフトボート着地",
+   "views": 3375924,
+   "sec": 27,
+   "at": "2025-11-13T06:00:35Z"
+  }
+ },
+ "sAnKbKumKSM": {
+  "summary": "拠点の床に岩盤が露出していると座標が特定されると知らされ、焦る様子をとらえた動画。ドクター・ドーナツが拠点を見に来たプレイヤーに対し、岩盤パターンから座標が割れていることを伝える。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut, SweetB0nsai",
+  "needs_context": true,
+  "needs_context_what": "岩盤パターンを使ってマイクラの拠点の座標が特定できるというゲームの仕様",
+  "non_player_ok": true,
+  "top_title": "注意喚起／岩盤は見せるな",
+  "first_frame": "配信者の顔ワイプと、木造の部屋で青いスキンのプレイヤーが立っている画面",
+  "first2s_voice": "岩盤に拠点を作ってはいけないのを知っていたドクター・ドーナツ",
+  "promise": "岩盤を拠点に見せるとどうなるのか、トラブルが起きる様子を見せること",
+  "first_event_t": 3.7,
+  "first_event": "プレイヤーが部屋の中を走り回って「よ…！」などと叫ぶ",
+  "main_payoff_t": 17.5,
+  "main_payoff": "自分の拠点の座標がバレて詰んだことを知り、「うお前話だ」と絶望する",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 8.7,
+    "what": "ドクター・ドーナツが岩盤が出ていることを指摘する"
+   },
+   {
+    "t": 17.5,
+    "what": " coordinatesがバレて詰んでいることを知らされる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0秒〜",
+  "narration_chars": 26,
+  "text_amount": "普通",
+  "music": "ボイスとゲーム内の足音、笑い声や歓声などの効果音",
+  "rewatch": true,
+  "rewatch_why": "岩盤で座標がバレるという豆知識的な驚きとプレイヤーの焦る反応が面白いから",
+  "share": true,
+  "share_why": "マイクラプレイヤーへの注意喚起になるから",
+  "why": "マイクラの仕様を知らない人には座標特定の手法がピンとこないため、ゲームの知識が少し必要になるから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "絶対に岩盤を見るな",
+   "views": 3219859,
+   "sec": 20,
+   "at": "2026-03-20T07:00:53Z"
+  }
+ },
+ "aoMS31ye0Tc": {
+  "summary": "友達が作ったドロップルールのトラップコースで、ドクター・ドーナツが挑戦するも失敗し、言い訳をして笑われる動画。",
+  "kind": "いたずら・トラップ",
+  "emotion": "笑える",
+  "people": "DrDonut, NoLimitDash",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "親友のドロップラーを／楽しんでいたら..",
+  "first_frame": "マインクラフトのゲーム画面（白い迷路のようなコース）と、通話中のプレイヤーの顔が映っている",
+  "first2s_voice": "親友が作ったドロップラーを楽しんでいたドクター・ドーナツですが、数秒後違和感に気づきます",
+  "promise": "ドロップラーのトラップコースで何が起きるのかを見守る",
+  "first_event_t": 5.0,
+  "first_event": "英語での説明が始まり、成功した時の金額が提示される",
+  "main_payoff_t": 40.0,
+  "main_payoff": "トラップの罠にかかって落下死し、「パールが壊れてる」と言い訳して笑いを誘う",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 24.0,
+    "what": "奈落だと思って落ちたら、実は黒いコンクリートだった"
+   },
+   {
+    "t": 40.0,
+    "what": "エンダーパールで助かろうとして失敗し、気まずそうに言い訳する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.5秒〜",
+  "narration_chars": 51,
+  "text_amount": "普通",
+  "music": "Discordでの通話音声とゲームの環境音、お笑い系の効果音が含まれる",
+  "rewatch": true,
+  "rewatch_why": "プレイヤーの失敗の瞬間と苦し紛れの言い訳がコミカルだから",
+  "share": true,
+  "share_why": "友達同士のドッキリや失敗の様子が面白いため",
+  "why": "ゲームのルールを知らなくても、トラップに引っかかって慌てる人間のリアクションや言い訳のユーモアがストレートに伝わるから",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "親友のドロッパーで..",
+   "views": 3085719,
+   "sec": 43,
+   "at": "2026-02-16T06:00:02Z"
+  }
+ },
+ "5XBwm-NU5Sg": {
+  "summary": "マイクラのハードコアで岩盤の上に閉じ込められてしまった配信者が、工夫を凝らして脱出を試みる。",
+  "kind": "事件・ハプニング",
+  "emotion": "すごい",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "岩盤の上という本来行けないエリアにいる絶望的な状況や、ピグリンとの交易システムの仕様。",
+  "non_player_ok": false,
+  "top_title": "ハードコア終了",
+  "first_frame": "画面上部に顔出しでヘッドホンをつけた男性の配信者、下部にネザーの岩盤と黒曜石のポータルが映っている。",
+  "first2s_voice": "ガチのハードコア生活で詰むドクタードーナツ",
+  "promise": "岩盤の上に閉じ込められたハードコアのデータがどうなってしまうのかを見る",
+  "first_event_t": 5.0,
+  "first_event": "インベントリを開いてトーテムやアイテムを確認するが、ネザーゲートが機能せず絶望しているところ。",
+  "main_payoff_t": 110.0,
+  "main_payoff": "ピグリンを湧かせることに成功し、交易でアイテムを得て無事に脱出する。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 110.0,
+    "what": "ホグリンが湧いて成功を確信する"
+   },
+   {
+    "t": 128.0,
+    "what": "ピグリンに金ブロックを奪われて焦る"
+   },
+   {
+    "t": 197.0,
+    "what": "火打石を手に入れてネザーゲートを起動し脱出する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0:08",
+  "narration_chars": 200,
+  "text_amount": "多い",
+  "music": "緊迫感をあおるBGMとマインクラフトのゲーム音、配信者のリアルな悲鳴や息遣い。",
+  "rewatch": true,
+  "rewatch_why": "絶望的な状況から知恵と運で鮮やかに生還するプロセスが見事だから。",
+  "share": true,
+  "share_why": "ハードコアでの絶望と奇跡的な生還のドラマ性が高いから。",
+  "why": "マイクラのシステムを知らないと、岩盤の上からどうやって脱出したのかの凄さが伝わりにくい。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ハードコア詰んだ",
+   "views": 3000786,
+   "sec": 123,
+   "at": "2026-03-13T23:53:20Z"
+  }
+ },
+ "nGHtaKh8d4w": {
+  "summary": "配信者が、マインクラフトで新しく追加された槍のダッシュ機能を使って高速で移動し、コースを駆け抜ける動画。槍を使ったアクロバティックな移動に驚く様子が映されている。",
+  "kind": "技・神プレイ",
+  "emotion": "すごい",
+  "people": "ドクタードーナツ",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "最も創造的な／槍のつかいかた",
+  "first_frame": "配信者のワイプ映像と、マイクラのゲーム画面（水面と木々、左下のホットバーなど）。上の見出しに「最も創造的な槍のつかいかた」。",
+  "first2s_voice": "ドクタードーナツが新しい槍エリートちゃんとのダッシュ使用動画を見ます",
+  "promise": "新しい槍を使ったすごいダッシュ移動が見られることへの期待感。",
+  "first_event_t": 4.1,
+  "first_event": "配信者が槍を使って水面や地形を猛スピードでダッシュ移動し始め、「おうおぅおう」と声を上げる。",
+  "main_payoff_t": 17.5,
+  "main_payoff": "複雑な障害物や足場が続くコースを、槍のダッシュで高速かつ華麗に駆け抜けていく。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 4.1,
+    "what": "槍のダッシュで水面を高速移動し始める"
+   },
+   {
+    "t": 11.2,
+    "what": "障害物のあるコースを巧みにダッシュですり抜ける"
+   },
+   {
+    "t": 17.5,
+    "what": "入り組んだ立体コースを一気に駆け抜ける"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.3-21.0",
+  "narration_chars": 40,
+  "text_amount": "普通",
+  "music": "ゲーム内の環境音と、配信者の驚き・感嘆の声。BGMは特に目立たない。",
+  "rewatch": true,
+  "rewatch_why": "槍を使った移動のスピード感が凄まじく、コースをどう進んでいるのかもう一度細かく見たいため。",
+  "share": true,
+  "share_why": "マイクラの新しいアイテムを使った移動アクションが純粋にかっこよく、友人に見せたくなるため。",
+  "why": "マイクラの知識がなくても、ゲームキャラクターが猛スピードで空間を駆け抜ける爽快感と、配信者のリアルな驚きがストレートに伝わるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "槍のつかいかた",
+   "views": 2685299,
+   "sec": 22,
+   "at": "2025-12-11T09:39:18Z"
+  }
+ },
+ "dZBXURhC8sk": {
+  "summary": "マイクラで異形のモンスターに追われる実況者のハプニング映像。最後は大量のウォーデンに囲まれて絶叫する。",
+  "kind": "こわい",
+  "emotion": "こわい",
+  "people": "無し",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "最後ぐろ注意",
+  "first_frame": "手ブレしているマイクラの洞窟らしき画面に「色違いの」という字幕",
+  "first2s_voice": "色違いのルティがフルボッコされる瞬間",
+  "promise": "色違いのルティがフルボッコされる瞬間を見届ける",
+  "first_event_t": 2.1,
+  "first_event": "赤く長い手足を持つ不気味なモンスターが画面いっぱいに現れる",
+  "main_payoff_t": 53.6,
+  "main_payoff": "暗闇の中で無数のウォーデンに囲まれて襲われる",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 2.1,
+    "what": "赤い不気味なモンスターが現れて追いかけてくる"
+   },
+   {
+    "t": 41.2,
+    "what": "ウォーデンたちの群れに遭遇する"
+   },
+   {
+    "t": 53.6,
+    "what": "行き止まりでウォーデンたちに一斉に襲われる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜57.0",
+  "narration_chars": 0,
+  "text_amount": "普通",
+  "music": "不気味なホラー効果音とパニックを煽るBGM",
+  "rewatch": true,
+  "rewatch_why": "恐怖とパニックの展開の激しさをもう一度確認したくなるから",
+  "share": true,
+  "share_why": "ホラーゲームのようなパニック映像として友達を驚かせるのにちょうどよいから",
+  "why": "ゲームの深い知識がなくても、モンスターに追われる恐怖と絶叫がそのまま伝わるから",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "血まみれのベリティ",
+   "views": 2476781,
+   "sec": 57,
+   "at": "2026-07-08T08:10:47Z"
+  }
+ },
+ "lDnkoc9fiz8": {
+  "summary": "実況者が他プレイヤーのシュールかつ華麗なマインクラフトのパルクール動画を視聴する。驚異的なジャンプやアイテム使いの連続のあと、予想外の結末を迎える。",
+  "kind": "技・神プレイ",
+  "emotion": "すごい",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "プロサプレイヤーのパルクールを見るドクタードーナツ",
+  "first_frame": "上が実況者の男性の顔、下がマインクラフトのゲーム画面（光るブロックのポータル）",
+  "first2s_voice": "プロサプレイヤーのパルクールを見るドクタードーナツ",
+  "promise": "このプレイヤーがどのような驚異的なパルクールを見せてくれるのかを期待させる。",
+  "first_event_t": 4.8,
+  "first_event": "プレイヤーが高速で足場を乗り継いでいくパルクールが始まる。",
+  "main_payoff_t": 57.0,
+  "main_payoff": "パルクールの最後にクリスタルが出現する謎めいた演出で終わる。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 19.1,
+    "what": "ボートに乗ったプレイヤーがマグマの上を高速で通過する"
+   },
+   {
+    "t": 36.1,
+    "what": "村人を乗せたトロッコなどが連鎖するパルクール"
+   },
+   {
+    "t": 57.0,
+    "what": "ゴール地点にピンクのクリスタルが現れる演出"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜59.0",
+  "narration_chars": 35,
+  "text_amount": "普通",
+  "music": "リズミカルなゲームBGMと、驚きに合わせた効果音",
+  "rewatch": true,
+  "rewatch_why": "テンポが早く、細かいパルクールの技をもう一度じっくり見たいため。",
+  "share": true,
+  "share_why": "人間の予測を超えるパルクールの動きが面白く、誰かに見せたくなるから。",
+  "why": "マイクラの知識がなくても、映像としてのスピード感とシュールな連続技を楽しめるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "プロ",
+   "views": 2295987,
+   "sec": 60,
+   "at": "2026-05-13T10:56:24Z"
+  }
+ },
+ "dKdWA52UooY": {
+  "summary": "マイクラの配信者が寝落ちしていた拠点を探し当て、荒らされていないことに狂喜乱舞する動画。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "拠点発見／Soil Base Sleeping",
+  "first_frame": "暗い地下を探索するマイクラのプレイ画面、左上に配信者のウェブカメラ映像、上部に「拠点発見 Soil Base Sleeping」の文字。",
+  "first2s_voice": "寝落ち中に野良の拠点を発掘するドクタードーナツ",
+  "promise": "寝落ちしていたプレイヤーが、他のプレイヤーに拠点を見つけられ、どうなるのかを見せる。",
+  "first_event_t": 2.0,
+  "first_event": "トロッコの音が聞こえ、地下で不審な音に気づく。",
+  "main_payoff_t": 22.0,
+  "main_payoff": "壁を壊して出た先が、寝落ちしていた拠点そのままで、荒らされていないことに狂喜乱舞する。",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 22.0,
+    "what": "拠点が無傷のままで見つかり、大喜びする。"
+   },
+   {
+    "t": 43.0,
+    "what": "チャットの視聴者からアドバイスをもらい、驚いてツッコミを入れる。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜52.0",
+  "narration_chars": 26,
+  "text_amount": "多い",
+  "music": "トロッコの環境音や掘削音のほか、プレイヤーの笑い声や歓声がメイン。",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": true,
+  "share_why": "寝落ちした拠点が無事だった時のリアクションが面白いため。",
+  "why": "寝落ちした拠点が無事だった時の子供のような大喜びのリアクションが誰でも楽しめるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "10億円の拠点を発掘する",
+   "views": 2212214,
+   "sec": 51,
+   "at": "2026-04-05T08:31:26Z"
+  }
+ },
+ "OBtcM700t-c": {
+  "summary": "ドクター・ドナッツが各国語の「ありがとう」を発音するフィルターゲームに挑戦する。しかし後半になるにつれて発音が崩れ、意味不明な言葉を連発して笑いを誘う。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "各国のありがと",
+  "first_frame": "海外の配信者風の男性の顔がアップで映り、頭上に「各国のありがと」という見出しが表示されている。",
+  "first2s_voice": "各国の感謝を伝える言葉を言うドクタードナッツ",
+  "promise": "各国語の「ありがとう」を綺麗に発音できるのか、それとも失敗するのかという期待を持たせる。",
+  "first_event_t": 3.0,
+  "first_event": "「Arigato gozaimasu」の日本語の発音が怪しくなり始める。",
+  "main_payoff_t": 43.0,
+  "main_payoff": "ポーランド語の「Dziękuję」を発音しようとして「ダイジューク」から「ダイズーケ！」と完全に別の言葉になってしまう。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 3.0,
+    "what": "日本語の発音が崩れる"
+   },
+   {
+    "t": 35.0,
+    "what": "インドネシア語のテルミカシーで歌い出す"
+   },
+   {
+    "t": 43.0,
+    "what": "ポーランド語の発音が大豆に聞こえる音に変形していく"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "57.0",
+  "narration_chars": 20,
+  "text_amount": "多い",
+  "music": "外国風の軽快なBGMと、発音に合わせて様々な効果音が流れる。",
+  "rewatch": true,
+  "rewatch_why": "各国語の発音がどのように崩れていくかの変化をもう一度聞き直したくなるため。",
+  "share": true,
+  "share_why": "後半の言語破壊的な間違え方がコミカルで、友達に見せたくなるため。",
+  "why": "外国語の発音がメチャクチャになっていく様子は言語の壁を越えて誰でも笑えるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ありがどござまいず",
+   "views": 2043588,
+   "sec": 58,
+   "at": "2026-02-18T07:00:19Z"
+  }
+ },
+ "nTec6oiQPeg": {
+  "summary": "実況者がマイクラの連打式PvP（ベッドウォーズ等）をプレイするが、不運または操作ミスで落下し「人生のように落ちた」と自虐する。その後、画面が切り替わり再びロビーから再開しようとする。",
+  "kind": "対決・PVP",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "マインクラフトの連打式PvPにおけるゲームルールや、落下死した瞬間のシュールさ",
+  "non_player_ok": true,
+  "top_title": "連打式PvPの人口激減の理由",
+  "first_frame": "インカメラに映る配信者の顔と、マイクラのゲーム画面、上に「連打式PvPの人口激減の理由」という見出しが置かれている。",
+  "first2s_voice": "ドクタードーナツがみんな大好き統合版脳死ゴリ連打PvPをプレイします",
+  "promise": "実況者が連打式PvPでどのように戦い、なぜ人口が激減していると言われるような結末を迎えるのかを見届けることになる。",
+  "first_event_t": 4.0,
+  "first_event": "チェストを開けてアイテムを漁り始める。",
+  "main_payoff_t": 16.0,
+  "main_payoff": "敵に囲まれて奈落へ落下し「人生のように落ちた」とテロップが出る。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 9.0,
+    "what": "敵プレイヤーとの戦闘が始まる。"
+   },
+   {
+    "t": 16.0,
+    "what": "奈落へ落下してチームが敗北する。"
+   },
+   {
+    "t": 18.0,
+    "what": "配信者が頭を抱えて落ち込むリアクションをする。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "18.0",
+  "narration_chars": 47,
+  "text_amount": "多い",
+  "music": "ゲーム内の足音や攻撃音、効果音が中心で、シュールな雰囲気を作るSEが入る。",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "ゲームのルールを知らなくても、一瞬で奈落へ落ちるシュールな悲劇と配信者のリアクションで笑えるため。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "統合版の実態",
+   "views": 1904595,
+   "sec": 21,
+   "at": "2025-12-12T11:22:07Z"
+  }
+ },
+ "M_fl-5uX9ck": {
+  "summary": "ドーナッツSMP史上最大の村人交易所がチーターの拠点だったと発覚し、BANされて全貌が明かされる。その規模の大きさにプレイヤーが驚愕する。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "無し",
+  "needs_context": true,
+  "needs_context_what": "ドーナッツSMPというサーバーや、村人交易所の凄さ",
+  "non_player_ok": false,
+  "top_title": "理想の交易所",
+  "first_frame": "村人交易所の通路に立つ黒いスキンのプレイヤー",
+  "first2s_voice": "チーターの拠点がドーナッツSMP史上最大村人交易所だった件",
+  "promise": "チーターの作った史上最大の交易所がどのようなものか見せられること",
+  "first_event_t": 0.8,
+  "first_event": "プレイヤーがチーターの交易所で「チートしてる、物落とせるわけない」と指摘する",
+  "main_payoff_t": 12.0,
+  "main_payoff": "BAN後にカメラが引いていき、空中に作られた巨大すぎる交易所の全貌があらわになる",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 8.0,
+    "what": "BAN完了の演出と同時に、カメラが上空へ引き始める"
+   },
+   {
+    "t": 12.0,
+    "what": "空中に浮かぶ超巨大な交易所全景が画面いっぱいに広がる"
+   },
+   {
+    "t": 22.0,
+    "what": "内部に昆布ファームやトロッコ鉄道まで完備されていることが分かる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "余韻・説明で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.4秒",
+  "narration_chars": 58,
+  "text_amount": "多い",
+  "music": "緊張感のあるBGMと、驚きを強調する効果音",
+  "rewatch": true,
+  "rewatch_why": "あまりにも巨大で狂った建築の全貌をもう一度見返したくなるから",
+  "share": true,
+  "share_why": "チーターの基地のスケールが常軌を逸していて面白いから",
+  "why": "マイクラの建築のスケール感が分からないと、ただの巨大な建造物にしか見えないため",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドーナツSMP史上最大村人交易所",
+   "views": 1852823,
+   "sec": 33,
+   "at": "2026-05-18T07:00:24Z"
+  }
+ },
+ "hm6OJrvdDRk": {
+  "summary": "ドクタードーナツが槍にあり得ない数のエンチャントを合成していく動画。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "槍という武器や、エンチャントの仕様上通常はこれほど多く付与できないこと。",
+  "non_player_ok": true,
+  "top_title": "ドクタードーナツが槍に全エンチャ合成",
+  "first_frame": "金床のGUIが開かれ、手前に多くのエンチャント本が並んでいる画面と、左上にプレイヤーのWebカメラ映像。",
+  "first2s_voice": "ドクタードーナツが最強の槍を金床合成で貫通を付けれる",
+  "promise": "槍にどれだけ多くのエンチャントを付けられるのかという期待。",
+  "first_event_t": 3.0,
+  "first_event": "金床で槍に次々とエンチャント本が合成されていく。",
+  "main_payoff_t": 100.0,
+  "main_payoff": "ウィンドバーストまで合成され、あり得ない数のエンチャントが付いた最強の槍が完成して叫ぶ。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 22.0,
+    "what": "多くのエンチャントがすでに付いた状態になる。"
+   },
+   {
+    "t": 47.0,
+    "what": "さらに looting や多くのエンチャントが増えていく。"
+   },
+   {
+    "t": 100.0,
+    "what": "ウインドバーストも合成され、信じられない全エンチャント槍が完成する。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜137.0",
+  "narration_chars": 154,
+  "text_amount": "多い",
+  "music": "ゲーム音とプレイヤーの興奮した叫び声のみ。",
+  "rewatch": true,
+  "rewatch_why": "あり得ない数のエンチャントが次々と付いていく驚きの過程をもう一度見たくなるため。",
+  "share": true,
+  "share_why": "バグかのようなぶっ壊れ仕様の面白さを共有したくなるため。",
+  "why": "マイクラの知識がなくても、見たこともない数の能力が1つの武器に付いていく異常さが視覚的に伝わるため。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ぼくのかんがえたさいきょうの槍",
+   "views": 1809517,
+   "sec": 98,
+   "at": "2025-12-11T14:14:33Z"
+  }
+ },
+ "7rmWLhXg3kg": {
+  "summary": "剣PVPの上級者と戦うことになったドクター・ドナッツが、圧倒的な実力差で瞬殺される。最後には無反応で驚きを表現する様子が映されている。",
+  "kind": "対決・PVP",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "ドクター・ドナッツの普段の実力や、相手（Sharpness）の強さ・有名さ",
+  "non_player_ok": true,
+  "top_title": "ドクターードナッツ／壮大なリアクション",
+  "first_frame": "スキンを着たプレイヤーと、画面左上にヘッドホンをつけた男性のワイプ画面",
+  "first2s_voice": "Sharpnessが戦うのを見て過去一の反応を見せるドクターードナッツ",
+  "promise": "ドクター・ドナッツが対戦相手にどうやられてしまうのか、またその過激なリアクションが見られることへの期待",
+  "first_event_t": 5.8,
+  "first_event": "ドクター・ドナッツが「これ終わったかも」と話し始める",
+  "main_payoff_t": 33.3,
+  "main_payoff": "敗北後に一切の言葉を失い、静かに画面を見つめる無反応のリアクションを見せる",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 17.5,
+    "what": "コンボを開始されて一方的に攻撃される"
+   },
+   {
+    "t": 31.5,
+    "what": "瞬殺されてリスポーン画面になる"
+   },
+   {
+    "t": 33.3,
+    "what": "無反応で固まる"
+   }
+  ],
+  "dead_time": [
+   [
+    21.0,
+    26.0
+   ]
+  ],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "33.3",
+  "narration_chars": 62,
+  "text_amount": "多い",
+  "music": "緊張感のあるゲームBGMと、テンポの良い効果音",
+  "rewatch": true,
+  "rewatch_why": "圧倒的な実力差と、最後の無反応なリアクションのコントラストが面白いから",
+  "share": true,
+  "share_why": "ゲームでボコボコにされて無言になるシュールな瞬間を友達と共有したくなるから",
+  "why": "ゲームの勝敗や対戦相手の上手さが直感的に分かるため、マイクラを遊ばない人でもシュールな敗北劇として楽しめる",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "Wemmbu vs 剣PvP最強シャープネス",
+   "views": 1767526,
+   "sec": 36,
+   "at": "2025-12-06T02:24:20Z"
+  }
+ },
+ "6UYIFKtJSsA": {
+  "summary": "配信者が視聴者が作った建築に入ろうとしたところ、トラップか何かでBANされかけ、焦って配信を終了した。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "あと1mmでBANされるドクタードーナツ",
+  "first_frame": "インカメラの男性のワイプとマイクラの画面",
+  "first2s_voice": "ドクタードーナツは視聴者が作った建築のせいで",
+  "promise": "どうやってBANされかけるのか？",
+  "first_event_t": 3.0,
+  "first_event": "看板が並べられた家に入ろうとする",
+  "main_payoff_t": 16.0,
+  "main_payoff": "家に入った直後に爆発が起き、焦って配信を強制終了する",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 16.0,
+    "what": "家の中で爆発が起き、配信を辞める"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜26.0",
+  "narration_chars": 61,
+  "text_amount": "普通",
+  "music": "不穏なゲーム音とリアクションの音声",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "配信者が理不尽にBANされかけるリアクションがシンプルに面白いから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツBAN一歩手前",
+   "views": 1697516,
+   "sec": 27,
+   "at": "2025-12-08T08:00:15Z"
+  }
+ },
+ "HS08opEYuvg": {
+  "summary": "トラップの天才が作った偽りのゴーストブロックに、ドクタードーナツがまんまと引っかかりハメられる様子を描いた動画です。",
+  "kind": "いたずら・トラップ",
+  "emotion": "笑える",
+  "people": "DrDonutt, JudeLow",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "ドクタードーナツ／vs トラップの天才",
+  "first_frame": "平原に立つドクタードーナツと、操作するプレイヤーの視点",
+  "first2s_voice": "トラップの天才ジデローがドクタードーナツを引っ掛けます",
+  "promise": "トラップの天才が仕掛けた偽のブロックにドクタードーナツがどうやって落ちていくのか期待させる。",
+  "first_event_t": 2.0,
+  "first_event": "ゴーストブロックの仕組みを説明し始める",
+  "main_payoff_t": 228.0,
+  "main_payoff": "ドクタードーナツが偽りのターゲットに向かってエンダーパールを投げ、トラップに落下して死亡する。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 136.0,
+    "what": "ホッパーのアイテム名を変えるタスクを実行しようとしてハプニングが起きる"
+   },
+   {
+    "t": 174.0,
+    "what": "ジデローがトラップの偽ゴーストブロックについてドクタードーナツに説明する"
+   },
+   {
+    "t": 228.0,
+    "what": "ドクタードーナツがトラップに落下して倒される"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "31.0, 54.0, 104.0, 116.0, 155.0, 229.0",
+  "narration_chars": 570,
+  "text_amount": "普通",
+  "music": "コミカルな効果音と軽いBGM",
+  "rewatch": true,
+  "rewatch_why": "ドクタードーナツが完全に引っかかってしまう瞬間をもう一度見たくなるから。",
+  "share": true,
+  "share_why": "友人を引っかける心理戦のやり取りがユーモラスだから。",
+  "why": "マイクラを知らなくても、心理戦にハメられて引っかかる人間のリアクションとして純粋に面白いから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "JudeLowがドクタードーナツを騙した方法",
+   "views": 1592387,
+   "sec": 168,
+   "at": "2025-12-19T07:00:15Z"
+  }
+ },
+ "51rs2PPD1p0": {
+  "summary": "友達に犬を殺されたときのAIの反応の違いを検証するショート動画です。ChatGPTとGrokの異なる反応とそれぞれの特徴が描かれています。",
+  "kind": "ネタ・寸劇",
+  "emotion": "意外・驚き",
+  "people": "無し",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "最後まで見ると..",
+  "first_frame": "マイクラの家の中でオオカミを見つめるプレイヤーと、画面右上には配信者の顔が映っている。画面左側にはChatGPTやGrokなどのAIアイコンが表示されている。",
+  "first2s_voice": "友達がお前の家を襲撃して犬を殺されたとき各AI反応の違いChatGPTの場合",
+  "promise": "AIによって犬を殺されたときの反応がどう違うのかを見せる。",
+  "first_event_t": 5.0,
+  "first_event": "ChatGPTが「sad」とテキスト表示しつつも冷静な返答をする。",
+  "main_payoff_t": 48.0,
+  "main_payoff": "Grokが用意した大量のTNTによる軌道爆撃で一気に周囲が吹き飛ぶ。",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 5.0,
+    "what": "ChatGPTの比較的落ち着いた冷静な反応"
+   },
+   {
+    "t": 48.0,
+    "what": "Grokによる強力なTNT軌道爆撃の発生"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0:00-0:50",
+  "narration_chars": 200,
+  "text_amount": "多い",
+  "music": "ゲーム内の環境音および爆発音、不穏な演出のBGM",
+  "rewatch": true,
+  "rewatch_why": "後半のGrokの過激すぎる爆撃の迫力ともう一度見比べたくなるため。",
+  "share": true,
+  "share_why": "AIごとの極端な性格の違いとマイクラの派手な爆破オチが面白いから。",
+  "why": "マイクラの専門知識がなくても、AIのキャラクター性と過激な爆破のギャップで十分に楽しめます。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "軌道爆撃砲",
+   "views": 1417585,
+   "sec": 51,
+   "at": "2026-03-29T06:00:05Z"
+  }
+ },
+ "ZJyyzhbTNew": {
+  "summary": "海外配信者のマイクラ配信の切り抜きで、ダクアビスとドクター・ドーナツによる不自然でおかしな動きの再現コントが展開されます。奇妙なアクションやテンポの良い笑いでシュールなネタ動画になっています。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "Daquavis, DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "冷笑の冷笑／のガッツリ冷笑",
+  "first_frame": "海外の男性配信者がヘッドホンをつけてパソコン画面を見つめているワイプと、マイクラの草原でモブやプレイヤーが動いているゲーム画面。",
+  "first2s_voice": "ドリモー冷笑するダクアビスを冷笑するドクターードーナツ",
+  "promise": "ダクアビスとドクター・ドーナツによる不自然でコミカルなマイクラの再現コントが見られること。",
+  "first_event_t": 3.0,
+  "first_event": "キャラクターが不自然な動きで歩き回る。",
+  "main_payoff_t": 42.0,
+  "main_payoff": "チキンにまたがったキャラクターが空中を奇妙な挙動で飛び回る。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 14.0,
+    "what": "ケーキを次々とすごいスピードで食べる"
+   },
+   {
+    "t": 38.0,
+    "what": "次々に植木鉢に花を綺麗に並べていく"
+   },
+   {
+    "t": 42.0,
+    "what": "チキンが空中で激しく動き回るコント"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-60.0",
+  "narration_chars": 204,
+  "text_amount": "多い",
+  "music": "アップテンポなBGMとボイスロイドのナレーション、配信者の笑い声やゲームの効果音",
+  "rewatch": true,
+  "rewatch_why": "テンポよく次々と起こるシュールなネタや動きの細部をもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "マイクラの知識がなくても純粋に動きやコントとして笑えるシュールさがあるから。",
+  "why": "マイクラのシステムを知らなくても、キャラクターの奇妙な動きや配信者の爆笑リアクションだけで十分面白さが伝わるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "冷笑系Dream vs 冷笑系Daquavis vs 冷笑系ドクタードーナツ vs ダークライ",
+   "views": 1390402,
+   "sec": 60,
+   "at": "2025-12-02T18:00:43Z"
+  }
+ },
+ "tWnXoybL81I": {
+  "summary": "透明人間にされて確実に殺すための監獄に閉じ込められた男が、TNTやウォーデンなどの罠をすべて耐え抜いて脱出する。圧倒的な実力で敵を返り討ちにする対決動画。",
+  "kind": "対決・PVP",
+  "emotion": "すごい",
+  "people": "FlameFrags",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "不死身と呼ばれた男／vs 確実に殺る監獄",
+  "first_frame": "雪景色の中、白い通路を進む青いスキンと黒い服のキャラクターが映っている。",
+  "first2s_voice": "敵対勢力をオタクたら透明人間に落とされ殺害するための監獄に閉じ込められました",
+  "promise": "透明人間に落とされ、確実に殺すための監獄に閉じ込められた男が、どうやって生還するのかを見届けること。",
+  "first_event_t": 5.0,
+  "first_event": "暗闇の監獄の空間にワープし、TNTが周囲に出現する。",
+  "main_payoff_t": 58.0,
+  "main_payoff": "敵の攻撃や罠をすべて乗り越え、チームメイトを倒して監獄から脱出する。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 22.0,
+    "what": "TNTの爆発トラップをすべて耐え切る"
+   },
+   {
+    "t": 35.0,
+    "what": "強力なウォーデンを討伐する"
+   },
+   {
+    "t": 58.0,
+    "what": "敵の攻撃をくぐり抜けて脱出する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "6.0",
+  "narration_chars": 130,
+  "text_amount": "多い",
+  "music": "緊張感のあるBGMと、TNTの爆発音や敵のうめき声などの効果音。",
+  "rewatch": true,
+  "rewatch_why": "圧倒的な難易度の罠を次々とクリアしていく爽快感を再び味わうため。",
+  "share": true,
+  "share_why": "信じられないほどの過酷な生存劇がコンパクトにまとまっていて見せたくなるから。",
+  "why": "ゲームのルールを知らなくても、主人公が絶体絶命のピンチを次々とスマートに切り抜ける様子がシンプルにカッコいいから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "flamefragsの監獄脱出(Unstable SMP)",
+   "views": 1372256,
+   "sec": 69,
+   "at": "2026-02-09T06:00:47Z"
+  }
+ },
+ "AdBu338pax8": {
+  "summary": "配信者が罠を仕掛けたプレイヤーに騙されたふりをして、相手を罠にハメて倒した。最後にはアイテムをごっそり回収している。",
+  "kind": "いたずら・トラップ",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "インド訛りの／トラッパー",
+  "first_frame": "溶岩の上にアイテムを落として待ち構えているプレイヤーの視点と、ワイプにヘッドフォンをつけた配信者の顔",
+  "first2s_voice": "陽気なプレイヤーと見せかけた天才的な視聴者に騙されるドクタードーナツ",
+  "promise": "騙されたふりをした配信者が、相手をどう罠にハメるのかを見せる",
+  "first_event_t": 3.4,
+  "first_event": "配信者がキレる声を上げながらマグマの中に落ちる",
+  "main_payoff_t": 53.6,
+  "main_payoff": "騙されたふりをして案内させた相手を、罠にかけてマグマに落とし倒した",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 53.6,
+    "what": "相手を落とし穴に突き落としてキルした"
+   }
+  ],
+  "dead_time": [
+   [
+    17.5,
+    30.0
+   ]
+  ],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜2.0",
+  "narration_chars": 35,
+  "text_amount": "普通",
+  "music": "インド風の民族音楽が流れている",
+  "rewatch": true,
+  "rewatch_why": "配信者がどのように相手を油断させて罠に誘導したのか、駆け引きのやり取りをもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "どんでん返しのあるコミカルな罠かけ動画なので、友人にシェアして楽しめるから。",
+  "why": "マイクラの知識がなくても、騙し合いの末に相手を出し抜く展開が分かりやすく面白いから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツを騙す",
+   "views": 1303822,
+   "sec": 61,
+   "at": "2026-02-08T22:01:00Z"
+  }
+ },
+ "RN6y6ttoaAU": {
+  "summary": "3日後に何かが来ると告げられたマイクラの世界で、仲間たちと共に迎え撃つ様子を描いた動画です。緊迫した雰囲気の中、決行の時を迎えてモンスターたちと対峙します。",
+  "kind": "ネタ・寸劇",
+  "emotion": "意外・驚き",
+  "people": "テムティ",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "テムティ",
+  "first_frame": "木造の家の窓から緑の景色が見え、中央にスマイルマークの置物が置かれている場面",
+  "first2s_voice": "中国産メリティに秘密兵器で対抗する",
+  "promise": "3日後に何が起きるのか、そしてどんな戦いが始まるのかが気になって見続けることになります。",
+  "first_event_t": 5,
+  "first_event": "3日後に何かが来ると告げられるメッセージが表示される。",
+  "main_payoff_t": 54,
+  "main_payoff": "仲間たちが一斉に集まり、決戦の準備が整う。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 5,
+    "what": "3日後に何かが来ると告知される"
+   },
+   {
+    "t": 27,
+    "what": "仲間が登場する"
+   },
+   {
+    "t": 54,
+    "what": "仲間たちが全員集合する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0",
+  "narration_chars": 150,
+  "text_amount": "多い",
+  "music": "緊張感を高めるBGMと効果音が使用されている。",
+  "rewatch": true,
+  "rewatch_why": "登場人物たちの動きや展開の速さをもう一度確認したくなるからです。",
+  "share": true,
+  "share_why": "ダイナミックな展開と意外な仲間たちの登場が面白いからです。",
+  "why": "マイクラの知識がなくても、モンスターとの戦いに向けたドラマチックな展開として楽しめます。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ベリティ中国進出",
+   "views": 1267935,
+   "sec": 60,
+   "at": "2026-07-04T22:06:09Z"
+  }
+ },
+ "8fdla05rjhQ": {
+  "summary": "配信者がマイクラでPCという2文字の超レアなMCIDを持つプレイヤーに遭遇し驚く動画。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "2文字のマイクラID（MCID）がなぜレアで価値が高いのかという背景知識",
+  "non_player_ok": false,
+  "top_title": "たった2文字の／MCID",
+  "first_frame": "「たった2文字のMCID」という見出しと、配信者のDrDonutがチャット画面を見ている様子",
+  "first2s_voice": "ドクタードーナツが最もレアなマイクラユーザー名を見つけます",
+  "promise": "たった2文字の珍しいMCIDを持つプレイヤーがどう登場するのかを見る期待感",
+  "first_event_t": 3.0,
+  "first_event": "チャット欄で「PC」という名前のプレイヤーが1億円払ったことに気づく",
+  "main_payoff_t": 13.0,
+  "main_payoff": "テレポートした先で、PCという2文字の名前の上にレアなマントをつけたプレイヤーが現れる",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 3.0,
+    "what": "チャット欄で「PC」という2文字のプレイヤー名を発見する"
+   },
+   {
+    "t": 13.0,
+    "what": "実際に目の前にレアなMCIDとマントを持つプレイヤーが現れる"
+   }
+  ],
+  "dead_time": [
+   [
+    21.0,
+    27.0
+   ]
+  ],
+  "ending": "途中で切れる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-18.0",
+  "narration_chars": 26,
+  "text_amount": "普通",
+  "music": "盛り上がりを煽るBGMと驚きを強調する効果音",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "マイクラのIDの仕様や価値を知らないと、何がレアでなぜ驚いているのか伝わりにくいから。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "激レアさんを発見するドクタードーナツ",
+   "views": 1228624,
+   "sec": 30,
+   "at": "2025-12-22T05:51:17Z"
+  }
+ },
+ "ACGezwCD2Rw": {
+  "summary": "配信者がマイクラサーバーの隠し拠点を訪れ、視聴者の座標をリークしてしまうハプニングが起きる。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "やらかした",
+  "first_frame": "マイクラの竹林の映像と、ワイプにヘッドホンをつけた男性の顔が映っている。",
+  "first2s_voice": "視聴者の看板をリークしてしまうドクターナッツ",
+  "promise": "配信者がうっかり個人情報の看板を公開してしまい、どうなるのかを見せる。",
+  "first_event_t": 0.0,
+  "first_event": "竹林のそばで、視聴者のIPアドレスが書かれた看板が映る。",
+  "main_payoff_t": 43.1,
+  "main_payoff": "画面にリークを示すログが表示され、配信者が慌てる。",
+  "payoffs": 1,
+  "payoff_list": [
+   {
+    "t": 43.1,
+    "what": "画面にリーク情報のチャットログが流れ、配信者が気付いて驚く。"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0秒〜47.0秒全体",
+  "narration_chars": 51,
+  "text_amount": "多い",
+  "music": "ゲーム音と笑い声、配信者の音声のみで、BGMは無し。",
+  "rewatch": false,
+  "rewatch_why": "無し",
+  "share": false,
+  "share_why": "無し",
+  "why": "配信者が生放送中でやらかす緊張感のある瞬間は、マイクラ未経験者でも状況が直感的に伝わるため面白い。",
+  "_model": "gemini-3.5-flash-lite",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "岩盤漏洩",
+   "views": 1210246,
+   "sec": 47,
+   "at": "2026-05-14T06:00:09Z"
+  }
+ },
+ "G1tnrbmMovc": {
+  "summary": "DrDonutがマイクラの視聴者に数千万の買い物を持ちかけたところ、大勢の視聴者がテレポートで押し寄せて囲み、制裁を下した。最後に視聴者から金を払うように言われ、もう逃げられない状況で終わる。",
+  "kind": "事件・ハプニング",
+  "emotion": "笑える",
+  "people": "DrDonut",
+  "needs_context": true,
+  "needs_context_what": "マインクラフトのマルチプレイや視聴者参加型配信における、チャットやコマンド、経済システムの文脈。",
+  "non_player_ok": false,
+  "top_title": "数の力で制裁",
+  "first_frame": "氷のブロックで囲まれたマインクラフトのワールドで、プレイヤーキャラクターがチェストやダイヤモンド鉱石の近くに立っている様子。左上に配信者の顔ワイプ。",
+  "first2s_voice": "詐欺ったガキに1万人の視聴者をプレゼントするドクタードーナツ",
+  "promise": "詐欺をしたプレイヤーが多くの視聴者にどう制裁されるのかを見せる",
+  "first_event_t": 2.0,
+  "first_event": "2000万の金額のやり取りがあり、空っぽのインベントリが映る。",
+  "main_payoff_t": 22.0,
+  "main_payoff": "大量の視聴者がテレポートで一斉に押し寄せ、DrDonutを囲み逃げ場をなくしたこと。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 12.0,
+    "what": "DrDonutが攻撃を受けてダメージを受ける"
+   },
+   {
+    "t": 19.0,
+    "what": "大量の視聴者がテレポートで次々に現れる"
+   },
+   {
+    "t": 27.0,
+    "what": "囲まれたDrDonutが追い詰められる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "途中で切れる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-31.0",
+  "narration_chars": 26,
+  "text_amount": "多い",
+  "music": "ゲーム内の足音や攻撃音に加え、状況に合わせたユーモラスな効果音やBGMが使用されている。",
+  "rewatch": true,
+  "rewatch_why": "大量の視聴者が一斉に押し寄せるカオスな瞬間や、配信者の焦る表情をもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "配信者と視聴者によるドタバタ劇が分かりやすく、マイクラを知らない人でも笑えるから。",
+  "why": "マイクラの専門知識がなくても、大量のキャラクターが押し寄せて「制裁」されるドタバタとした状況だけで面白さが伝わる。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "詐欺師にプレゼント",
+   "views": 1203717,
+   "sec": 31,
+   "at": "2026-05-11T09:00:16Z"
+  }
+ },
+ "gtE8VMrgrA4": {
+  "summary": "マイクラのUnstable SMPのファーランドの先を探索する様子と、その先での戦いが描かれている。",
+  "kind": "対決・PVP",
+  "emotion": "意外・驚き",
+  "people": "4CVIT, Sharpness, eggchan, conexion",
+  "needs_context": true,
+  "needs_context_what": "ファーランドやSMPサーバー、エンダーパール砲などのマイクラの専門知識",
+  "non_player_ok": false,
+  "top_title": "Sharpnessを追う",
+  "first_frame": "マインクラフトのワールドの遠景と日本語の字幕",
+  "first2s_voice": "スポーンから1200万ブロック離れた場所に生成されるUnstable SMPのファーランドを探索する面々..",
+  "promise": "ファーランドの先には何があるのか、プレイヤーはそこにたどり着けるのかを見せること",
+  "first_event_t": 21.0,
+  "first_event": "1200万ブロック地点に到達する",
+  "main_payoff_t": 248.0,
+  "main_payoff": "メイスを使ったPvP戦闘が繰り広げられる。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 114.0,
+    "what": "雪の積もった草ブロックを発見する"
+   },
+   {
+    "t": 217.0,
+    "what": "プレイヤー同士の戦闘が勃発する"
+   },
+   {
+    "t": 248.0,
+    "what": "メイスを用いた激しいPvP戦闘が展開される"
+   }
+  ],
+  "dead_time": [
+   [
+    18.0,
+    20.0
+   ],
+   [
+    40.0,
+    44.0
+   ],
+   [
+    140.0,
+    144.0
+   ]
+  ],
+  "ending": "途中で切れる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "24.0, 41.0, 106.0, 217.0",
+  "narration_chars": 200,
+  "text_amount": "普通",
+  "music": "緊張感のあるBGMとゲーム内の環境音・戦闘音が混ざっている",
+  "rewatch": true,
+  "rewatch_why": "未知の領域での探索とPvPの展開がスリリングで、細かいやり取りを確認したくなるから",
+  "share": true,
+  "share_why": "マイクラの極限の地での探索と戦闘という面白いテーマが扱われているから",
+  "why": "マイクラのシステムやサーバーの事情を知らないと、何がすごくてなぜ不気味なのかが伝わりにくいから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ファーランドを探索する@wemmbumc",
+   "views": 1122786,
+   "sec": 176,
+   "at": "2026-12-05T09:00:10Z"
+  }
+ },
+ "h7lZcV6NY5E": {
+  "summary": "アドベントカレンダーを見つけた配信者が、1〜3日目のドアを開けて豪華なプレゼントを受け取る。カレンダーの趣向を凝らした作りに驚き、喜ぶ。",
+  "kind": "建築・作品",
+  "emotion": "すごい",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "1日毎に開封する／クリスマス待機場",
+  "first_frame": "雪景色の中に立つ、クリスマスツリー型のアドベントカレンダーの一部。左上に配信者の顔の映像。",
+  "first2s_voice": "ドクタードーナツがクリスマスまでの日数を数えるアドベントカレンダーを開封します。",
+  "promise": "アドベントカレンダーの扉を開けると中から何が出てくるのか期待させる。",
+  "first_event_t": 5.4,
+  "first_event": "プレイヤーたちがツリーの頂上の数字を確認し、ドアを壊して中に入る",
+  "main_payoff_t": 37.8,
+  "main_payoff": "最初のシェーカーボックスを開けると、大量の不死のトーテムなどの豪華なアイテムが入っていた。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 37.8,
+    "what": "1日目のプレゼント（大量の不死のトーテムなど）を開封する"
+   },
+   {
+    "t": 111.4,
+    "what": "2日目のプレゼント（雪だるまの家の中のチェスト）を開封する"
+   },
+   {
+    "t": 145.2,
+    "what": "3日目のプレゼント（クリーパーやTNTを模した部屋のチェスト）を開封する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "人の反応で終わる",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0〜116.0",
+  "narration_chars": 54,
+  "text_amount": "多い",
+  "music": "クリスマスらしい楽しげなBGMとマイクラの効果音。",
+  "rewatch": true,
+  "rewatch_why": "プレゼントの内容や、それぞれの日のユニークな建築を細かく見たいため。",
+  "share": true,
+  "share_why": "クリスマスの雰囲気が楽しく、サプライズの規模が大きいため誰かと共有したくなる。",
+  "why": "マイクラの建築のクオリティが高く、クリスマスまでのカウントダウンというワクワク感が誰にでも伝わるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "アドベントカレンダー開封儀式",
+   "views": 1115378,
+   "sec": 117,
+   "at": "2025-12-09T13:14:46Z"
+  }
+ },
+ "HhuvNYbYJSs": {
+  "summary": "ベリティというキャラクターが、様々な編集やミームと組み合わさって登場するマイクラの動画。最後はクリスティアーノ・ロナウドも登場する。",
+  "kind": "ネタ・寸劇",
+  "emotion": "笑える",
+  "people": "ロナウド",
+  "needs_context": true,
+  "needs_context_what": "ベリティというキャラクターや、関連するミームの背景知識",
+  "non_player_ok": false,
+  "top_title": "ベリティ edit／良質ランキング",
+  "first_frame": "黒背景に「ベリティ edit 良質ランキング」という黄色い文字と笑顔のマーク、数字の1〜4",
+  "first2s_voice": "無し",
+  "promise": "ランキングやベリティを使った面白い編集の展開を見せること",
+  "first_event_t": 1.0,
+  "first_event": "黄色い笑顔マークが画面中にたくさん現れる",
+  "main_payoff_t": 14.0,
+  "main_payoff": "マインクラフトのワールドにクリスティアーノ・ロナウドが登場する。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 1.0,
+    "what": "笑顔マークが大量発生する"
+   },
+   {
+    "t": 13.0,
+    "what": "気味の悪い不気味な顔が現れる"
+   },
+   {
+    "t": 14.0,
+    "what": "クリスティアーノ・ロナウドが登場する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "15.0",
+  "narration_chars": 28,
+  "text_amount": "普通",
+  "music": "リズミカルでコミカルなBGMと、不穏な効果音",
+  "rewatch": true,
+  "rewatch_why": "テンポが早く、次々に変わる演出を細かく確認したくなるから",
+  "share": true,
+  "share_why": "独特なミームのノリや急なロナウドの登場が面白いから",
+  "why": "マイクラの知識が一部必要であり、ネットミームの文脈がわからないと楽しみにくい。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "TikTokで社会現象になったベリティedit",
+   "views": 1080738,
+   "sec": 40,
+   "at": "2026-06-26T20:38:13Z"
+  }
+ },
+ "vdqofR6N4Gg": {
+  "summary": "マイクラの配信者が拠点を探索中にアイテムを失い、慌てふためく様子を収めた切り抜き動画。",
+  "kind": "事件・ハプニング",
+  "emotion": "意外・驚き",
+  "people": "DrDonut",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "DonutSMPで／エリトラを失うやばさ",
+  "first_frame": "インベントリ画面と、画面左上にヘッドホンをつけた配信者の顔。黄色い背景に黒文字のタイトル。",
+  "first2s_voice": "ドクタードーナツが現実でもゲームでもしにます",
+  "promise": "主人公がゲーム内で何に失敗してどんな悲惨な事態になるのかを見せること",
+  "first_event_t": 5.0,
+  "first_event": "視聴者の拠点とみられる場所を歩き回る",
+  "main_payoff_t": 22.0,
+  "main_payoff": "アイテムを大量に失った直後に奈落へ落下し、絶望のあまり机に突っ伏して叫ぶ",
+  "payoffs": 2,
+  "payoff_list": [
+   {
+    "t": 13.0,
+    "what": "チェストから大量のアイテムを見つけて喜ぶ"
+   },
+   {
+    "t": 22.0,
+    "what": "アイテムを全ロスして奈落へ落下する"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": true,
+  "reaction_t": "0.0-31.0",
+  "narration_chars": 120,
+  "text_amount": "多い",
+  "music": "緊張感や驚きを強調する実況向けのBGMと効果音",
+  "rewatch": true,
+  "rewatch_why": "配信者がパニックになって机に突っ伏すリアクションの勢いが激しいため",
+  "share": true,
+  "share_why": "ゲームで絶望的なミスをした瞬間のリアクションが分かりやすく面白いから",
+  "why": "ゲームのルールを細かく知らなくても、配信者の絶望したリアクションだけで十分に面白さが伝わるから。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "ドクタードーナツは現実とゲームがリンクしてる模様",
+   "views": 1008440,
+   "sec": 32,
+   "at": "2025-12-04T08:01:18Z"
+  }
+ },
+ "Kf9XRHYy4vo": {
+  "summary": "周囲を囲まれた深い穴から脱出するため、プレイヤーが裏技的なテクニックを試すマイクラの検証動画。幾度もの絶望を乗り越え、驚きの脱出方法を編み出す。",
+  "kind": "検証・豆知識・裏技",
+  "emotion": "意外・驚き",
+  "people": "無し",
+  "needs_context": false,
+  "needs_context_what": "無し",
+  "non_player_ok": true,
+  "top_title": "中国の脱出師",
+  "first_frame": "四方を岩盤で囲まれた深い穴の底にいるキャラクターの画面",
+  "first2s_voice": "岩盤で囲まれた深い穴から脱出するという男",
+  "promise": "岩盤と溶岩に囲まれた絶望的な穴から、主人公がどうやって脱出するのかを見せること。",
+  "first_event_t": 4.1,
+  "first_event": "持ち物の木ブロックと打火石を確認する場面",
+  "main_payoff_t": 242.0,
+  "main_payoff": "誰も知らない独自のゴーストブロックの特性を利用した脱出技を成功させる。",
+  "payoffs": 3,
+  "payoff_list": [
+   {
+    "t": 22.0,
+    "what": "1回目の脱出試行で画面が歪み元の場所に戻される"
+   },
+   {
+    "t": 149.0,
+    "what": "2回目の脱出試行で再び画面が歪みアイテムが消える"
+   },
+   {
+    "t": 242.0,
+    "what": "独自の解法を発見し、ついに穴からの脱出を成功させる"
+   }
+  ],
+  "dead_time": [],
+  "ending": "オチの瞬間で切る",
+  "loop": false,
+  "reaction": false,
+  "reaction_t": "無し",
+  "narration_chars": 880,
+  "text_amount": "多い",
+  "music": "緊張感を高めるBGMと様々な効果音が付いている",
+  "rewatch": true,
+  "rewatch_why": "驚きの脱出方法がどのように実行されるのか、細部をもう一度確認したくなるから。",
+  "share": true,
+  "share_why": "アイデアの斬新さと見事な脱出劇に驚くため、友人にシェアしたくなるから。",
+  "why": "ゲームの仕様の裏をかく驚きの脱出劇が視覚的にわかりやすく展開されるため、マイクラを知らない人でも楽しめる。",
+  "_model": "gemini-flash-lite-latest",
+  "_meta": {
+   "ch": "SMPクリップ",
+   "title": "絶体絶命の窮地@q3Jun",
+   "views": 13725,
+   "sec": 171,
+   "at": "2026-12-07T06:00:03Z"
+  }
+ }
+}
