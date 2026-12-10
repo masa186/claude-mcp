@@ -1,6 +1,7 @@
 """切り抜きの見本（切り方・上部タイトル・ナレーション・字幕）を、設定ファイル1つで作る。
 
     python3 -I tools/clip_hook.py <設定.json> <元の動画.mp4> <作業フォルダ> <出力.mp4> [--narr 声.wav] [--board 絵コンテ.jpg]
+        [--wipe 小窓.mp4]
 
 設定ファイル（秒は全部「この動画の秒」。切った後の秒）
     {
@@ -12,6 +13,8 @@
       "y": {"white": 760, "red": 860, "yellow": 900},               # 色ごとの字の中心の高さ
       "duck": [[0.0, 2.6, 0.5]],             # 元の音を下げる所（倍）
       "plates": [[2.21, 5.45, 790, 935, 0.8]],  # 字幕の後ろの黒い帯（英語のチャットを消す）：始め・終わり・上・下・濃さ
+      "wipe": {"at": 2.14, "from": 4.97, "x": 0, "y": 240, "w": 325, "h": 182, "gain": 2.0},
+                                             # ドーナツの小窓（--wipe の mp4）：at＝小窓の0秒を置く秒（声も同じ）・from＝画を見せ始める秒（なければ at）・置く所・大きさ・声の倍
       "board": [[0.0, "0秒"], ...]            # 絵コンテに並べる秒と説明
     }
 
@@ -35,6 +38,7 @@ ap.add_argument('work')
 ap.add_argument('out')
 ap.add_argument('--narr', default=None)
 ap.add_argument('--board', default=None)
+ap.add_argument('--wipe', default=None, help='ドーナツの顔の小窓＋本人の声の mp4（tools/creeper_wipe.py build で作る）')
 o = ap.parse_args()
 os.makedirs(o.work, exist_ok=True)
 C = json.load(open(o.conf, encoding='utf-8'))
@@ -133,11 +137,19 @@ if o.narr:
     inputs += ['-i', o.narr]
     fc.append('[1:a]aformat=sample_rates=48000:channel_layouts=stereo,adelay=%d:all=1,volume=1.6[na]' % int(NA * 1000))
     mix.append('[na]')
+WP = C.get('wipe') if o.wipe else None
+if WP:
+    inputs += ['-i', o.wipe]
+    wi = len(inputs) // 2 - 1
+    fc.append('[%d:a]aformat=sample_rates=48000:channel_layouts=stereo,adelay=%d:all=1,volume=%.2f[wa]' % (wi, int(float(WP['at']) * 1000), float(WP.get('gain', 1.0))))
+    mix.append('[wa]')
+    fc.append('[%d:v]scale=%d:%d:flags=lanczos,setpts=PTS-STARTPTS+%.3f/TB[wv]' % (wi, int(WP['w']), int(WP['h']), float(WP['at'])))
+    fc.append("[vc][wv]overlay=%d:%d:eof_action=pass:enable='gte(t,%.3f)'[vw]" % (int(WP['x']), int(WP['y']), float(WP.get('from', WP['at']))))
 if len(mix) > 1:
     fc.append('%samix=inputs=%d:duration=first:normalize=0[aout]' % (''.join(mix), len(mix)))
 else:
     fc.append('[src]anull[aout]')
-last = 'vc'
+last = 'vw' if WP else 'vc'
 base = len(inputs) // 2
 for k, (p, s, e) in enumerate(overlays):
     inputs += ['-i', p]
