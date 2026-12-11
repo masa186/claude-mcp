@@ -1,0 +1,564 @@
+{
+ "_about": "村人（Crazy Villagers meme）に入れるドーナツの反応探し（12/11）。3チャンネルの題名 12,687本（12/10 まで）から言葉で選び、10本を Gemini に見せた。tLJYdYOuaEw と zJZlaKsSWEg は gemini-4-hydrogen でもう1回確かめた。秒は届いた動画で測り直す",
+ "reads": {
+  "IhZunVQlh9A": {
+   "duration_sec": 31.8,
+   "layout": "Streamer facecam is positioned in the top half of the screen, and the reacted clip is shown in the bottom half.",
+   "reacted_clip": "The clip shows a white cat playing with and chasing a large dark frog hopping frantically across a wooden floor in a apartment/living space, near furniture and an electric scooter. It does NOT show Minecraft villagers in a dirt pit.",
+   "streamer_lines": [
+    {
+     "start": 8.5,
+     "end": 10.2,
+     "text": "What the heck?"
+    },
+    {
+     "start": 28.5,
+     "end": 31.5,
+     "text": "Bro, that's so slimy and nasty, bro."
+    }
+   ],
+   "other_audio": "Audio from the clip includes a person off-camera saying 'What is that?', 'He went crazy. Watch out, there's a loose frog out here', and a child screaming 'Oh god! Oh god! Oh god!'. Background video audio and TikTok ending chime also play.",
+   "expressions": [
+    {
+     "start": 0.0,
+     "end": 7.5,
+     "what": "Attentive and curious gaze watching the screen."
+    },
+    {
+     "start": 8.0,
+     "end": 11.5,
+     "what": "Shocked and bewildered expression with furrowed brow."
+    },
+    {
+     "start": 12.0,
+     "end": 22.5,
+     "what": "Wide-eyed open-mouthed shock watching the frog jump frantically."
+    },
+    {
+     "start": 23.0,
+     "end": 27.5,
+     "what": "Intense shocked stare following the chaos in the clip."
+    },
+    {
+     "start": 28.0,
+     "end": 31.8,
+     "what": "Slight smile and disgusted expression as he comments on the frog."
+    }
+   ],
+   "best_exasperated_moment": {
+    "start": 12.0,
+    "end": 22.5
+   }
+  },
+  "JChbphkHMsQ": {
+   "duration_sec": 36,
+   "layout": "The streamer's facecam is located in the top half of the screen, while the reacted TikTok/YouTube clip plays in the bottom half.",
+   "reacted_clip": "The reacted clip begins (00:00-00:08) with streamer NickEh30 responding to a chat message asking if he will play GTA 6 in a family-friendly manner, stating he will drive on the right side of the road. At 00:09, chaotic and violent GTA gameplay footage plays with dramatic music, overlaid with transparent images of NickEh30 smiling villainously, showing store robberies, gunfights, and vehicular violence. It does NOT show Minecraft villagers placed in a dirt pit with beds.",
+   "streamer_lines": [
+    {
+     "start": "00:20",
+     "end": "00:28",
+     "text": "Yo, by the way, did you guys see the clip of NickEh30 driving over that random lady's face with a motorcycle? And he was laughing and smiling?"
+    },
+    {
+     "start": "00:33",
+     "end": "00:36",
+     "text": "Yo, he's lowkey going crazy, bro!"
+    }
+   ],
+   "other_audio": "Audio from NickEh30 speaking ('I'm gonna play through GTA 6 in the most family-friendly way possible...'), followed by intense dramatic background music mixed with GTA game sound effects (gunshots, robbery dialogue, engine sounds).",
+   "expressions": [
+    {
+     "start": "00:00",
+     "end": "00:08",
+     "what": "Smiling and watching intently while leaning forward"
+    },
+    {
+     "start": "00:09",
+     "end": "00:19",
+     "what": "Shocked, wide-eyed look turning into a grin and light laughter"
+    },
+    {
+     "start": "00:20",
+     "end": "00:28",
+     "what": "Talking to chat with an amused, slightly disbelieving expression"
+    },
+    {
+     "start": "00:29",
+     "end": "00:36",
+     "what": "Broad smile breaking into laughter"
+    }
+   ],
+   "best_exasperated_moment": null
+  },
+  "S4LCPwcYxjc": {
+   "raw": "```json\n{\n  \"duration_sec\": 10.74,\n  \"layout\": {\n    \"streamer_facecam\": \"top half\",\n    \"reacted_clip\": \"bottom half\"\n  },\n  \"reacted_clip\": {\n    \"description\": \"00:00-00:01: The player stands beneath a player named 'cobhaa' near a wooden structure.\\n00:01-00:04: The view zooms out to reveal a massive Minecraft build depicting a white figure with sunglasses sitting above two huge, detailed blocky feet.\\n00:05-00:08: The player breaks grass blocks near the giant feet, releasing an enormous, chaotic swarm of baby Minecraft villagers trapped inside a dirt pit, accompanied by a picture overlay of the streamer sticking his tongue out.\\n00:08-00:10: The player reacts as the crowd of baby villagers spreads across the grass.\",\n    \"shows_villagers_bed_breeding_after_sleep\": false\n  },\n  \"streamer_lines\": [],\n  \"other_audio\": [\n    {\n      \"start\": 00:01,\n      \"end\": 00:06,\n      \"description\": \"Badly played recorder flute cover music with a spoken voiceover saying: 'Can you come inside? There's a little prize for you.'\"\n    },\n    {\n      \"start\": 00:06,\n      \"end\": 00:08,\n      \"description\": \"Minecraft block breaking and entity popping sound effects.\"\n    },\n    {\n      \"start\": 00:08,\n      \"end\": 00:10,\n      \"description\": \"Streamer laughing loudly and yelling in amusement.\"\n    }\n  ],\n  \"expressions\": [\n    {\n      \"start\": 00:00,\n      \"end\": 00:04,\n      \"what\": \"watching attentively with a slight smile\"\n    },\n    {\n      \"start\": 00:05,\n      \"end\": 00:08,\n      \"what\": \"widening eyes and smiling in surprise\"\n    },\n    {\n      \"start\": 00:08,\n      \"end\": 00:10,\n      \"what\": \"laughing hysterically with mouth open wide\"\n    }\n  ],\n  \"best_exasperated_moment\": null\n}\n```\n"
+  },
+  "VbbdwOQWQqI": {
+   "duration_sec": 15,
+   "layout": "The video is split vertically into two sections: the top half displays the streamer's facecam reaction, and the bottom half shows the reacted Minecraft gameplay clip.",
+   "reacted_clip": "The reacted clip shows a player in Minecraft Bedrock Edition using Villager Spawn Eggs in a custom arena with fenced pens. When spawned, the villagers speak custom voiced lines with subtitles. The first villager says 'I didn't know we came from eggs' and 'I have hatched!'. After being hit with a sword ('Ouch!'), the player spawns another villager who says 'Hello world!'. Then the player spawns a villager that proclaims in a deep menacing voice 'Stand ready for my arrival, worm!', causing the screen to turn grayscale with dramatic choir boss music playing. It does NOT show villagers placed in a dirt pit with beds multiplying into a huge crowd after sleeping.",
+   "streamer_lines": [
+    {
+     "start": 0.0,
+     "end": 2.5,
+     "text": "I think I spawned in the wrong villager..."
+    },
+    {
+     "start": 10.5,
+     "end": 15.0,
+     "text": "Uh, I don't get what that means. 'Stand ready for my arrival, worm'? What is that?"
+    }
+   ],
+   "other_audio": "Gameplay sound effects and voiced villager lines ('I didn't know we came from eggs', 'I have hatched!', 'Ouch!', 'Hello world!', 'Stand ready for my arrival, worm!'), followed by dramatic choir orchestral boss music at 0:09.",
+   "expressions": [
+    {
+     "start": 0.0,
+     "end": 3.0,
+     "what": "talking to camera with a puzzled, curious expression"
+    },
+    {
+     "start": 3.0,
+     "end": 9.0,
+     "what": "watching the clip intently with an open mouth and attentive stare"
+    },
+    {
+     "start": 9.0,
+     "end": 15.0,
+     "what": "confused and bewildered expression, slightly squinting and leaning forward while reading the text"
+    }
+   ],
+   "best_exasperated_moment": null
+  },
+  "bSUZ5fdfqQo": {
+   "duration_sec": 27.0,
+   "layout": "The streamer's facecam is positioned on the top half of the screen, and the reacted Minecraft gameplay clip occupies the bottom half.",
+   "reacted_clip": "The clip shows a flat Minecraft superflat grass world where a row of different colored beds is set up with villagers on them, connected to a rapid redstone piston clock. As time cycles rapidly between day and night, the villagers repeatedly lie down and stand up in rhythmic unison like keys on a xylophone/piano synced to bouncy background music. Around 00:16, one green-robed villager glitched off the beds and begins sleeping directly on the flat grass floor while the others continue popping in and out of their beds. Note: The clip does NOT show Minecraft villagers placed in a dirt pit with beds multiplying into baby villagers.",
+   "streamer_lines": [
+    {
+     "start": 8.6,
+     "end": 9.9,
+     "text": "What is this?"
+    },
+    {
+     "start": 11.2,
+     "end": 14.7,
+     "text": "Why are they like... why is that one dude not waking up?"
+    },
+    {
+     "start": 21.8,
+     "end": 24.1,
+     "text": "Why is he lying on the floor?"
+    }
+   ],
+   "other_audio": "Upbeat, playful electronic instrumental music with villager grunt sound effects from the reacted Minecraft video.",
+   "expressions": [
+    {
+     "start": 0.0,
+     "end": 8.0,
+     "what": "Intense, puzzled focus watching the redstone contraption"
+    },
+    {
+     "start": 8.5,
+     "end": 15.0,
+     "what": "Confused squint and head tilt while trying to comprehend the villager behavior"
+    },
+    {
+     "start": 18.0,
+     "end": 24.0,
+     "what": "Exasperated hand gesture with palm raised, displaying baffled disbelief at the villager sleeping on the grass"
+    },
+    {
+     "start": 25.0,
+     "end": 27.0,
+     "what": "Breaking into an amused grin and chuckle"
+    }
+   ],
+   "best_exasperated_moment": [
+    18.0,
+    24.0
+   ]
+  },
+  "dOxK6bvR81g": {
+   "duration_sec": 23.0,
+   "layout": "The video is in vertical format (9:16 aspect ratio). The top half shows the streamer's facecam, and the bottom half shows the recorded Minecraft gameplay screen with voice chat audio.",
+   "reacted_clip": "The clip shows Minecraft gameplay inside an underground decorative room with custom paintings/item frames on the stone walls. Two avatars, W1zoX_ and Purrfectttt, are standing on tiled flooring while talking over voice chat about bizarre rumors of chair-sniffing and toe-talking. The clip does NOT show Minecraft villagers placed in a dirt pit with beds who multiply into a huge crowd of baby villagers after the player sleeps.",
+   "streamer_lines": [
+    {
+     "start": "00:00",
+     "end": "00:04",
+     "text": "A lot of people in my chat are saying that you're like extra extra freaky today."
+    },
+    {
+     "start": "00:04",
+     "end": "00:05",
+     "text": "What does that mean?"
+    },
+    {
+     "start": "00:16",
+     "end": "00:17",
+     "text": "Wait, you sniffed your own chair?"
+    }
+   ],
+   "other_audio": "Voice chat audio from other players (Purrfectttt and DrDonut) discussing chair sniffing, toe comments, blankets, and clarification about whose chair was sniffed.",
+   "expressions": [
+    {
+     "start": "00:00",
+     "end": "00:03",
+     "what": "running hand through hair, listening attentively with a curious expression"
+    },
+    {
+     "start": "00:05",
+     "end": "00:10",
+     "what": "smiling and chuckling while listening to the voice chat chaos"
+    },
+    {
+     "start": "00:14",
+     "end": "00:17",
+     "what": "raising hand in confusion, asking a clarifying question with a perplexed smile"
+    },
+    {
+     "start": "00:18",
+     "end": "00:23",
+     "what": "leaning forward into the camera, listening intently to the explanation"
+    }
+   ],
+   "best_exasperated_moment": null
+  },
+  "dzuCc8NOhIw": {
+   "duration_sec": 60,
+   "layout": "The streamer's webcam reaction occupies the upper portion of the vertical frame, while the Minecraft TikTok video clip being reacted to occupies the lower two-thirds of the screen below the header banner.",
+   "reacted_clip": "The reacted video does NOT show Minecraft villagers in a dirt pit with beds multiplying into a crowd after sleeping. Instead, it showcases a comedic custom mod titled 'Baby villagers mod' by @fingees_yt. Second-by-second breakdown: 00:00–00:03 introduces baby villagers working on a conveyor line for 'child labor'; 00:03–00:08 explains that the baby villager is missing parts of its head and jaw; 00:08–00:17 demonstrates crafting a scalpel and cutting body parts off donor baby villagers to graft onto another; 00:17–00:26 shows grafting extra noses and an extra pair of eyes to treat nearsightedness; 00:27–00:34 stacks multiple head sections on a baby villager to create a tall, 'super-smart' villager; 00:34–00:39 shows the player surrounded by baby villagers and emeralds, noting the surgery is expensive; 00:39–00:43 shows a four-eyed baby villager stationed at a watchtower; 00:43–00:46 shows a tall-brained baby villager mining Bitcoin ore; 00:46–00:53 shows donor baby villager remains being used as fuel in a furnace to smelt raw Bitcoin into ingots; 00:54–01:00 previews an upcoming feature adding rabid, red-eyed baby villagers.",
+   "streamer_lines": [
+    {
+     "start": 16.8,
+     "end": 18.2,
+     "text": "There we go."
+    },
+    {
+     "start": 27.2,
+     "end": 28.5,
+     "text": "Oh God."
+    },
+    {
+     "start": 34.5,
+     "end": 35.8,
+     "text": "I like that."
+    },
+    {
+     "start": 46.8,
+     "end": 47.8,
+     "text": "Okay."
+    },
+    {
+     "start": 52.3,
+     "end": 54.0,
+     "text": "Smart. Smart."
+    },
+    {
+     "start": 59.0,
+     "end": 60.3,
+     "text": "Duh! Why would you add that?"
+    }
+   ],
+   "other_audio": "Voiceover narration from fingees_yt describing the baby villager mod features and crafting mechanics, Minecraft in-game crafting and placement sound effects, and ambient video audio.",
+   "expressions": [
+    {
+     "start": 0.0,
+     "end": 16.5,
+     "what": "Resting cheek on his fist with a deadpan, focused expression watching the video."
+    },
+    {
+     "start": 16.8,
+     "end": 18.5,
+     "what": "Smiling and nodding approvingly when the villager's head is reconstructed."
+    },
+    {
+     "start": 18.5,
+     "end": 26.8,
+     "what": "Attentive, slightly puzzled stare as extra eyes and noses are attached."
+    },
+    {
+     "start": 27.0,
+     "end": 28.8,
+     "what": "Wincing, grimacing, and shaking head slightly in mild disgust."
+    },
+    {
+     "start": 34.0,
+     "end": 37.0,
+     "what": "Grinning and laughing at the giant-headed smart baby villager."
+    },
+    {
+     "start": 46.5,
+     "end": 54.0,
+     "what": "Smirking and chuckling at the Bitcoin mining and using baby villagers as furnace fuel."
+    },
+    {
+     "start": 58.8,
+     "end": 60.3,
+     "what": "Exasperated disbelief, smiling while questioning the rabies villager feature."
+    }
+   ],
+   "best_exasperated_moment": {
+    "start": 58.8,
+    "end": 60.3
+   }
+  },
+  "oEb15UdBss4": {
+   "duration_sec": 19,
+   "layout": "The streamer's facecam is located on the top half of the screen, and the reacted clip is located on the bottom half.",
+   "reacted_clip": "The clip shows a dark, shadowy silhouette of a person wearing glasses or having glowing white eyes against a dark, stormy sky background. The figure speaks in a deep, serious voice delivering a report about the harsh climate conditions on Earth (drought, heat, cold, floods). It does NOT show Minecraft villagers placed in a dirt pit with beds who multiply into a huge crowd of baby villagers after the player sleeps.",
+   "streamer_lines": [
+    {
+     "start": 15.0,
+     "end": 15.5,
+     "text": "Okay."
+    },
+    {
+     "start": 15.6,
+     "end": 17.3,
+     "text": "Wait, so there's people discovering different planets?"
+    },
+    {
+     "start": 17.4,
+     "end": 19.0,
+     "text": "I didn't even... I don't even know."
+    }
+   ],
+   "other_audio": "A deep, ominous voice from the reacted clip says: 'Just to update you on the planet Earth. The planet I am on has a very harsh climate. Drought, heat, cold, floods. I don't know how long we're going to be able to remain here. However, I will keep you posted. Bye for now.'",
+   "expressions": [
+    {
+     "start": 0.0,
+     "end": 3.5,
+     "text": "Intently watching the clip with a serious and curious expression"
+    },
+    {
+     "start": 3.5,
+     "end": 14.5,
+     "text": "Leaning forward close to the camera, resting hand on chin/mouth, staring perplexed at the video"
+    },
+    {
+     "start": 14.5,
+     "end": 19.0,
+     "text": "Confused and bewildered expression, speaking to the camera while squinting slightly"
+    }
+   ],
+   "best_exasperated_moment": {
+    "start": 15.5,
+    "end": 19.0
+   }
+  },
+  "tLJYdYOuaEw": {
+   "duration_sec": 32.0,
+   "layout": "The video has a split vertical layout: the streamer's webcam reaction is displayed in the top half, while the Minecraft reacted gameplay clip occupies the bottom half.",
+   "reacted_clip": "The reacted clip features a Minecraft player setting up a redstone repeater clock connected to a piston pushing blocks. The player sets down a bed and a village bell, then repeatedly places red beds into a spot where a piston pushes into it, making multiple beds visually overlap or disappear into a single block space. Night falls and villagers gather around the single bed. When they lie down to sleep, they glitch and stack vertically high into the sky on top of one another in a tall column. When morning arrives, the villagers wake up. The clip does NOT show Minecraft villagers placed in a dirt pit with beds multiplying into a crowd of baby villagers after the player sleeps; instead, it shows an anomalous glitch/mod where multiple adult villagers stack vertically asleep on a single bed.",
+   "streamer_lines": [
+    {
+     "start": "00:15",
+     "end": "00:18",
+     "text": "Wait, what? The beds are just disappearing."
+    },
+    {
+     "start": "00:22",
+     "end": "00:25",
+     "text": "Wait, what? All the villagers can sleep in one bed?"
+    },
+    {
+     "start": "00:28",
+     "end": "00:31",
+     "text": "Okay, that's not real. That is 100% not real."
+    }
+   ],
+   "other_audio": "Minecraft sound effects including redstone clicking, piston actuation, inventory clicks, bell ringing, villager murmurs ('hrmm'), and ambient background music.",
+   "expressions": [
+    {
+     "start": "00:00",
+     "end": "00:15",
+     "what": "Focused, curious look while closely watching the redstone build."
+    },
+    {
+     "start": "00:15",
+     "end": "00:18",
+     "what": "Confused squint and head tilt watching beds disappear."
+    },
+    {
+     "start": "00:22",
+     "end": "00:27",
+     "what": "Shocked expression, widening eyes and raising hand in disbelief as villagers stack up vertically."
+    },
+    {
+     "start": "00:28",
+     "end": "00:31",
+     "what": "Skeptical grin and amused disbelief, shaking off the impossibility of the clip."
+    }
+   ],
+   "best_exasperated_moment": null
+  },
+  "tLJYdYOuaEw_v2": {
+   "duration_sec": 31.2,
+   "facecam_region": "Occupies approximately the top 27% (about a quarter) of the vertical screen height; no caption bar or text overlaps it.",
+   "streamer_lines": [
+    {
+     "start": 15.1,
+     "end": 15.9,
+     "text": "Wait, what?",
+     "mouth_visibly_moving": true,
+     "overlaps_clip_audio": "music"
+    },
+    {
+     "start": 16.2,
+     "end": 18.0,
+     "text": "The beds are just disappearing.",
+     "mouth_visibly_moving": true,
+     "overlaps_clip_audio": "music"
+    },
+    {
+     "start": 22.2,
+     "end": 23.5,
+     "text": "Wait, what?!",
+     "mouth_visibly_moving": true,
+     "overlaps_clip_audio": "music"
+    },
+    {
+     "start": 23.6,
+     "end": 25.2,
+     "text": "All the villagers can sleep in one bed?",
+     "mouth_visibly_moving": true,
+     "overlaps_clip_audio": "music"
+    },
+    {
+     "start": 27.9,
+     "end": 29.0,
+     "text": "Okay, that's not real.",
+     "mouth_visibly_moving": true,
+     "overlaps_clip_audio": "music"
+    },
+    {
+     "start": 29.3,
+     "end": 31.0,
+     "text": "That is 100% not real.",
+     "mouth_visibly_moving": true,
+     "overlaps_clip_audio": "music"
+    }
+   ],
+   "clip_voices": "None (only Minecraft music, piston/block/bell sound effects, and non-verbal villager groaning noises).",
+   "silent_watching_spans": [
+    {
+     "start": 0.0,
+     "end": 15.1,
+     "face": "Focused and concentrated, resting chin on hand, squinting slightly around 5.0-7.0s while looking at the inventory."
+    },
+    {
+     "start": 18.0,
+     "end": 22.2,
+     "face": "Intently watching with a neutral, slightly puzzled expression and parted lips."
+    },
+    {
+     "start": 25.2,
+     "end": 27.9,
+     "face": "Furrowed brow and bewildered/skeptical grimace while watching the villagers stack vertically."
+    }
+   ],
+   "expressions": [
+    {
+     "start": 4.8,
+     "end": 7.0,
+     "what": "Slight squint and furrow of concentration while examining the Minecraft inventory."
+    },
+    {
+     "start": 15.1,
+     "end": 18.0,
+     "what": "Mild confusion and curiosity as the beds disappear."
+    },
+    {
+     "start": 22.2,
+     "end": 25.2,
+     "what": "Sudden shock and disbelief; raises eyebrows, opens mouth wide, and throws up his left hand."
+    },
+    {
+     "start": 25.4,
+     "end": 27.8,
+     "what": "Confused, cringing, and skeptical expression with deeply furrowed brows."
+    },
+    {
+     "start": 27.9,
+     "end": 31.2,
+     "what": "Amused disbelief and slight smirk/smile while calling the clip fake."
+    }
+   ]
+  },
+  "zJZlaKsSWEg": {
+   "duration_sec": 10,
+   "layout": "The top half of the screen displays the streamer's facecam (a young man with brown hair, headphones, and a grey shirt). The bottom half displays the reacted clip, which contains a streamer's facecam on top and gameplay underneath.",
+   "reacted_clip": "The streamer in the clip states he is going to play GTA 6 in the most family-friendly way possible. Immediately after walking up to a convenience store cashier and saying 'This is over fast', he shoots the cashier point-blank with a shotgun and starts laughing. The video turns black-and-white with dramatic sad piano music. It does NOT show Minecraft villagers placed in a dirt pit with beds.",
+   "streamer_lines": [
+    {
+     "start": "00:09",
+     "end": "00:10",
+     "text": "y'all"
+    }
+   ],
+   "other_audio": [
+    "Voice from clip: 'I'm gonna play through GTA 6 in the most family friendly way possible.'",
+    "Voice from clip: 'This is over fast.'",
+    "In-game gunshot sound effect",
+    "Laughing from clip streamer",
+    "Meme music ('For the Damaged Coda / Evil Morty theme') playing when screen goes black and white"
+   ],
+   "expressions": [
+    {
+     "start": "00:00",
+     "end": "00:05",
+     "what": "attentive watching with slight smile"
+    },
+    {
+     "start": "00:06",
+     "end": "00:10",
+     "what": "shocked and exasperated stare in disbelief at the sudden violence after claiming to be family-friendly"
+    }
+   ],
+   "best_exasperated_moment": {
+    "start": "00:06",
+    "end": "00:10"
+   }
+  },
+  "zJZlaKsSWEg_v2": {
+   "duration_sec": 9.6,
+   "facecam_region": "occupies roughly the top 26% (about one-quarter) of the screen height; no caption bar or text overlaps his facecam (the 'Find related content' bar sits just below it on the lower clip)",
+   "streamer_lines": [
+    {
+     "start": 8.9,
+     "end": 9.5,
+     "text": "Yo",
+     "mouth_visibly_moving": true,
+     "overlaps_clip_audio": "music"
+    }
+   ],
+   "clip_voices": "Note: the lower clip is a GTA clip (Nick Eh 30), not Minecraft. 0.0s–4.3s: Nick Eh 30 says 'I'm gonna play through GTA 6 in the most family-friendly way possible' (preceded by a clipped syllable at 0.0s). 4.4s–5.6s: A game character says 'This is over fast.'",
+   "silent_watching_spans": [
+    {
+     "start": 0.0,
+     "end": 8.9,
+     "face": "watching the clip intently with a slight smile/parted lips, resting his chin on his hand from about 3.0s onward, then smiling wider around 8.2s"
+    }
+   ],
+   "expressions": [
+    {
+     "start": 0.0,
+     "end": 3.0,
+     "what": "relaxed slight smile with teeth slightly showing while watching"
+    },
+    {
+     "start": 3.0,
+     "end": 8.1,
+     "what": "props chin/cheek on his hand while continuing to smile slightly and watch"
+    },
+    {
+     "start": 8.2,
+     "end": 9.6,
+     "what": "amused grin/chuckle reacting to the clip's reaction before saying 'Yo'"
+    }
+   ]
+  }
+ }
+}
