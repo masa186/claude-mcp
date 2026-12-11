@@ -560,5 +560,165 @@
     }
    ]
   }
+ },
+ "face_recheck_1211": {
+  "note": "12/11 夜。ユーザーが tLJYdYOuaEw の実物を送り「全然嫌な顔してない」と指摘。実物のコマで確かめ、その通りだった（Gemini の表情の読みは当てにならない）。顔は i.ytimg.com の公開サムネ oar1〜3（約25%・50%・75%）を30本ぶん目で見て選び、セリフだけ Gemini に読ませた。",
+  "sent_file_tLJYdYOuaEw_face_check": {
+   "0-22.5": "下を見て落ち着いた顔",
+   "23.0-23.5": "体を起こし口を開け手を上げる（驚き）",
+   "26-27.5": "話しながら軽く眉を寄せる",
+   "28-30.5": "力の抜けた顔・少し笑う",
+   "verdict": "呆れ顔・嫌な顔は無い"
+  },
+  "thumb_checked_ids": [
+   "snwXNKE_2MI",
+   "52H5aCijQ4g",
+   "GG1lCZmQKr4",
+   "Xo65O2c4Ino",
+   "Ztgr6rfVoSw",
+   "XKRKb2y-waA",
+   "trAMLIunxMQ",
+   "ex8fjkervco",
+   "NRKkIiCd8cs",
+   "c6kqBX8h7fA",
+   "JChbphkHMsQ",
+   "GAHEca5GzUA",
+   "S4LCPwcYxjc",
+   "oEb15UdBss4",
+   "jckINUk9OTg",
+   "JbeoM3H9-uM",
+   "dTLhK4sySts",
+   "bSUZ5fdfqQo",
+   "f6uFBsz16yY",
+   "OmCGeWIz2Pk",
+   "KVV-E2oJ_e0",
+   "QCPXTsELdBo",
+   "ZzSQhNL0tak",
+   "ES9Y14wCdA0",
+   "1WHzy7YBv2o",
+   "ro9IQthpSEc",
+   "-IC3GV8xqQs",
+   "kTV38AD4cd0",
+   "p7FLVAz-6iw",
+   "2wT0ql4QAp0"
+  ],
+  "picked": {
+   "id": "trAMLIunxMQ",
+   "channel": "DrDonut Clips",
+   "date": "2026-08-21",
+   "duration_s": 26,
+   "views_1211": 41937,
+   "title": "why did I watch that",
+   "face_seen_on_thumbs": "3コマとも口を少し開けた無表情〜眉を寄せた顔（笑っていない）",
+   "read_default": {
+    "duration_s": 26,
+    "what_the_lower_video_shows": "A Minecraft gameplay video showing an Enderman in a boat, teleporting through various dimensions, and activating a portal.",
+    "streamer_lines": [
+     {
+      "start": 24,
+      "end": 26,
+      "text": "Why did I watch that?"
+     }
+    ],
+    "other_voices_or_music": "Upbeat rhythmic music with vocalizations and Minecraft game sound effects from 00:00 to 00:22.",
+    "silent_face_only_ranges": [
+     [
+      0,
+      24
+     ]
+    ]
+   },
+   "read_strong": {
+    "duration_s": 25.5,
+    "streamer_lines": [
+     {
+      "start": 24.3,
+      "end": 25.3,
+      "text": "Why did I watch that?"
+     }
+    ],
+    "does_streamer_speak_before_20s": false,
+    "audio_under_the_streamer_line": "nothing",
+    "lower_video": "A miniature-scale Minecraft clip shows a player killing an Enderman in a tiny Nether, activating a miniature End portal in the Overworld, defeating a tiny Ender Dragon in a small End room, and jumping into the exit portal before a TikTok outro plays."
+   }
+  },
+  "others": {
+   "NRKkIiCd8cs": {
+    "title": "bruh",
+    "duration_s": 10,
+    "face_seen_on_thumbs": "50%・75% ではっきり眉をしかめる",
+    "read_default": {
+     "duration_s": 9,
+     "what_the_lower_video_shows": "The lower video shows a Minecraft gameplay where a player enters a room labeled 'KFC' and immediately dies from a trap.",
+     "streamer_lines": [
+      {
+       "start": 0,
+       "end": 1,
+       "text": "Is this the next one? Is this the next one?"
+      },
+      {
+       "start": 1,
+       "end": 2,
+       "text": "Is this the next one?"
+      },
+      {
+       "start": 5,
+       "end": 6,
+       "text": "Yeah!"
+      },
+      {
+       "start": 8,
+       "end": 9,
+       "text": "No!"
+      }
+     ],
+     "other_voices_or_music": "00:01-00:03: 'Nah, nah, nah, that's... no, don't go in there, don't go in there.' (Other voice); 00:03-00:05: 'Yo, yo, yo, chill, don't go in there.' (Other voice); 00:07-00:08: Sound of an explosion.",
+     "silent_face_only_ranges": [
+      [
+       2,
+       5
+      ],
+      [
+       6,
+       8
+      ]
+     ]
+    },
+    "why_not": "ドーナツの言葉は Yeah / No だけで、別の人の声がかぶる"
+   },
+   "Xo65O2c4Ino": {
+    "title": "bro was speechless",
+    "face_seen_on_thumbs": "25% でほおに手を当てる",
+    "read_default": {
+     "duration_s": 13,
+     "what_the_lower_video_shows": "A large rock falls down a steep cliff into a river, followed by the streamer dancing to music.",
+     "streamer_lines": [
+      {
+       "start": 0,
+       "end": 3,
+       "text": "Oh my god! Oh my god! Oh my god! It's huge!"
+      },
+      {
+       "start": 3,
+       "end": 4,
+       "text": "Oh my god!"
+      }
+     ],
+     "other_voices_or_music": "A voice in the lower video says 'Oh my god!' at 00:03, and Spanish music plays from 00:04 to 00:13.",
+     "silent_face_only_ranges": [
+      [
+       4,
+       13
+      ]
+     ]
+    },
+    "why_not": "言葉は Oh my god で、呆れではなく驚き"
+   },
+   "bSUZ5fdfqQo": {
+    "title": "What the last villager doing???",
+    "face_seen_on_thumbs": "75% で手を上げる（とまどい）。村人の動画",
+    "why_not": "顔はとまどいで、呆れは弱い"
+   }
+  }
  }
 }
