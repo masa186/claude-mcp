@@ -13,6 +13,7 @@
       "y": {"white": 760, "red": 860, "yellow": 900},               # 色ごとの字の中心の高さ
       "duck": [[0.0, 2.6, 0.5]],             # 元の音を下げる所（倍）
       "plates": [[2.21, 5.45, 790, 935, 0.8]],  # 字幕の後ろの黒い帯（英語のチャットを消す）：始め・終わり・上・下・濃さ
+      "rings": [[0.0, 0.7, 368, 640, 52, 7]],   # 小さくて見落とす物を囲む赤い丸：始め・終わり・中心x・中心y・半径・太さ
       "wipe": {"at": 2.14, "from": 4.97, "x": 0, "y": 240, "w": 325, "h": 182, "gain": 2.0},
                                              # ドーナツの小窓（--wipe の mp4）：at＝小窓の0秒を置く秒（声も同じ）・from＝画を見せ始める秒（なければ at）・置く所・大きさ・声の倍
       "board": [[0.0, "0秒"], ...]            # 絵コンテに並べる秒と説明
@@ -114,6 +115,12 @@ for i, (s, e, y0, y1, a) in enumerate(C.get('plates', [])):
     def plate(im, d, y0=int(y0), y1=int(y1), a=float(a)):
         d.rectangle([0, y0, W - 1, y1], fill=(0, 0, 0, int(255 * a)))
     overlays.append((save('p%02d.png' % i, plate), float(s), float(e)))
+# 赤い丸（黒いふちつき）。[始め, 終わり, 中心x, 中心y, 半径, 太さ]
+for i, (s, e, cx, cy, r, wd) in enumerate(C.get('rings', [])):
+    def ring(im, d, cx=int(cx), cy=int(cy), r=int(r), wd=int(wd)):
+        d.ellipse([cx - r - 3, cy - r - 3, cx + r + 3, cy + r + 3], outline=COL['black'], width=wd + 6)
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=COL['red'], width=wd)
+    overlays.append((save('r%02d.png' % i, ring), float(s), float(e)))
 for i, (s, e, c, t) in enumerate(TEXTS):
     overlays.append((save('t%02d.png' % i, text_png(c, t)), s, e))
 
