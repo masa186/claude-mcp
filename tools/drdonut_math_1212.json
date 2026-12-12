@@ -1,0 +1,1398 @@
+{
+ "_about": "数学（エメラルドのピラミッド）に入れるドーナツの反応探し（12/12）。3チャンネルの題名 12,687本（12/10 まで）から math・smart・miscalculated などで14本を選び、YouTube の URL のまま Gemini に見せた（reads）。本人の声かどうかが大事な4本は gemini-4-hydrogen でもう1回聞いた（who）。サムネイル（2/25〜5/31 の3チャンネル・6/1〜12/10 の Reacts と本人チャンネル、計 2921 枚）をエメラルド色の割合で並べた上位40本も見たが、同じ数学の動画への反応は無かった（green_top）。秒は届いた動画で測り直す",
+ "reads": {
+  "zNZNpiQGSt4": {
+   "channel": "DrDonut Clips",
+   "date": "2026-04-15",
+   "title": "Bro forgot basic math...",
+   "model": "gemini-3.8-flash",
+   "duration": 6.0,
+   "check": "(a) No (00:00-00:06 does not show any emerald pyramid); (b) No (00:00-00:06 does not show chat or height limit message); (c) No (00:00-00:06 no beacon or digging at top); (d) No (00:00-00:06 no beacon beam); (e) No (00:00-00:06 neither watermark nor caption appears). The streamer reacts to calculating 9 x 3 blocks in Minecraft, mistakenly asks if it is 56, and at the very end realizes the answer, saying 'Oh, 27!'.",
+   "speech": [
+    {
+     "start": 0.0,
+     "end": 1.8,
+     "speaker": "streamer",
+     "words": "Nine times three, what's nine times three?"
+    },
+    {
+     "start": 1.8,
+     "end": 4.5,
+     "speaker": "streamer",
+     "words": "Chat, what's nine times three? Fifty-six?"
+    },
+    {
+     "start": 4.5,
+     "end": 5.8,
+     "speaker": "streamer",
+     "words": "Oh, twenty-seven!"
+    }
+   ],
+   "reactions": [
+    {
+     "t": 1.0,
+     "face": "Puzzled, furrowed brow trying to calculate 9 times 3"
+    },
+    {
+     "t": 3.0,
+     "face": "Looking at chat with a questioning, bewildered expression"
+    },
+    {
+     "t": 5.2,
+     "face": "Sudden realization and wide eyes realizing the correct answer"
+    }
+   ]
+  },
+  "kdPyQ3ypn8M": {
+   "channel": "DrDonut Clips",
+   "date": "2026-02-27",
+   "title": "The Smartest Minecraft Player In The Entire WORLD",
+   "model": "gemini-3.8-flash",
+   "duration": 18.7,
+   "check": {
+    "a": "no (0:00-0:18)",
+    "b": "no (0:00-0:18)",
+    "c": "no (0:00-0:18)",
+    "d": "no (0:00-0:18)",
+    "e": "no (0:00-0:18)",
+    "details": "The streamer is reacting to a parody/satirical Minecraft clip where the narrator claims he is killing sheep for wool, despite not killing sheep and eventually staring at a cow after a long awkward pause. The streamer stays completely silent throughout, maintaining a frozen, baffled deadpan stare into the screen without speaking."
+   },
+   "speech": [
+    {
+     "start": 2.2,
+     "end": 4.1,
+     "speaker": "clip voice",
+     "words": "Okay, also, do y'all notice something else smart?"
+    },
+    {
+     "start": 4.2,
+     "end": 5.8,
+     "speaker": "clip voice",
+     "words": "Do you see what animal I'm killing?"
+    },
+    {
+     "start": 5.9,
+     "end": 6.7,
+     "speaker": "clip voice",
+     "words": "Sheep."
+    },
+    {
+     "start": 6.8,
+     "end": 9.2,
+     "speaker": "clip voice",
+     "words": "And you might be wondering, why is that smart?"
+    },
+    {
+     "start": 9.6,
+     "end": 10.9,
+     "speaker": "clip voice",
+     "words": "Because..."
+    },
+    {
+     "start": 17.1,
+     "end": 18.2,
+     "speaker": "clip voice",
+     "words": "you get wool."
+    }
+   ],
+   "reactions": [
+    {
+     "t": 0.0,
+     "face": "Neutral, focused gaze watching the screen with headphones on"
+    },
+    {
+     "t": 6.0,
+     "face": "Slightly widened eyes and bewildered expression upon hearing 'Sheep' while no sheep is killed"
+    },
+    {
+     "t": 10.0,
+     "face": "Deadpan, completely frozen baffled stare during the long pause"
+    },
+    {
+     "t": 17.5,
+     "face": "Subtle blink and dumbfounded deadpan stare as the voice concludes 'you get wool' while looking at a cow"
+    }
+   ]
+  },
+  "x5xzyKRYSO0": {
+   "channel": "DrDonut Reacts",
+   "date": "2026-05-03",
+   "title": "your only limit is YOU",
+   "model": "gemini-3.8-flash",
+   "duration": 9.83,
+   "check": "(a) No (not present at any second); (b) No (not present at any second); (c) No (not present at any second); (d) No (not present at any second); (e) No (not present at any second). The streamer is reacting to a fast-paced motivational anime/manga quote edit. At the very end, he says 'I don't watch anime, so I don't know what all that stuff is.' while leaning slightly toward his desk and gazing at the monitor.",
+   "speech": [
+    {
+     "start": 6.8,
+     "end": 9.6,
+     "speaker": "streamer (mouth moving on facecam)",
+     "words": "I don't watch anime, so I don't know what all that stuff is."
+    }
+   ],
+   "reactions": [
+    {
+     "t": 1.0,
+     "face": "Staring forward with a neutral, slightly inquisitive expression."
+    },
+    {
+     "t": 7.0,
+     "face": "Speaking dismissively/indifferently while watching the manga/anime slideshow."
+    }
+   ]
+  },
+  "FWvwAxgep4I": {
+   "channel": "DrDonut Reacts",
+   "date": "2026-05-17",
+   "title": "somehow this makes sense",
+   "model": "gemini-3.8-flash",
+   "duration": 8.43,
+   "check": "(a) No (not present); (b) No (not present); (c) No (not present); (d) No (not present); (e) No (not present). The streamer is reacting to a real-life video of a man standing next to an unusual blue STOP sign on a road who humorously explains why blue stop signs feel more polite than red ones. At the very end, the streamer does not say anything; he watches silently with an amused/focused expression.",
+   "speech": [
+    {
+     "start": 0.0,
+     "end": 1.3,
+     "speaker": "clip voice",
+     "words": "I found a blue stop sign."
+    },
+    {
+     "start": 1.3,
+     "end": 3.4,
+     "speaker": "clip voice",
+     "words": "I feel so much more polite than the red ones."
+    },
+    {
+     "start": 3.4,
+     "end": 5.1,
+     "speaker": "clip voice",
+     "words": "I feel like a red one's like 'STOP!'"
+    },
+    {
+     "start": 5.2,
+     "end": 7.5,
+     "speaker": "clip voice",
+     "words": "But a blue one's like 'Stahp... stahp...'"
+    }
+   ],
+   "reactions": [
+    {
+     "t": 0.5,
+     "face": "Streamer watches attentively with a focused, neutral expression."
+    },
+    {
+     "t": 4.5,
+     "face": "Streamer listens closely as the voice mimics the red vs blue stop signs."
+    },
+    {
+     "t": 7.0,
+     "face": "Streamer remains silent, watching intently and slightly smiling/amused."
+    }
+   ]
+  },
+  "d1YbcFfEi58": {
+   "channel": "DrDonut Clips",
+   "date": "2026-06-11",
+   "title": "Bro miscalculated...",
+   "model": "gemini-3.8-flash",
+   "duration": 13,
+   "check": "(a) No; the pyramid is made of diamond blocks (cyan/light blue), not emerald blocks. (b) Yes, at 00:02-00:05 the chat displays 'Height limit for building is 319'. (c) No, the player does not dig a block or place a beacon. (d) No beacon beam rises. (e) No, neither 'YT: Kajutoo' nor 'POV You failed the math test, but you have common sense' appears in the clip. The streamer reacts to the absurdly massive size of the diamond block pyramid revealed during the zoom-out; he does not speak at the end, remaining silent with a stunned, bewildered expression.",
+   "speech": [
+    {
+     "start": 0.0,
+     "end": 1.2,
+     "speaker": "clip voice",
+     "words": "I miscalculated."
+    },
+    {
+     "start": 3.8,
+     "end": 5.1,
+     "speaker": "clip voice",
+     "words": "Oh shoot."
+    },
+    {
+     "start": 6.0,
+     "end": 8.0,
+     "speaker": "clip voice",
+     "words": "Just go down a block, it's not that deep."
+    }
+   ],
+   "reactions": [
+    {
+     "t": 2,
+     "face": "Neutral and attentive, watching the player hit the height limit."
+    },
+    {
+     "t": 8,
+     "face": "Eyes widen slightly as the camera begins zooming out."
+    },
+    {
+     "t": 10,
+     "face": "Bewildered, amused shock with parted lips as the colossal scale of the pyramid is revealed."
+    }
+   ]
+  },
+  "S77v1s_plpc": {
+   "channel": "DrDonut Reacts",
+   "date": "2026-06-15",
+   "title": "he miscalculated..",
+   "model": "gemini-3.8-flash",
+   "duration": 13,
+   "check": "(a) No; the pyramid is made of diamond blocks (cyan/light blue), not emerald blocks. (b) Yes, at 00:03-00:06 the red chat message 'Height limit for building is 319' appears. (c) No, the player does not dig a block or place a beacon. (d) No, no beacon beam appears. (e) No, neither watermark nor caption appears. Streamer reaction & ending: The streamer sees the height limit error and casually suggests 'Just go down a block, it's not that deep.' However, as the camera zooms out to reveal that the diamond pyramid is an unfathomably colossal megastructure stretching all the way to bedrock/ground level, the streamer becomes completely silent and stares in stunned disbelief at the ending.",
+   "speech": [
+    {
+     "start": 4.2,
+     "end": 5.1,
+     "speaker": "streamer (mouth moving on facecam) / clip voice",
+     "words": "Oh, shoot."
+    },
+    {
+     "start": 5.4,
+     "end": 7.3,
+     "speaker": "streamer (mouth moving on facecam)",
+     "words": "Just go down a block, it's not that deep."
+    }
+   ],
+   "reactions": [
+    {
+     "t": 4,
+     "face": "Notices the height limit message, reacts with mild concern/solution ('Just go down a block...')"
+    },
+    {
+     "t": 8,
+     "face": "Stares intently with widening eyes as the camera zooms out."
+    },
+    {
+     "t": 11,
+     "face": "Completely speechless and stunned, staring at the incomprehensible size of the pyramid."
+    }
+   ]
+  },
+  "YliY8jSqQfc": {
+   "channel": "DrDonut Reacts",
+   "date": "2026-04-26",
+   "title": "he was just counting",
+   "model": "gemini-3.8-flash",
+   "duration": 13.91,
+   "check": "(a) No, not shown. (b) No, not shown. (c) No, not shown. (d) No, not shown. (e) No, not shown. The reacting streamer reacts to a Minecraft player (Keat2000) getting banned from a Minecraft server for 67 years (until March 10, 2093) for typing '6 7' in chat. At the very end, the player in the clip exclaims 'All I did was count!' while throwing his hand out, and the reacting streamer on top simply watches silently with a slight smile.",
+   "speech": [
+    {
+     "start": 0.0,
+     "end": 0.5,
+     "speaker": "clip voice",
+     "words": "Uh"
+    },
+    {
+     "start": 0.8,
+     "end": 1.5,
+     "speaker": "clip voice",
+     "words": "six"
+    },
+    {
+     "start": 1.7,
+     "end": 2.3,
+     "speaker": "clip voice",
+     "words": "seven"
+    },
+    {
+     "start": 2.7,
+     "end": 3.4,
+     "speaker": "clip voice",
+     "words": "Huh?"
+    },
+    {
+     "start": 3.5,
+     "end": 4.1,
+     "speaker": "clip voice",
+     "words": "Wait, what?"
+    },
+    {
+     "start": 4.2,
+     "end": 5.9,
+     "speaker": "clip voice",
+     "words": "I just said six seven!"
+    },
+    {
+     "start": 6.0,
+     "end": 7.3,
+     "speaker": "clip voice",
+     "words": "Banned for sixty-seven years?!"
+    },
+    {
+     "start": 7.4,
+     "end": 8.4,
+     "speaker": "clip voice",
+     "words": "Are you serious?"
+    },
+    {
+     "start": 8.5,
+     "end": 9.7,
+     "speaker": "clip voice",
+     "words": "That's twenty ninety-three!"
+    },
+    {
+     "start": 9.8,
+     "end": 11.4,
+     "speaker": "clip voice",
+     "words": "I'll be ancient by then!"
+    },
+    {
+     "start": 11.8,
+     "end": 13.5,
+     "speaker": "clip voice",
+     "words": "All I did was count!"
+    }
+   ],
+   "reactions": [
+    {
+     "t": 0.0,
+     "face": "Neutral, watching screen attentively"
+    },
+    {
+     "t": 5.0,
+     "face": "Watching quietly with a mild smirk/amusement"
+    },
+    {
+     "t": 10.0,
+     "face": "Continues watching with a subtle amused expression"
+    }
+   ]
+  },
+  "r8zwLrbYgTI": {
+   "channel": "DrDonut Clips",
+   "date": "2026-06-09",
+   "title": "Tasked failed successfully...",
+   "model": "gemini-3.6-flash",
+   "duration": 7,
+   "check": "(a) No; (b) No; (c) No; (d) No; (e) No. The streamer reacts to a falling Minecraft player blowing up a bed, which unexpectedly spawns water to negate fall damage. At the end, he says 'Oh nice' while smiling with mild surprise.",
+   "speech": [
+    {
+     "start": 0.0,
+     "end": 2.2,
+     "speaker": "streamer (mouth moving on facecam)",
+     "words": "Tasked failed successfully?"
+    },
+    {
+     "start": 6.3,
+     "end": 7.1,
+     "speaker": "streamer (mouth moving on facecam)",
+     "words": "Oh nice."
+    }
+   ],
+   "reactions": [
+    {
+     "t": 2,
+     "face": "Focused expression watching the clip."
+    },
+    {
+     "t": 6,
+     "face": "Slight smile and surprised/impressed look."
+    }
+   ]
+  },
+  "8enWPwDttUc": {
+   "channel": "DrDonut Reacts",
+   "date": "2026-04-29",
+   "title": "the SMARTEST minecraft player",
+   "model": "gemini-3.8-flash",
+   "duration": 46.4,
+   "check": "Does the reacted clip show any of these: (a) No. (b) No. (c) No. (d) No. (e) No. The streamer reacts to a Minecraft troll/trap video where a player is tricked into placing a lever onto a disguised shelf block, losing their inventory/Elytra and dropping into a trap. At the very end, the streamer watches the victim scream and get chased underwater through a coral reef while smiling.",
+   "speech": [
+    {
+     "start": 0.0,
+     "end": 6.8,
+     "speaker": "clip voice",
+     "words": "This is me stealing an Elytra with a trap so unique you've probably never seen it before. But first, let me explain."
+    },
+    {
+     "start": 6.9,
+     "end": 13.9,
+     "speaker": "clip voice",
+     "words": "Now you've probably heard about the shelf, an item that could steal your entire hotbar. But what if I told you planks can do that too?"
+    },
+    {
+     "start": 14.0,
+     "end": 15.0,
+     "speaker": "streamer",
+     "words": "Wait."
+    },
+    {
+     "start": 14.5,
+     "end": 20.8,
+     "speaker": "clip voice",
+     "words": "You see, if you're on an older version of Minecraft, the shelf will look like a normal plank. But once you right click, it will act like a shelf."
+    },
+    {
+     "start": 17.5,
+     "end": 19.5,
+     "speaker": "streamer",
+     "words": "Oh."
+    },
+    {
+     "start": 21.0,
+     "end": 25.5,
+     "speaker": "clip voice",
+     "words": "So I told them to place a lever on the shelf disguised as a plank. And this is how it went."
+    },
+    {
+     "start": 26.0,
+     "end": 29.5,
+     "speaker": "clip voice",
+     "words": "1, 2, 3, and 4!"
+    },
+    {
+     "start": 29.6,
+     "end": 31.0,
+     "speaker": "streamer",
+     "words": "Oh, shoot!"
+    },
+    {
+     "start": 30.5,
+     "end": 36.5,
+     "speaker": "clip voice",
+     "words": "Wait, what did you have? No! Bro! No!"
+    },
+    {
+     "start": 34.8,
+     "end": 38.6,
+     "speaker": "streamer",
+     "words": "Wait, this is the music Jaden uses in his at the end of his shorts, right? Or am I thinking of the right person?"
+    },
+    {
+     "start": 39.0,
+     "end": 46.0,
+     "speaker": "clip voice",
+     "words": "Bro, there's no way! I have Bro! I have the sweetest... Oh my god, I have to downgrade my version!"
+    }
+   ],
+   "reactions": [
+    {
+     "t": 0.14,
+     "face": "Intrigued, saying 'Wait' as Minecraft launcher versions are shown."
+    },
+    {
+     "t": 0.18,
+     "face": "Nodding and saying 'Oh' as he understands the disguised shelf trick."
+    },
+    {
+     "t": 0.28,
+     "face": "Anticipatory smile watching the countdown."
+    },
+    {
+     "t": 0.3,
+     "face": "Surprised, smiling, saying 'Oh, shoot!' as the trap triggers."
+    },
+    {
+     "t": 0.35,
+     "face": "Curious, questioning aloud about the background music."
+    },
+    {
+     "t": 0.42,
+     "face": "Smiling amusedly at the screaming player's reaction during the underwater chase."
+    }
+   ]
+  },
+  "2KnfFuONR-E": {
+   "channel": "DrDonut Clips",
+   "date": "2026-09-10",
+   "title": "that's actually smart",
+   "model": "gemini-3.6-flash",
+   "duration": 14,
+   "check": "(a) No; (b) No; (c) No; (d) No; (e) No. The clip is a real-life tea and sugar hack, not Minecraft. The streamer reacts to dropping the full mug into the sugar bag. At the very end, he expresses doubt, says 'But that's, that's a lot of sugar though, I don't know, yeah, no', and rejects the idea.",
+   "speech": [
+    {
+     "start": 0.0,
+     "end": 3.5,
+     "speaker": "clip voice",
+     "words": "Instead of using your wet spoon to add sugar to your drink and causing the sugar to clump,"
+    },
+    {
+     "start": 3.6,
+     "end": 6.8,
+     "speaker": "clip voice",
+     "words": "you can just add your drink to the sugar."
+    },
+    {
+     "start": 6.9,
+     "end": 10.0,
+     "speaker": "clip voice",
+     "words": "This will guarantee to stop sugar sticking to your spoon."
+    },
+    {
+     "start": 10.5,
+     "end": 14.0,
+     "speaker": "streamer (mouth moving on facecam)",
+     "words": "But that's, that's a lot of sugar though, I don't know, yeah, no."
+    }
+   ],
+   "reactions": [
+    {
+     "t": 2,
+     "face": "Watching attentively with headphones on"
+    },
+    {
+     "t": 7,
+     "face": "Surprised expressions seeing the mug placed into the sugar bag"
+    },
+    {
+     "t": 11,
+     "face": "Skeptical look, rejecting the life hack"
+    }
+   ]
+  },
+  "ZniYARih-EY": {
+   "channel": "DrDonut Reacts",
+   "date": "2026-11-17",
+   "title": "oh that's actually smart",
+   "model": "gemini-3.8-flash",
+   "duration": 22,
+   "check": "(a) No; (b) No; (c) No; (d) No; (e) No. The streamer reacts to a Minecraft player trying to complete an iron beacon pyramid by spawning an iron golem (wasting 4 iron blocks for 4 ingots), then stealing a block from the pyramid's base to finish the top tier and placing the beacon. When the player sees the newly created missing hole at the bottom accompanied by a scream meme, the streamer recoils in surprise and laughs, saying 'Oh my god-' right as the video cuts.",
+   "speech": [
+    {
+     "start": 0.5,
+     "end": 2.2,
+     "speaker": "streamer",
+     "words": "POV you're missing one block."
+    },
+    {
+     "start": 8.0,
+     "end": 9.5,
+     "speaker": "streamer",
+     "words": "Missing one block..."
+    },
+    {
+     "start": 15.2,
+     "end": 18.0,
+     "speaker": "streamer",
+     "words": "Oh, that's smart. I never thought about this."
+    },
+    {
+     "start": 19.3,
+     "end": 20.3,
+     "speaker": "clip voice",
+     "words": "NOOO!"
+    },
+    {
+     "start": 20.4,
+     "end": 21.8,
+     "speaker": "streamer",
+     "words": "Oh my god-"
+    }
+   ],
+   "reactions": [
+    {
+     "t": 16.0,
+     "face": "Intrigued, nodding slightly, thinking the player found a clever trick."
+    },
+    {
+     "t": 20.0,
+     "face": "Startled by the loud scream, amused realization of the punchline."
+    }
+   ]
+  },
+  "M9AHb8qy9GI": {
+   "channel": "DrDonut Clips",
+   "date": "2026-10-07",
+   "title": "thats so smart",
+   "model": "gemini-3.6-flash",
+   "duration": 11.23,
+   "check": "(a) No. (b) No. (c) No. (d) No. (e) No.\nStreamer reacts to burning a fence post to easily enclose a cow. He says it is smart, tells viewers to save the video for later, and gives a thumbs-up.",
+   "speech": [
+    {
+     "start": 0.0,
+     "end": 4.5,
+     "speaker": "clip voice",
+     "words": "Kinen-lah, kinen-lah, yeah..."
+    },
+    {
+     "start": 5.8,
+     "end": 8.1,
+     "speaker": "streamer",
+     "words": "Oh my gosh, that is so smart."
+    },
+    {
+     "start": 8.8,
+     "end": 11.1,
+     "speaker": "streamer",
+     "words": "Save this video if you want to remember this tip for yourself later."
+    }
+   ],
+   "reactions": [
+    {
+     "t": 5.0,
+     "face": "Gasping with hand on chest in amazement"
+    },
+    {
+     "t": 10.0,
+     "face": "Smiling and giving a thumbs-up to camera"
+    }
+   ]
+  },
+  "pZ_8NOlOqtk": {
+   "channel": "DrDonut Clips",
+   "date": "2026-09-25",
+   "title": "look at this smart idea",
+   "model": "gemini-3.6-flash",
+   "duration": 14,
+   "check": "(a) No. (b) No. (c) No. (d) No. (e) No. The streamer reacts to using water flow to safely navigate down a dark 1x1 shaft in Minecraft; at the end, he panics and shouts 'Oh!' as his oxygen bubbles run out.",
+   "speech": [
+    {
+     "start": 0.0,
+     "end": 1.2,
+     "speaker": "streamer",
+     "words": "Oh another hole!"
+    },
+    {
+     "start": 1.5,
+     "end": 4.1,
+     "speaker": "streamer",
+     "words": "Hold on, wait wait wait. Look at this smart idea."
+    },
+    {
+     "start": 4.5,
+     "end": 7.3,
+     "speaker": "streamer",
+     "words": "Boom, and the water drips down."
+    },
+    {
+     "start": 10.5,
+     "end": 12.0,
+     "speaker": "streamer",
+     "words": "Don't want to drown though."
+    },
+    {
+     "start": 12.1,
+     "end": 13.2,
+     "speaker": "streamer",
+     "words": "I'm running out of bubbles."
+    },
+    {
+     "start": 13.3,
+     "end": 14.0,
+     "speaker": "streamer",
+     "words": "Oh!"
+    }
+   ],
+   "reactions": [
+    {
+     "t": 2,
+     "face": "Intrigued, talking while looking down at gameplay."
+    },
+    {
+     "t": 6,
+     "face": "Satisfied expression as water flows down."
+    },
+    {
+     "t": 13,
+     "face": "Surprised/concerned face when running out of air in the dark."
+    }
+   ]
+  },
+  "0qFZafSaoUU": {
+   "channel": "DrDonut Clips",
+   "date": "2026-11-20",
+   "title": "this is smart",
+   "model": "gemini-3.8-flash",
+   "duration": 20.37,
+   "check": "(a) No. (b) No. (c) No. (d) No. (e) No. There is no Minecraft footage anywhere in this video. The streamer reacts to a man presenting an absurd, nonsensical proverb about turning off a light and how 'the success of a lizard does not guarantee an elephant flying at a speed of 1,700 kilometers per hour.' At the very end, the streamer looks down thoughtfully and asks: 'What? I'm trying to think of what that means. Like is that inspirational? Was that like a fact?'",
+   "speech": [
+    {
+     "start": 0.0,
+     "end": 3.2,
+     "speaker": "clip voice",
+     "words": "If I turn off the light, the light goes off."
+    },
+    {
+     "start": 3.2,
+     "end": 6.8,
+     "speaker": "clip voice",
+     "words": "If I turn on the light, the light comes back on."
+    },
+    {
+     "start": 6.8,
+     "end": 14.5,
+     "speaker": "clip voice",
+     "words": "This is to tell you that the success of a lizard does not guarantee an elephant flying at a speed of 1,700 kilometers per hour."
+    },
+    {
+     "start": 14.8,
+     "end": 15.5,
+     "speaker": "streamer (mouth moving on facecam)",
+     "words": "What?"
+    },
+    {
+     "start": 15.6,
+     "end": 17.5,
+     "speaker": "streamer (mouth moving on facecam)",
+     "words": "I'm trying to think of what that means."
+    },
+    {
+     "start": 17.6,
+     "end": 19.1,
+     "speaker": "streamer (mouth moving on facecam)",
+     "words": "Like is that inspirational?"
+    },
+    {
+     "start": 19.2,
+     "end": 20.3,
+     "speaker": "streamer (mouth moving on facecam)",
+     "words": "Was that like a fact?"
+    }
+   ],
+   "reactions": [
+    {
+     "t": 0.0,
+     "face": "Neutral, focused attention on the screen."
+    },
+    {
+     "t": 8.0,
+     "face": "Slightly furrowed brow listening to the bizarre analogy."
+    },
+    {
+     "t": 14.8,
+     "face": "Utterly perplexed, looks down and ponders with a puzzled expression."
+    }
+   ]
+  }
+ },
+ "who": {
+  "S77v1s_plpc|gemini-4-hydrogen": {
+   "lines": [
+    {
+     "start": 0.0,
+     "end": 1.3,
+     "words": "I miscalculated.",
+     "who": "facecam man",
+     "evidence": "Facecam man's mouth moves in sync with the words; clear close-mic voice."
+    },
+    {
+     "start": 4.2,
+     "end": 5.3,
+     "words": "Oh shoot.",
+     "who": "facecam man",
+     "evidence": "Facecam man's mouth opens and moves in sync; same clear mic voice."
+    },
+    {
+     "start": 6.0,
+     "end": 8.0,
+     "words": "Just go down a block, it's not that deep.",
+     "who": "unclear",
+     "evidence": "Mouth moves slightly around 6s but closes by 7s while the phrase finishes, and the pitch/cadence sounds slightly different."
+    }
+   ],
+   "faces": [
+    {
+     "t": 0,
+     "face": "Looking down at screen, mouth open speaking."
+    },
+    {
+     "t": 1,
+     "face": "Looking down at screen, mouth closing, neutral."
+    },
+    {
+     "t": 2,
+     "face": "Looking down at screen, focused, mouth closed."
+    },
+    {
+     "t": 3,
+     "face": "Looking down at screen, focused, lips slightly parted."
+    },
+    {
+     "t": 4,
+     "face": "Looking down at screen, eyebrows raised, mouth open speaking."
+    },
+    {
+     "t": 5,
+     "face": "Looking down at screen, mouth open finishing speaking."
+    },
+    {
+     "t": 6,
+     "face": "Looking down at screen, mouth slightly moving."
+    },
+    {
+     "t": 7,
+     "face": "Looking down at screen, mouth closed, serious."
+    },
+    {
+     "t": 8,
+     "face": "Looking down at screen, brow furrowing, mouth slightly open."
+    },
+    {
+     "t": 9,
+     "face": "Looking down at screen, furrowed brow, frowning in shock."
+    },
+    {
+     "t": 10,
+     "face": "Looking down at screen, furrowed brow, disappointed frown."
+    },
+    {
+     "t": 11,
+     "face": "Looking down at screen, furrowed brow, frowning."
+    },
+    {
+     "t": 12,
+     "face": "Looking down at screen, furrowed brow, frowning."
+    }
+   ]
+  },
+  "d1YbcFfEi58|gemini-4-hydrogen": {
+   "lines": [
+    {
+     "start": 0.0,
+     "end": 1.3,
+     "words": "I miscalculated.",
+     "who": "voice inside the Minecraft clip",
+     "evidence": "Facecam man's mouth does not move in sync; voice sounds distinct from his later speech."
+    },
+    {
+     "start": 4.2,
+     "end": 5.3,
+     "words": "Oh shoot.",
+     "who": "facecam man",
+     "evidence": "Mouth visibly moves in sync with a clearer, closer mic sound."
+    },
+    {
+     "start": 5.9,
+     "end": 7.6,
+     "words": "Just go down a block, it's not that deep.",
+     "who": "facecam man",
+     "evidence": "Mouth moves in sync with the words; matches the voice and mic quality of 'Oh shoot.'"
+    }
+   ],
+   "faces": [
+    {
+     "t": 0,
+     "face": "Looking down at screen, neutral, mouth slightly open"
+    },
+    {
+     "t": 1,
+     "face": "Looking down, slight neutral/calm expression"
+    },
+    {
+     "t": 2,
+     "face": "Looking down, focused"
+    },
+    {
+     "t": 3,
+     "face": "Looking down, attentive"
+    },
+    {
+     "t": 4,
+     "face": "Looking down, mouth open speaking, slight surprise"
+    },
+    {
+     "t": 5,
+     "face": "Looking down, finishing word, brows slightly raised"
+    },
+    {
+     "t": 6,
+     "face": "Looking down, speaking with slight squint"
+    },
+    {
+     "t": 7,
+     "face": "Looking down, finishing sentence, neutral"
+    },
+    {
+     "t": 8,
+     "face": "Looking down, mouth slightly open, eyes widening"
+    },
+    {
+     "t": 9,
+     "face": "Looking down, brows furrowing in shock"
+    },
+    {
+     "t": 10,
+     "face": "Looking down, frowning and squinting in disbelief"
+    },
+    {
+     "t": 11,
+     "face": "Looking down, intense frown and squint"
+    }
+   ]
+  },
+  "ZniYARih-EY|gemini-4-hydrogen": {
+   "lines": [
+    {
+     "start": 0,
+     "end": 2,
+     "words": "POV you're missing one block",
+     "who": "facecam man",
+     "evidence": "Mouth moves in sync; consistent mic quality and voice."
+    },
+    {
+     "start": 8,
+     "end": 9,
+     "words": "Missing one block.",
+     "who": "facecam man",
+     "evidence": "Mouth moves in sync; same voice and mic audio."
+    },
+    {
+     "start": 15,
+     "end": 18,
+     "words": "Oh, that's smart. I never thought about this.",
+     "who": "facecam man",
+     "evidence": "Mouth moves in sync throughout; consistent voice."
+    },
+    {
+     "start": 19,
+     "end": 20,
+     "words": "Get out!",
+     "who": "voice inside the Minecraft clip",
+     "evidence": "Facecam mouth does not match scream; loud, distorted meme audio from clip."
+    },
+    {
+     "start": 20,
+     "end": 21,
+     "words": "Oh my god.",
+     "who": "facecam man",
+     "evidence": "Mouth moves in sync; matches his normal voice."
+    }
+   ],
+   "faces": [
+    {
+     "t": 0,
+     "face": "focused, looking down at screen, speaking"
+    },
+    {
+     "t": 1,
+     "face": "focused, looking down at screen, speaking"
+    },
+    {
+     "t": 2,
+     "face": "neutral, looking down at screen"
+    },
+    {
+     "t": 3,
+     "face": "focused, looking down at screen"
+    },
+    {
+     "t": 4,
+     "face": "neutral, looking down at screen"
+    },
+    {
+     "t": 5,
+     "face": "neutral, looking down at screen"
+    },
+    {
+     "t": 6,
+     "face": "attentive, looking down at screen"
+    },
+    {
+     "t": 7,
+     "face": "focused, looking down at screen"
+    },
+    {
+     "t": 8,
+     "face": "focused, looking down at screen, speaking"
+    },
+    {
+     "t": 9,
+     "face": "neutral, looking down at screen"
+    },
+    {
+     "t": 10,
+     "face": "focused, looking down at screen"
+    },
+    {
+     "t": 11,
+     "face": "focused, looking down at screen"
+    },
+    {
+     "t": 12,
+     "face": "focused, looking down at screen"
+    },
+    {
+     "t": 13,
+     "face": "focused, looking down at screen"
+    },
+    {
+     "t": 14,
+     "face": "slightly surprised, looking down at screen"
+    },
+    {
+     "t": 15,
+     "face": "impressed, looking down at screen, speaking"
+    },
+    {
+     "t": 16,
+     "face": "engaged, looking down at screen, speaking"
+    },
+    {
+     "t": 17,
+     "face": "impressed, looking down at screen, speaking"
+    },
+    {
+     "t": 18,
+     "face": "attentive, looking down at screen"
+    },
+    {
+     "t": 19,
+     "face": "startled, mouth slightly open, looking down at screen"
+    },
+    {
+     "t": 20,
+     "face": "shocked, looking down at screen, speaking"
+    },
+    {
+     "t": 21,
+     "face": "amused, slight smile, looking down at screen"
+    }
+   ]
+  },
+  "M9AHb8qy9GI|gemini-4-hydrogen": {
+   "lines": [
+    {
+     "start": 2.0,
+     "end": 5.8,
+     "words": "Tecnologia! Tecnologia! Tecnologia!",
+     "who": "voice inside the Minecraft clip",
+     "evidence": "Facecam man's mouth is closed or silently open in surprise, not moving in sync; distinct loud meme audio with multiple overlapping voices."
+    },
+    {
+     "start": 6.0,
+     "end": 8.0,
+     "words": "Oh my gosh, that is so smart.",
+     "who": "facecam man",
+     "evidence": "Facecam man's mouth moves in exact sync with the words; clear studio mic quality matching his voice."
+    },
+    {
+     "start": 9.0,
+     "end": 11.4,
+     "words": "Save this video if you want to remember this tip for yourself later.",
+     "who": "facecam man",
+     "evidence": "Facecam man looks at the camera with mouth moving in sync and gives a thumbs up; same voice and mic quality."
+    }
+   ],
+   "faces": [
+    {
+     "t": 0,
+     "face": "neutral expression, looking down at the game"
+    },
+    {
+     "t": 1,
+     "face": "focused expression, looking down at the game"
+    },
+    {
+     "t": 2,
+     "face": "slightly curious, looking down at the game"
+    },
+    {
+     "t": 3,
+     "face": "mouth slightly open, looking down at the game"
+    },
+    {
+     "t": 4,
+     "face": "surprised, mouth open, hand raised to chin, looking down at the game"
+    },
+    {
+     "t": 5,
+     "face": "impressed/surprised, mouth open, hand touching neck, looking down"
+    },
+    {
+     "t": 6,
+     "face": "animated, speaking while looking down at the game"
+    },
+    {
+     "t": 7,
+     "face": "speaking, leaning forward slightly, looking down at the game"
+    },
+    {
+     "t": 8,
+     "face": "leaning back, closing mouth, shifting gaze toward camera"
+    },
+    {
+     "t": 9,
+     "face": "looking at camera, speaking, raising right hand for a thumbs up"
+    },
+    {
+     "t": 10,
+     "face": "looking at camera, speaking, holding thumbs up"
+    },
+    {
+     "t": 11,
+     "face": "looking at camera, speaking, holding thumbs up"
+    }
+   ]
+  }
+ },
+ "green_top": [
+  [
+   0.257,
+   "GQeC1mIzd4A",
+   "DrDonut Reacts",
+   "2026-11-06",
+   "new slowest stairs with CUSHIONS.."
+  ],
+  [
+   0.168,
+   "kw41QDB5Wf4",
+   "DrDonut Reacts",
+   "2026-07-10",
+   "the slowest bridging methods in Minecraft"
+  ],
+  [
+   0.128,
+   "_jvfnWE2t8Y",
+   "DrDonut Reacts",
+   "2026-04-01",
+   "The Minecraft Circuit Race"
+  ],
+  [
+   0.119,
+   "oeKtze4bgt8",
+   "DrDonut Reacts",
+   "2026-09-21",
+   "the BEST Minecraft bridging methods"
+  ],
+  [
+   0.112,
+   "dWdPfocMdlo",
+   "DrDonut Reacts",
+   "2026-07-27",
+   "how did bro know.."
+  ],
+  [
+   0.091,
+   "GpqIrwlXNSE",
+   "DrDonut Reacts",
+   "2026-06-08",
+   "how did bro know..?"
+  ],
+  [
+   0.088,
+   "_9waKik2cOs",
+   "DrDonut Reacts",
+   "2026-04-18",
+   "WE ALL thought this bro"
+  ],
+  [
+   0.085,
+   "fkGRFPVhnRg",
+   "DrDonut Clips",
+   "2026-05-25",
+   "DrDonut meets coolest MOM"
+  ],
+  [
+   0.084,
+   "G91mmgttrvE",
+   "DrDonut Reacts",
+   "2026-11-20",
+   "one more punch.."
+  ],
+  [
+   0.084,
+   "Tqwr0za7OWg",
+   "DrDonut Reacts",
+   "2026-04-26",
+   "this guy is SO angry"
+  ],
+  [
+   0.076,
+   "SN2bhCDUHyQ",
+   "DrDonut Clips",
+   "2026-04-02",
+   "Crazy Minigame Reward.."
+  ],
+  [
+   0.068,
+   "noW2H-LKtgc",
+   "DrDonut Reacts",
+   "2026-04-20",
+   "this isn't funny anymore bro"
+  ],
+  [
+   0.067,
+   "nco96KoFy9c",
+   "DrDonut Reacts",
+   "2026-04-18",
+   "Best Minecraft Optimization Mods"
+  ],
+  [
+   0.061,
+   "q50qEy99B-o",
+   "DrDonut Reacts",
+   "2026-11-28",
+   "Santa tried to trap DrDonut.."
+  ],
+  [
+   0.053,
+   "w8x-fBsLifw",
+   "DrDonut Reacts",
+   "2026-03-08",
+   "the time machine is ALMOST finished"
+  ],
+  [
+   0.052,
+   "SF5VECY1r14",
+   "DrDonut Clips",
+   "2026-03-25",
+   "Don't let them see this..."
+  ],
+  [
+   0.051,
+   "324h06MUyYY",
+   "DrDonut Clips",
+   "2026-05-09",
+   "Donut makes another player QUIT..."
+  ],
+  [
+   0.051,
+   "c5dEMbxqaoM",
+   "DrDonut Clips",
+   "2026-04-24",
+   "Bro hit the wrong target..."
+  ],
+  [
+   0.05,
+   "EDCj2-CsnFQ",
+   "DrDonut Clips",
+   "2026-03-11",
+   "All that.. just to fail the trap.."
+  ],
+  [
+   0.045,
+   "yseRhcXY6oE",
+   "DrDonut Clips",
+   "2026-03-08",
+   "He got sent into space.."
+  ],
+  [
+   0.043,
+   "aYD4dn8r-SI",
+   "DrDonut Clips",
+   "2026-05-03",
+   "They Found Marlow's Actress"
+  ],
+  [
+   0.042,
+   "sZuNrRI7d9c",
+   "DrDonut Reacts",
+   "2026-04-13",
+   "pov: you have TOO much stone"
+  ],
+  [
+   0.04,
+   "voNKfq474aQ",
+   "DrDonut Reacts",
+   "2026-06-19",
+   "the dinner is ready in 31 seconds.."
+  ],
+  [
+   0.039,
+   "DvSZSZPG2OA",
+   "DrDonut Clips",
+   "2026-03-08",
+   "Minecraft Cool Mods..."
+  ],
+  [
+   0.037,
+   "-pfTpl0nwIw",
+   "DrDonut Reacts",
+   "2026-11-09",
+   "the average balance ISN'T 350m"
+  ],
+  [
+   0.036,
+   "G5lsST1dBrQ",
+   "DrDonut Reacts",
+   "2026-07-10",
+   "what to do in a Minecraft trial chamber"
+  ],
+  [
+   0.035,
+   "T7fEEPFfX_Q",
+   "DrDonut Clips",
+   "2026-03-20",
+   "Minecraft Guess the Block..."
+  ],
+  [
+   0.035,
+   "6UMBFXgrv2M",
+   "DrDonut Reacts",
+   "2026-03-31",
+   "Can You Guess The Effect?"
+  ],
+  [
+   0.034,
+   "TyzimpyV9Ic",
+   "DrDonut Clips",
+   "2026-04-24",
+   "We waited for this..."
+  ],
+  [
+   0.033,
+   "CsoIS2XQQlo",
+   "DrDonut Clips",
+   "2026-03-26",
+   "He risked EVERYTHING"
+  ],
+  [
+   0.032,
+   "2khzpgnIEgY",
+   "DrDonut Reacts",
+   "2026-04-30",
+   "he tried trapping DrDonut"
+  ],
+  [
+   0.032,
+   "6FUkXbFd6wc",
+   "DrDonut Clips",
+   "2026-04-16",
+   "This Spear Tech is CRAZY"
+  ],
+  [
+   0.03,
+   "dhnZX0VwOg4",
+   "DrDonut Clips",
+   "2026-05-03",
+   "Which one is fake.."
+  ],
+  [
+   0.03,
+   "6j-X03t-6YU",
+   "DrDonut Clips",
+   "2026-03-21",
+   "bro duplicated himself.."
+  ],
+  [
+   0.03,
+   "EbMW7wOQOW4",
+   "DrDonut Clips",
+   "2026-03-10",
+   "Survived all that for nothing.."
+  ],
+  [
+   0.029,
+   "LUVnJ9gm6Kk",
+   "DrDonut Reacts",
+   "2026-04-17",
+   "the jz incident.."
+  ],
+  [
+   0.026,
+   "-kPYyd6iCas",
+   "DrDonut Reacts",
+   "2026-12-01",
+   "21 years old with a paid off minecraft fridge"
+  ],
+  [
+   0.026,
+   "-gC17LD6Wz4",
+   "DrDonut Clips",
+   "2026-03-31",
+   "He thought he FOOLED them.."
+  ],
+  [
+   0.025,
+   "SLN89Ubygm8",
+   "DrDonut Clips",
+   "2026-04-27",
+   "He knew it was a trap.."
+  ],
+  [
+   0.024,
+   "o79tDZhVnmA",
+   "DrDonut Reacts",
+   "2026-07-27",
+   "How To Get Rich in Donut SMP Fast"
+  ]
+ ]
+}
