@@ -1,0 +1,49 @@
+{
+ "_about": "豚の動画（docs/core/plan.md）に入れるドーナツの反応探し（12/13）。3チャンネル（DrDonut Clips・DrDonut Reacts・DrDonut）の題名を12/13まで取り直し（12,828本）、テクノ・豚・ウィザー・ヘロブライン・core などで探した。Pinery Playz の元の動画が出た前後（10/25〜12/13）の1,779本はサムネイルを色（紫の床とピンクの豚・金の祭壇・暗い所の雷）で並べて目で見た。同じ豚の映像への反応は見つからなかった。決まりで YouTube の URL を Gemini に渡さないので、中身はユーザーに動画をもらってから測る",
+ "candidates": [
+  {
+   "rank": "1 本命（最後の正体の所）",
+   "id": "KZzgVrTh5RQ",
+   "url": "https://www.youtube.com/shorts/KZzgVrTh5RQ",
+   "ch": "DrDonut Clips",
+   "date": "2026-02-24",
+   "dur": "PT17S",
+   "views_1213": 11295627,
+   "title": "Prime Technoblade was insane...",
+   "note": "ドーナツがプライム期のテクノブレードの動画に反応。同じ映像の再アップが2本（J7Mb9VsJ7xk・dovgCTo57Ew、どちらも17秒）。中身は未確認"
+  },
+  {
+   "rank": "2 本命の対抗（最後の正体の所）",
+   "id": "J3oJUsQfaoY",
+   "url": "https://www.youtube.com/shorts/J3oJUsQfaoY",
+   "ch": "DrDonut Clips",
+   "date": "2026-11-05",
+   "dur": "PT33S",
+   "views_1213": 479635,
+   "title": "explaining technoblade",
+   "note": "ドーナツが新しい世代にテクノブレードを説明する。話している時間が長いとみる。中身は未確認"
+  },
+  {
+   "rank": "3 ヘロブラインの所（17〜23秒）",
+   "id": "6pyC5q7o4jk",
+   "url": "https://www.youtube.com/shorts/6pyC5q7o4jk",
+   "ch": "DrDonut Reacts",
+   "date": "2025-09-29",
+   "dur": "PT53S",
+   "views_1213": 18260,
+   "title": "THE real herobrine",
+   "note": "金ブロックとネザーラックの祭壇でヘロブラインを呼ぶ動画への反応。16.7秒に手で口を押さえる、25〜34秒に目を見開いて黙って見つめる（12/5 の読み：tools/drdonut_fear_1205.json）。声は元の動画の声と重なるので、顔だけ"
+  },
+  {
+   "rank": "予備（#core の流行）",
+   "id": "RYArtGEzQ_A",
+   "url": "https://www.youtube.com/shorts/RYArtGEzQ_A",
+   "ch": "DrDonut Reacts",
+   "date": "2025-09-21",
+   "dur": "PT11S",
+   "views_1213": 43833,
+   "title": "minecraft core..",
+   "note": "「Minecraft core」という編集への反応。豚の元の動画（Pinery Playz「#core」）と同じ流行。11秒。中身は未確認"
+  }
+ ]
+}
