@@ -1,0 +1,50 @@
+{
+ "_about": "チビゾンビをトロッコで空へ（docs/notch/plan.md）に入れるドーナツの反応探し（12/13）。3チャンネル（DrDonut Clips・DrDonut Reacts・DrDonut）の題名12,828本を minecart・zombie・hardcore・rail・launch・notch・smart・iq・space・moon などで探した（806本、うち5/25以降305本）。元の動画（It's Mosu・6/2）より後の6,144本はサムネイルを全部取り、砂の色・元の映像のコマとの色の近さで上位240本を目で見た。同じ映像への反応は見つからなかった。サムネイルは1コマだけなので、見落としが無いとは言い切れない。決まりで YouTube の URL を Gemini に渡さないので、声と顔の中身はユーザーに動画をもらってから測る",
+ "same_footage_found": false,
+ "candidates": [
+  {
+   "rank": "1 本命（線路と坂を作る所・完成動画の5.5〜13秒）",
+   "id": "DBOQ6rGkBF0",
+   "url": "https://www.youtube.com/shorts/DBOQ6rGkBF0",
+   "ch": "DrDonut Clips",
+   "date": "2026-12-12",
+   "dur": "PT18S",
+   "views_1213": 34665,
+   "title": "what is bro doing",
+   "note": "マイクラ。黒曜石の上でゾンビのようなモブ・TNT付きトロッコ・エンドクリスタルを置く別の動画への反応。画面の字は「what is bro doing..」。トロッコで変な仕掛けを作る点が近い。顔カメラは左上。声・表情は未確認"
+  },
+  {
+   "rank": "2 対抗（最後の発射・21.7〜22.9秒）",
+   "id": "0RzJvoUhf8k",
+   "url": "https://www.youtube.com/shorts/0RzJvoUhf8k",
+   "ch": "DrDonut Clips",
+   "date": "2026-11-05",
+   "dur": "PT25S",
+   "views_1213": 84560,
+   "title": "bro is going to the moon",
+   "note": "マイクラ。プレイヤーが空へ打ち上げられる別の動画への反応。画面の字は「bro's going to the moon」。最後のコマは空と小さな点で、こちらのオチの画と近い。声・表情は未確認"
+  },
+  {
+   "rank": "予備（閉じ込めた所・4秒前後）",
+   "id": "M9AHb8qy9GI",
+   "url": "https://www.youtube.com/shorts/M9AHb8qy9GI",
+   "ch": "DrDonut Clips",
+   "date": "2026-10-07",
+   "dur": "PT12S",
+   "views_1213": 18914,
+   "title": "thats so smart",
+   "note": "マイクラ（柵のある牧場）の別の動画への反応。数学の動画で 11/17 の「oh that's actually smart」を使ったばかりなので、同じ言い回しが続く。中身は未確認"
+  },
+  {
+   "rank": "外れ（題名は一番近いが別の映像）",
+   "id": "LI2mgb2ONjc",
+   "url": "https://www.youtube.com/shorts/LI2mgb2ONjc",
+   "ch": "DrDonut Clips",
+   "date": "2026-09-13",
+   "dur": "PT19S",
+   "views_1213": 96596,
+   "title": "almost lost my hardcore world but",
+   "note": "題名は元の動画の画面の字とほぼ同じだが、サムネイル4枚とも夕焼け・犬・歌詞の字で、砂浜とトロッコの映像ではない"
+  }
+ ]
+}
