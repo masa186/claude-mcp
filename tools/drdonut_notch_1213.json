@@ -82,5 +82,73 @@
    "title": "redstone rail vehicle",
    "note": "マイクラ。加速レールで作った乗り物の動画への反応。2コマ目で口を開けて驚いている。声は未確認"
   }
- ]
+ ],
+ "material_measured": {
+  "video": "ucI8xTqXL-4",
+  "length_s": 31.94,
+  "facecam": "462x259 at x=9,y=0 (480x854)",
+  "own_lines": [
+   [
+    1.0,
+    2.5,
+    "Please nerf minecarts?",
+    "reacted audio underneath"
+   ],
+   [
+    6.24,
+    7.78,
+    "What even is this video?",
+    "reacted audio underneath"
+   ],
+   [
+    15.5,
+    16.9,
+    "Yo, yo guys. Okay, what is this?",
+    "turns head"
+   ],
+   [
+    17.5,
+    19.7,
+    "What is this video? I don't even understand what's happening.",
+    "clean, use"
+   ],
+   [
+    29.86,
+    31.5,
+    "Okay, yeah, I don't even want to watch that anymore",
+    "not suitable"
+   ]
+  ],
+  "do_not_use": [
+   [
+    24,
+    29,
+    "swearing in the reacted clip"
+   ]
+  ],
+  "use": {
+   "src": [
+    17.45,
+    19.85
+   ],
+   "place_in_edit": [
+    10.3,
+    12.7
+   ],
+   "pos": "top-left of game area, 325x182",
+   "subs": [
+    [
+     10.3,
+     11.0,
+     "何だこの動画？"
+    ],
+    [
+     11.05,
+     12.7,
+     "何が起きてるのか分からん"
+    ]
+   ],
+   "disclosure": "ドクタードーナツの反応は別の動画へのものです"
+  }
+ }
 }
