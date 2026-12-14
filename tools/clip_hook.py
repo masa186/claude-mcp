@@ -10,10 +10,10 @@
       "top": ["また馬を殺された男", "最後の1秒で吹っ飛ぶ"], "top_y": [140, 207],
       "narr_at": 0.07,                       # ナレーションの始まり
       "texts": [[0.07, 1.20, "white", "馬を殺された恨みで、"], ...],   # 色：white（ナレーション）・red（編集者の声）・yellow（登場キャラの声の訳）・cyan（ドーナツの声の訳）
-      "y": {"white": 760, "red": 860, "yellow": 900},               # 色ごとの字の中心の高さ
+      "y": {"white": 760, "red": 860, "yellow": 900},               # 色ごとの字の中心の高さ（texts の5つ目に数字を書くと、その1枚だけ別の高さ）
       "duck": [[0.0, 2.6, 0.5]],             # 元の音を下げる所（倍）
       "plates": [[2.21, 5.45, 790, 935, 0.8]],  # 字幕の後ろの黒い帯（英語のチャットを消す）：始め・終わり・上・下・濃さ
-      "rings": [[0.0, 0.7, 368, 640, 52, 7]],   # 小さくて見落とす物を囲む赤い丸：始め・終わり・中心x・中心y・半径・太さ
+      "rings": [[0.0, 0.7, 368, 640, 52, 7]],   # 見落とす物を囲む赤い丸：始め・終わり・中心x・中心y・半径・太さ（7つ目にたての半径を足すと、だ円）
       "wipe": {"at": 2.14, "from": 4.97, "x": 0, "y": 240, "w": 325, "h": 182, "gain": 2.0},
                                              # ドーナツの小窓（--wipe の mp4）：at＝小窓の0秒を置く秒（声も同じ）・from＝画を見せ始める秒（なければ at）・置く所・大きさ・声の倍
       "board": [[0.0, "0秒"], ...]            # 絵コンテに並べる秒と説明
@@ -57,7 +57,9 @@ BAND = int(C.get('band', 240))
 TOP = C.get('top', ['', ''])
 TOPY = C.get('top_y', [140, 207])
 NA = float(C.get('narr_at', 0.07))
-TEXTS = [(float(s), float(e), c, t) for s, e, c, t in C.get('texts', [])]
+# 字幕は [始め, 終わり, 色, 文] か [始め, 終わり, 色, 文, 中心の高さ]。5つ目が無ければ色ごとの高さ（y）を使う
+TEXTS = [(float(r[0]), float(r[1]), r[2], r[3]) for r in C.get('texts', [])]
+TEXT_Y = [int(r[4]) if len(r) > 4 else None for r in C.get('texts', [])]
 DUCK = [(float(s), float(e), float(v)) for s, e, v in C.get('duck', [])]
 
 # 字幕が同じ時に2つ出ていないか
@@ -102,9 +104,9 @@ def band(im, d):
         heavy(d, (W // 2, TOPY[1]), TOP[1], fit(d, TOP[1], 62, 670), COL['red'], out=0, thick=2)
 
 
-def text_png(color, text):
+def text_png(color, text, y=None):
     def f(im, d):
-        heavy(d, (W // 2, YS[color]), text, fit(d, text, SIZE[color], W - 50), COL[color],
+        heavy(d, (W // 2, YS[color] if y is None else y), text, fit(d, text, SIZE[color], W - 50), COL[color],
               out=8 if color == 'white' else 6, thick=2 if color == 'white' else 1)
     return f
 
@@ -116,13 +118,16 @@ for i, (s, e, y0, y1, a) in enumerate(C.get('plates', [])):
         d.rectangle([0, y0, W - 1, y1], fill=(0, 0, 0, int(255 * a)))
     overlays.append((save('p%02d.png' % i, plate), float(s), float(e)))
 # 赤い丸（黒いふちつき）。[始め, 終わり, 中心x, 中心y, 半径, 太さ]
-for i, (s, e, cx, cy, r, wd) in enumerate(C.get('rings', [])):
-    def ring(im, d, cx=int(cx), cy=int(cy), r=int(r), wd=int(wd)):
-        d.ellipse([cx - r - 3, cy - r - 3, cx + r + 3, cy + r + 3], outline=COL['black'], width=wd + 6)
-        d.ellipse([cx - r, cy - r, cx + r, cy + r], outline=COL['red'], width=wd)
+# 7つ目（たての半径）があれば、たて長・よこ長の丸になる
+for i, rg in enumerate(C.get('rings', [])):
+    s, e, cx, cy, r, wd = rg[:6]
+    ry = rg[6] if len(rg) > 6 else r
+    def ring(im, d, cx=int(cx), cy=int(cy), r=int(r), ry=int(ry), wd=int(wd)):
+        d.ellipse([cx - r - 3, cy - ry - 3, cx + r + 3, cy + ry + 3], outline=COL['black'], width=wd + 6)
+        d.ellipse([cx - r, cy - ry, cx + r, cy + ry], outline=COL['red'], width=wd)
     overlays.append((save('r%02d.png' % i, ring), float(s), float(e)))
 for i, (s, e, c, t) in enumerate(TEXTS):
-    overlays.append((save('t%02d.png' % i, text_png(c, t)), s, e))
+    overlays.append((save('t%02d.png' % i, text_png(c, t, TEXT_Y[i])), s, e))
 
 # 画と音を切ってつなぐ（つなぎ目の音は 20ms で絞る）
 fc = []
