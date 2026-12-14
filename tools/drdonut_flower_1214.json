@@ -1,0 +1,9 @@
+{
+ "about": "花畑の完成版（12.00秒・1080×1920）に重ねるドクタードーナツの小窓。元は DrDonut Reacts「the prettiest minecraft flower tunnel 🌸」（別の動画への反応）",
+ "source": {"face_cam": "720x1280 の上 y0〜400（720×400）", "use": [9.10, 11.50], "voice": "Oh my gosh!（9.45〜10.80秒・本人の声。曲を抜いた声だけを +12dB）"},
+ "place": {"at": 2.75, "until": 5.15, "x": 0, "y": 478, "w": 432, "h": 240, "note": "ゲームの画の左上。声は完成版の 3.10〜4.45秒"},
+ "music_duck": [[3.05, 4.5, 0.63]],
+ "subtitle": "付けない（赤テロップ＊ここマイクラ？＊と同じ時間。付けるなら赤を消して水色1枚だけ）",
+ "description_line": "※ドクタードーナツの反応は、別の動画（the prettiest minecraft flower tunnel）へのものです",
+ "not_used": {"Breathtaking scenery in Minecraft": "氷と空の建築を説明していて、言葉がこの映像と合わない", "the view is amazing": "聞こえる声は全部クリップの中のプレイヤーの声。ドーナツは口を閉じている"}
+}
