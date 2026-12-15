@@ -15,7 +15,7 @@
       "plates": [[2.21, 5.45, 790, 935, 0.8]],  # 字幕の後ろの黒い帯（英語のチャットを消す）：始め・終わり・上・下・濃さ
       "rings": [[0.0, 0.7, 368, 640, 52, 7]],   # 見落とす物を囲む赤い丸：始め・終わり・中心x・中心y・半径・太さ（7つ目にたての半径を足すと、だ円）
       "wipe": {"at": 2.14, "from": 4.97, "x": 0, "y": 240, "w": 325, "h": 182, "gain": 2.0},
-                                             # ドーナツの小窓（--wipe の mp4）：at＝小窓の0秒を置く秒（声も同じ）・from＝画を見せ始める秒（なければ at）・置く所・大きさ・声の倍
+                                             # ドーナツの小窓（--wipe の mp4）：at＝小窓の0秒を置く秒（声も同じ）・from＝画を見せ始める秒（なければ at）・to＝画を消す秒（声は続く。なければ最後まで）・置く所・大きさ・声の倍
       "board": [[0.0, "0秒"], ...]            # 絵コンテに並べる秒と説明
     }
 
@@ -156,7 +156,10 @@ if WP:
     fc.append('[%d:a]aformat=sample_rates=48000:channel_layouts=stereo,adelay=%d:all=1,volume=%.2f[wa]' % (wi, int(float(WP['at']) * 1000), float(WP.get('gain', 1.0))))
     mix.append('[wa]')
     fc.append('[%d:v]scale=%d:%d:flags=lanczos,setpts=PTS-STARTPTS+%.3f/TB[wv]' % (wi, int(WP['w']), int(WP['h']), float(WP['at'])))
-    fc.append("[vc][wv]overlay=%d:%d:eof_action=pass:enable='gte(t,%.3f)'[vw]" % (int(WP['x']), int(WP['y']), float(WP.get('from', WP['at']))))
+    wen = "gte(t,%.3f)" % float(WP.get('from', WP['at']))
+    if 'to' in WP:                                   # to＝画を消す秒（声はそのまま続く）。無ければ最後まで出す
+        wen += "*lt(t,%.3f)" % float(WP['to'])
+    fc.append("[vc][wv]overlay=%d:%d:eof_action=pass:enable='%s'[vw]" % (int(WP['x']), int(WP['y']), wen))
 if len(mix) > 1:
     fc.append('%samix=inputs=%d:duration=first:normalize=0[aout]' % (''.join(mix), len(mix)))
 else:
