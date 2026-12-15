@@ -16,6 +16,7 @@
       "rings": [[0.0, 0.7, 368, 640, 52, 7]],   # 見落とす物を囲む赤い丸：始め・終わり・中心x・中心y・半径・太さ（7つ目にたての半径を足すと、だ円）
       "wipe": {"at": 2.14, "from": 4.97, "x": 0, "y": 240, "w": 325, "h": 182, "gain": 2.0},
                                              # ドーナツの小窓（--wipe の mp4）：at＝小窓の0秒を置く秒（声も同じ）・from＝画を見せ始める秒（なければ at）・to＝画を消す秒（声は続く。なければ最後まで）・置く所・大きさ・声の倍
+                                             # hide＝途中で画だけ消す区間のリスト（例 [[19.85, 20.25]]。声はそのまま）
       "board": [[0.0, "0秒"], ...]            # 絵コンテに並べる秒と説明
     }
 
@@ -159,6 +160,8 @@ if WP:
     wen = "gte(t,%.3f)" % float(WP.get('from', WP['at']))
     if 'to' in WP:                                   # to＝画を消す秒（声はそのまま続く）。無ければ最後まで出す
         wen += "*lt(t,%.3f)" % float(WP['to'])
+    for ha, hb in WP.get('hide', []):                # hide＝途中で画だけ消す区間（主役が小窓の下に入る時など。声はそのまま）
+        wen += "*(1-between(t,%.3f,%.3f))" % (float(ha), float(hb))
     fc.append("[vc][wv]overlay=%d:%d:eof_action=pass:enable='%s'[vw]" % (int(WP['x']), int(WP['y']), wen))
 if len(mix) > 1:
     fc.append('%samix=inputs=%d:duration=first:normalize=0[aout]' % (''.join(mix), len(mix)))
