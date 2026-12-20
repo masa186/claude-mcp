@@ -1,0 +1,16 @@
+{
+ "about": "NASAのPC（14.8秒）に重ねるドクタードーナツの小窓。元は DrDonut Clips「rtx on in minecraft」（dGdL1fUZqCM・2026-10-25・37.5秒・720×1280）。別の動画（RTX OFF/ON の見比べ）への反応",
+ "layout": {"face_cam": "y0〜402", "caption_band": "なし", "game": "y403〜1279"},
+ "build": "python3 tools/creeper_wipe.py build rtx.mp4 <声.wav> nasa_wipe.mp4 --offset 23.5 --crop 0,0,720,402 --voice 30.55-33.60,36.40-37.45 --total 14.0",
+ "lines_donut_sec": [
+  [0.0, 4.82, "NVIDIA finally added RTX and DLSS into Java Edition as an official mod", "使わない（元の動画の語り）"],
+  [7.96, 9.88, "Wait that's not true, is it?", "使わない"],
+  [11.5, 12.82, "Is this real or fake?", "使わない（範囲の外）"],
+  [16.14, 18.2, "Yeah, that's fake, right", "使わない"],
+  [19.74, 20.22, "Real?", "使わない"],
+  [21.76, 23.18, "Wait, actually, what's the mod called?", "使わない"],
+  [27.88, 28.96, "It looks mad weird", "使わない（切りかわりの前に来るので無音。口は動く）"],
+  [30.68, 33.48, "Yeah, this doesn't look like real Minecraft to me.", "使う → この動画の 7.05〜10.10秒。字幕「本物のマイクラに見えない」"],
+  [36.54, 37.22, "Should I try it though?", "使う → 12.90〜13.95秒。字幕「やってみようかな？」"]
+ ]
+}
