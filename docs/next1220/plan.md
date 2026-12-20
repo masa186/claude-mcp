@@ -30,7 +30,10 @@
 
 - ドーナツの「how my cat saved my hardcore world」（`uCnNipozX4s`・9/13・18秒）：**63.9万回**・高評価1.39万（2.2%）。
 - ドーナツの「this set up is insane」（`Mqha7F2OxKg`・12/5・9秒）：**1,551.7万回**・高評価10.3万（0.66%）。
-- ネコの話は、海外で 2026年8月に流行った形で、撮り直しがたくさんある。一番多いのは別の録画「POV I Almost Lost My Hardcore World But My Cat Loves Me」（MrAirman 230万・Creativeee 196万）。**私たちと同じ映像**は、サムネイルで見た範囲では Gaming VNR（`eokZhFVoYCg`・8/25・16秒・3.7万回）と ThanosYt（`VD_qgDV5oHk`・8/24・19秒・1.8万回）。どちらが元かは分からない。
+- ネコの話は、海外で 2026年8月に流行った形で、撮り直しや上げ直しがたくさんある。一番多いのは別の録画「POV I Almost Lost My Hardcore World But My Cat Loves Me」（MrAirman 230万・Creativeee 196万）。
+- **ネコの元の動画（12/20 夕方に見つけた）：AsK PlayZ（登録52.2万）の `zHAqRxfxq8U`。** 2026/8/23・17秒・17.6万回。題はハッシュタグだけ（「#animatedcartoon」）。動画の中の名前の札「Ask_PlayZz」と同じ名前のチャンネルで、最初のコマと途中のサムネイル3枚が、私たちの映像と同じ（城・英語の題の字・持ち物・紫の床・名前の札）。前に「同じ映像」と書いた Gaming VNR（8/25）・ThanosYt（8/24）は、1〜2日あとの上げ直しだった。
+  - 同じ作者に「How my dog saved my hardcore world...」（`THGfzwH_x5Q`・8/22・15.6万回）もある。
+  - このチャンネルには「POV: You and Eggchan Have Different PCs」のシリーズも並んでいる。前に当たったスペック格差（`../die/plan.md`）の元と同じ作者とみられる（題と画の形から。確かめてはいない）。
 - 「Types of Minecraft players」も海外の流行の形（2026年6月。CoreCraft 44.8万・MrSwift 24.2万 など）。私たちの2本の元の作者は見つけられなかった（透かし無し）。
 
 ## 3. 日本の重なり
