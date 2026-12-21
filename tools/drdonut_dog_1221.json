@@ -1,17 +1,96 @@
 {
  "about": "犬（愛犬をマグマから助ける・53.97秒）に重ねるドクタードーナツの小窓。元は DrDonut Clips「minecraft dog cant die」（Ec0BnonScfg・2026-11-23・58.7秒・720×1280）。別の動画（犬がいろいろな所で死なずにすむまとめ）への反応",
- "layout": {"face_cam": "y0〜412", "caption": "顔のすぐ下に「Minecraft dog can't die」", "game": "y413〜"},
+ "layout": {
+  "face_cam": "y0〜412",
+  "caption": "顔のすぐ下に「Minecraft dog can't die」",
+  "game": "y413〜"
+ },
  "voice_file": "audio-separator（Kim_Vocal_2）で声だけにした wav。元の動画の曲（30秒より後は歌つき）が混ざるため",
  "build": "python3 tools/creeper_wipe.py build cantdie.mp4 <声.wav> dog_wipe.mp4 --offset 8.4 --crop 0,0,720,412 --voice 11.45-13.20,13.55-14.50 --total 14.0",
- "place": {"x": 0, "y": 370, "w": 480, "h": 268, "scale": "1080x1920", "from": 0.0, "to": 14.0, "voice_gain": 3.0, "duck_music": [2.95, 6.25, 0.4]},
+ "place": {
+  "x": 0,
+  "y": 370,
+  "w": 480,
+  "h": 268,
+  "scale": "1080x1920",
+  "from": 0.0,
+  "to": 14.0,
+  "voice_gain": 3.0,
+  "duck_music": [
+   2.95,
+   6.25,
+   0.4
+  ]
+ },
  "lines_donut_sec": [
-  [6.44, 8.28, "What? You can pick up dogs?", "使わない（犬を持ち上げる話。こちらの動画に無い）"],
-  [11.50, 13.14, "That would have killed the dog!", "使う → この動画の 3.05〜4.80秒。字幕「今ので犬、死んでたでしょ！」"],
-  [13.58, 14.46, "What is this?", "使う → 5.15〜6.10秒。字幕「何これ？」"],
-  [17.0, 19.0, "（声なし。両手を頭に当てて固まる）", "画だけ使う → 8.6〜10.6秒（つりざおの所）"],
-  [22.72, 26.46, "No, the sand's falling. Now he's drowning in sand.", "使わない（砂の話。小窓は 14.0秒で消す）"],
-  [33.4, 34.94, "fireworks are slower than just regular falling", "使わない"],
-  [52.94, 56.5, "Like, who makes these videos, and why do they make them? I mean, I guess I'm watching it…", "使わない"]
+  [
+   6.44,
+   8.28,
+   "What? You can pick up dogs?",
+   "使わない（犬を持ち上げる話。こちらの動画に無い）"
+  ],
+  [
+   11.5,
+   13.14,
+   "That would have killed the dog!",
+   "使う → この動画の 3.05〜4.80秒。字幕「今ので犬、死んでたでしょ！」"
+  ],
+  [
+   13.58,
+   14.46,
+   "What is this?",
+   "使う → 5.15〜6.10秒。字幕「何これ？」"
+  ],
+  [
+   17.0,
+   19.0,
+   "（声なし。両手を頭に当てて固まる）",
+   "画だけ使う → 8.6〜10.6秒（つりざおの所）"
+  ],
+  [
+   22.72,
+   26.46,
+   "No, the sand's falling. Now he's drowning in sand.",
+   "使わない（砂の話。小窓は 14.0秒で消す）"
+  ],
+  [
+   33.4,
+   34.94,
+   "fireworks are slower than just regular falling",
+   "使わない"
+  ],
+  [
+   52.94,
+   56.5,
+   "Like, who makes these videos, and why do they make them? I mean, I guess I'm watching it…",
+   "使わない"
+  ]
  ],
- "not_used": "DrDonut Clips「i saved him」（10.6秒）：村人がマグマに落ちる皮肉の動画。セリフは終わりの「Well, that was just a waste of time」（書き起こし2回が合わない）だけで、犬の動画に合わない"
+ "not_used": "DrDonut Clips「i saved him」（10.6秒）：村人がマグマに落ちる皮肉の動画。セリフは終わりの「Well, that was just a waste of time」（書き起こし2回が合わない）だけで、犬の動画に合わない",
+ "full_length": {
+  "file": "dog_wipe_full.mp4",
+  "how": "本人の 8.4〜14.6秒は等倍（この動画 0〜6.2秒）、14.6〜58.6秒は setpts×1.0857 でこの動画 6.2〜53.97秒に合わせる。声は 14秒版と同じ2つだけ",
+  "place": {
+   "x": 0,
+   "y": 370,
+   "w": 480,
+   "h": 274,
+   "from": 0.0,
+   "to": 53.97
+  },
+  "silent_lips_sec": [
+   [
+    15.0,
+    19.1
+   ],
+   [
+    26.6,
+    32.5
+   ],
+   [
+    47.9,
+    51.7
+   ]
+  ]
+ }
 }
