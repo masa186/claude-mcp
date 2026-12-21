@@ -641,5 +641,65 @@
   ],
   "voice_gain": "3.0（17.2〜18.8秒だけ 2.5。3.0 だと曲と重なって 0.5 dBFS まで上がり、割れる）",
   "build": "scratchpad の dogdd/py/path4.py → render5.py"
+ },
+ "final2_check_1221": {
+  "file": "持ち主の書き出し2（ワイプ入り・1080×1920・30fps・53.97秒）",
+  "wipe": "smooth3。左上 x0〜404・y408〜668・0秒から最後まで",
+  "captions_in_export": [
+   [
+    "今ので犬死んだでしょ",
+    3.8,
+    5.13,
+    "声 3.05〜4.80"
+   ],
+   [
+    "何これ",
+    5.4,
+    6.4,
+    "声 5.15〜6.10"
+   ],
+   [
+    "なんなんだこれ",
+    17.93,
+    19.07,
+    "声 17.38〜18.56"
+   ],
+   [
+    "ナイススギィ",
+    42.73,
+    43.53,
+    "声 42.55〜43.03（本人は Nice. とだけ言っている）"
+   ],
+   [
+    "（字幕なし）",
+    null,
+    null,
+    "声 52.27〜53.93"
+   ]
+  ],
+  "audio_measured": {
+   "lufs": -18.4,
+   "peak_dbfs": -0.9,
+   "music_gain_vs_previous_export": "0〜2.5秒 1.00倍、2.6秒〜最後 0.48倍（−6.3dB）。セリフの所でも同じ",
+   "donut_voice_gain_vs_wipe_file": 0.7,
+   "voice_minus_music_db": {
+    "killed the dog": -2.2,
+    "what is this": 0.8,
+    "I don't know": -5.5,
+    "nice": -5.4,
+    "closing": -4.5
+   }
+  },
+  "last_line": {
+   "en": "I mean, I guess I'm watching it. I'm kind of entertained.",
+   "ja_recommended": "つい見ちゃうな わりと面白い",
+   "ja_alt": "なんだかんだ見ちゃうな／わりと面白い",
+   "sec": [
+    52.27,
+    53.97
+   ],
+   "old": "まあ、見ちゃってるし…／わりと楽しんでる（文が途中で切れる・「楽しんでる」が固い）"
+  },
+  "fixed_audio": "dog_audio_fixed.wav（前の書き出しの音＋本人の声。曲はセリフの所だけ0.4倍〈3つ目は0.3倍〉、声は3倍〈3つ目は2.5倍〉、全体 −1dB、リミッター −1dBFS）→ −13.3 LUFS・一番大きい所 −0.9 dBFS・声は曲より 9〜15dB 大きい"
  }
 }
