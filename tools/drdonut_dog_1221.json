@@ -749,5 +749,24 @@
    ]
   ],
   "advice": "出してよい。直すなら1つだけ：17.2〜18.8・42.4〜43.2・52.1秒〜最後の3か所で曲を半分（−6dB）に。声が曲より +3〜+4dB になり、一番大きい所が 0.91 に下がって 0.98 以上の点が0個になる（計算）"
+ },
+ "final4_check_1221": {
+  "file": "持ち主の書き出し4（画と字幕は書き出し3と同じ）",
+  "audio": {
+   "lufs": -13.5,
+   "lufs_3s_to_end": -13.4,
+   "peak_dbfs": 0.1,
+   "samples_over_0.98": "14個（17.66・18.05・52.4〜52.8秒）",
+   "music_gain_vs_first_export": 0.85,
+   "donut_voice_gain_vs_wipe_file": 2.7,
+   "voice_minus_music_db": {
+    "killed the dog": 1.6,
+    "what is this": 4.6,
+    "I don't know": -1.9,
+    "nice": -1.5,
+    "closing": -0.6
+   }
+  },
+  "verdict": "出してよい。BGM は花畑・メイスと同じ大きさ"
  }
 }
