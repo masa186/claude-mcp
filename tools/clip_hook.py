@@ -15,6 +15,7 @@
       "duck_fade": [0.08, 0.5],              # 下げる時・もどす時にかける秒（なければ急に変わる）
       "plates": [[2.21, 5.45, 790, 935, 0.8]],  # 字幕の後ろの黒い帯（英語のチャットを消す）：始め・終わり・上・下・濃さ
       "rings": [[0.0, 0.7, 368, 640, 52, 7]],   # 見落とす物を囲む赤い丸：始め・終わり・中心x・中心y・半径・太さ（7つ目にたての半径を足すと、だ円）
+      "labels": [[0.8, 2.35, "yellow", "↓奈落", 118, 492, 50]],  # 画の中の物を指す小さい字：始め・終わり・色・文・中心x・中心y・大きさ（字幕と同じ時に出してよい）
       "wipe": {"at": 2.14, "from": 4.97, "x": 0, "y": 240, "w": 325, "h": 182, "gain": 2.0},
                                              # ドーナツの小窓（--wipe の mp4）：at＝小窓の0秒を置く秒（声も同じ）・from＝画を見せ始める秒（なければ at）・to＝画を消す秒（声は続く。なければ最後まで）・置く所・大きさ・声の倍
                                              # hide＝途中で画だけ消す区間のリスト（例 [[19.85, 20.25]]。声はそのまま）
@@ -130,6 +131,10 @@ for i, rg in enumerate(C.get('rings', [])):
     overlays.append((save('r%02d.png' % i, ring), float(s), float(e)))
 for i, (s, e, c, t) in enumerate(TEXTS):
     overlays.append((save('t%02d.png' % i, text_png(c, t, TEXT_Y[i])), s, e))
+for i, (s, e, c, t, cx, cy, sz) in enumerate(C.get('labels', [])):
+    def label(im, d, c=c, t=t, cx=int(cx), cy=int(cy), sz=int(sz)):
+        heavy(d, (cx, cy), t, sz, COL[c], out=7, thick=1)
+    overlays.append((save('l%02d.png' % i, label), float(s), float(e)))
 
 # 画と音を切ってつなぐ（つなぎ目の音は 20ms で絞る）
 fc = []
