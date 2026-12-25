@@ -54,6 +54,7 @@ COL = {'white': (255, 255, 255, 255), 'red': (255, 45, 45, 255), 'yellow': (255,
 SIZE = {'white': 60, 'red': 46, 'yellow': 52, 'cyan': 48}
 YS = {'white': 760, 'red': 860, 'yellow': 900, 'cyan': 860}
 YS.update(C.get('y', {}))
+SIZE.update(C.get('size', {}))                      # 字の大きさ（720幅で）。例 {"red": 53}
 SEGS = [(float(a), float(b)) for a, b in C['segments']]
 DUR = sum(b - a for a, b in SEGS)
 BAND = int(C.get('band', 240))
