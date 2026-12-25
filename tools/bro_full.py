@@ -3,14 +3,16 @@
 
 本編＝This is how i saved my bro（49.33秒）の 1.0秒〜最後。頭を切るだけで、中は切らない・速さも変えない。
 顔・声＝how did bro survive this（26.83秒・英語の声の版。上の顔カメラ y0〜399）。
-      声は、本人だと確かめた所だけ（VOICE）。ほかは無音。いっしょに入っている、ゲームの人の声と曲は使わない。
+      声は、本人の声だけ（VOICE）。ほかは無音。本人の声は左右の音の差で見分けた（本人のマイクは −31dB より下、ゲームの人は −15〜−26dB）。
+      「おつかれ」の所はゲームの人の叫び声がかぶっているので、tools/voice_split.py で分けた物を使う。
       **切れ目は0か所。** 元の動画には 13.883秒に編集のカットが1つある。その前（0〜13.87秒）の1本だけを使い、
       その時間の上を、とばずに動く（PATH）。笑う・おどろく所はそのままの速さ、じっと見ている所は少しゆっくりにして、
       行ったり来たりさせてのばす。顔の形は変えない（時間と切り取りだけ）。
 bro_wipe.mp4 ＝ ワイプだけ（720×480・本人の声入り。1080×1920 では x0・y376・横402×高さ268 に置く）
 bro_full.mp4 ＝ 全画面 1080×1920（黒＋ゲーム＋ワイプ＋曲＋本人の声）。字は無し。上の英語の題は黒でかくれる。
       曲：声の間だけ下げて（DUCK）、なめらかに戻す。切らない。全体を +6dB（元が −20.5 LUFS と小さいため）、割れない所で止める。
-使い方: python3 -I tools/bro_full.py <ドーナツ（英語の声の版）.mp4> <本編の元.mp4> <出力フォルダ>
+使い方: python3 -I tools/bro_full.py <ドーナツ（英語の声の版）.mp4> <本編の元.mp4> <出力フォルダ> <分けた本人の声.wav>
+        分けた声＝ voice_split.py <ドーナツ.mp4> 7.3 11.6 <出力の頭> の、「GG's, bro」だけが入っている方
 """
 import os
 import subprocess
@@ -19,7 +21,7 @@ import wave
 
 import numpy as np
 
-DD, SRC, OUT = sys.argv[1:4]
+DD, SRC, OUT, SEP = sys.argv[1:5]
 FPS, NF = 30, 1450                                  # 本編は1480コマ。頭の30コマを切る
 HEAD = 1.0363                                       # 音の切り始め。元の動画は画が1コマ（0.033秒）おくれて始まるので、画とそろえる（＋音を止める物の3ミリ秒）
 LEN = NF / FPS
@@ -28,23 +30,26 @@ CUT = 13.87                                         # 元の動画の編集の�
 PATH = [
     (0.00, 2.65),                                   # そのままの速さ：1.0秒で口が開く（ベッドがこわれる0.80秒の直後）
     (1.75, 4.40), (2.90, 3.88), (3.38, 3.40),       # 口を開けたまま → 閉じる（めたんの声が終わるころ）
-    (7.30, 0.35), (10.88, 3.40),                    # じっと見る
-    (11.88, 4.40), (13.00, 3.88), (13.48, 3.40),    # 口が開く（パールが届かない11.1秒）→ 閉じる
-    (17.30, 0.35), (21.10, 3.35), (23.75, 1.20),    # じっと見る
-    (26.40, 26.40 - 23.0 - 1 / 30),                 # ここから、そのままの速さ：おどろく → 29.65秒で大笑い（友達をメイスでなぐる）→ おつかれ×3
-    (34.3333, 11.30),
-    (37.20, 12.25), (40.10, 11.35), (43.00, 12.25), (45.90, 11.35),   # 笑顔で見る（3分の1の速さ）
-    (LEN, 12.10),
+    (7.20, 0.35), (11.05, 3.40), (14.90, 0.35), (18.75, 3.40), (22.60, 0.35),   # じっと見る（口は動かない）
+    (26.40, 26.40 - 23.0 - 1 / 30),                 # ここから、そのままの速さ：おどろく → 話す → 29.65秒で大笑い（友達をメイスでなぐる）→ おつかれ×3
+    (34.5333, 11.50),
+    (37.40, 12.25), (40.15, 11.62), (42.90, 12.25), (45.65, 11.62),   # 笑顔で見る（4分の1の速さ。口の形が変わらない所だけ）
+    (LEN, 12.25),
 ]
 SOFT = 0.6                                          # 折り返しの角を丸める秒（まっすぐな所は変わらない）
-# 本人の声（ドーナツの始め, 終わり, 足すdB）。口の動きと言葉が合う事を1コマずつ見て確かめた所だけ
+# 本人の声（ドーナツの始め, 終わり, 足すdB, どの音から取るか）
+SEP0 = 7.30                                         # 分けた声の頭は、ドーナツの7.30秒
 VOICE = [
-    (6.620, 8.920, 2.4),                            # 笑い声 → Hey, GG's, bro.
-    (9.430, 10.360, 4.6),                           # Hey, GG's, bro.
-    (10.580, 11.285, 8.0),                          # Hey, GG's, bro.（このすぐ後に、ゲームの人の声が始まる）
+    (4.580, 7.660, 2.5, 'もと'),                     # You're dead. How are you gonna get up? You're dead. → 笑い声
+    (7.690, 8.950, 2.5, '分けた'),                    # Hey, GG's, bro.
+    (9.420, 10.400, 5.0, '分けた'),                   # Hey, GG's, bro.
+    (10.560, 11.460, 8.0, '分けた'),                  # Hey, GG's, bro.
 ]
-# 曲を下げる所（始め, 終わり, 何倍, 下げるのにかける秒, 戻すのにかける秒）
-DUCK = [(0.0, 2.85, 0.30, 0.0, 0.55), (30.00, 34.35, 0.36, 0.30, 0.50)]
+# 曲の大きさ（この動画の秒, 何倍）。間はなめらかに変わる。切らない
+GAIN = [(0.0, .30), (2.85, .30), (3.40, 1.0),        # めたんの声
+        (27.30, 1.0), (27.60, .42), (29.50, .42),    # 本人が話す
+        (29.62, .85), (29.90, .85),                  # メイスの音を聞かせる
+        (30.15, .36), (34.55, .36), (35.05, 1.0)]    # おつかれ×3
 CX, CW, CH = 35, 600, 400                           # 顔カメラの切り取り（x35〜635・y0〜400）
 OW, OH = 720, 480
 SR = 48000
@@ -82,17 +87,20 @@ def face(s):
 
 snd = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', DD, '-vn', '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'],
                                    capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
+sep = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', SEP, '-f', 'f32le', '-ac', '2', '-ar', str(SR), '-'],
+                                   capture_output=True, check=True).stdout, np.float32).reshape(-1, 2)
 voice = np.zeros((int(round(LEN * SR)), 2), np.float32)
-for v0, v1, gain in VOICE:
+for v0, v1, gain, src in VOICE:
     # そのままの速さで進む所のうち、この声が入っている所（同じ秒を2回通る時は、あとの方）
     t0 = [a + v0 - s0 for (a, s0), (b, s1) in zip(PATH, PATH[1:]) if abs((s1 - s0) / (b - a) - 1) < 1e-3 and s0 <= v0 and v1 <= s1][-1]
-    x = snd[int(round(v0 * SR)):int(round(v1 * SR))].mean(1, keepdims=True).repeat(2, 1) * 10 ** (gain / 20)
+    z, o = (snd, 0) if src == 'もと' else (sep, SEP0)
+    x = z[int(round((v0 - o) * SR)):int(round((v1 - o) * SR))].mean(1, keepdims=True).repeat(2, 1) * 10 ** (gain / 20)
     n0, n1 = int(.012 * SR), int(.05 * SR)
     x[:n0] *= np.linspace(0, 1, n0)[:, None]
     x[-n1:] *= np.linspace(1, 0, n1)[:, None]
     i = int(round(t0 * SR))
     voice[i:i + len(x)] += x
-    print('声 %.2f〜%.2f秒' % (i / SR, (i + len(x)) / SR))
+    print('声 %.2f〜%.2f秒（%s）' % (i / SR, (i + len(x)) / SR, src))
 VW = OUT + '/_voice.wav'
 with wave.open(VW, 'wb') as w:
     w.setnchannels(2)
@@ -100,12 +108,9 @@ with wave.open(VW, 'wb') as w:
     w.setframerate(SR)
     w.writeframes((np.clip(voice, -.98, .98) * 32767).astype('<i2').tobytes())
 
-vol = '1'
-for a, b, g, fi, fo in reversed(DUCK):
-    vol = 'if(between(t,%.3f,%.3f),%.3f+%.3f*(t-%.3f)/%.3f,%s)' % (b, b + fo, g, 1 - g, b, fo, vol)
-    vol = 'if(between(t,%.3f,%.3f),%.3f,%s)' % (a, b, g, vol)
-    if fi:
-        vol = 'if(between(t,%.3f,%.3f),1-%.3f*(t-%.3f)/%.3f,%s)' % (a - fi, a, 1 - g, a - fi, fi, vol)
+vol = '%.3f' % GAIN[-1][1]
+for (a, g), (b, h) in reversed(list(zip(GAIN, GAIN[1:]))):
+    vol = 'if(lt(t,%.3f),%.4f+%.4f*(t-%.3f),%s)' % (b, g, (h - g) / (b - a), a, vol)
 
 p = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-s', '%dx%d' % (CW, CH), '-r', str(FPS), '-i', '-',
                       '-i', VW, '-map', '0:v', '-map', '1:a', '-shortest', '-vf', 'scale=%d:%d:flags=lanczos,setsar=1' % (OW, OH),
