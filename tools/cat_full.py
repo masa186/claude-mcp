@@ -6,19 +6,12 @@
 顔＝DrDonut Clips「how did he save himself」の 18.3〜27.7秒（1度も切れていない所。この間、本人は話していない）。
       14.4〜16.0秒は、ゲームの人の「nie, nie…」に合わせて口が動くので使わない（声なしで使うと口パクに見える）。
       その時間の上を、とばずに動く（PATH）。見ているだけの所はゆっくり・行ったり来たりさせてのばす。顔の形・明るさは変えない。
+      **切れ目は0。別の動画に替えない**（12/26 に、猫と会えた所だけ犬の動画に替えた土台を作り、持ち主に「違和感しかない」と言われてやめた）。
+      口を開けた所を長くのばさない（前の土台は 25〜35秒の10秒間、口を開けたままに見えた）。
 音＝本編の音だけ。めたんの声の間だけ下げて（GAIN）、なめらかに戻す。切らない。全体を足す（元が −20.6 LUFS と小さい）。
 
-使い方: <venv>/bin/python -I tools/cat_full.py <本編の画（1080×1920）> <本編の音の入った物> <ドーナツ.mp4> <出力フォルダ> [<犬1> <犬2> <声.wav>]
+使い方: <venv>/bin/python -I tools/cat_full.py <本編の画（1080×1920）> <本編の音の入った物> <ドーナツ.mp4> <出力フォルダ>
         （venv には numpy と opencv がいる）→ cat_full.mp4・cat_wipe.mp4
-差しこみ（12/26 夕方・3つ目の土台）：猫と会えてから、ポータルに着くまで（27.267〜34.300秒）は「His dog was waiting for him...」の顔にする。
-      前と後ろは、画面全体が切りかわる所とぴったり同じコマ（818・1029）。まん中の切りかわり（881）で、話す所 → だまって笑う所に替える。
-        犬1（27.267〜29.367秒）：元の23.667秒から、そのままの速さ。本人の声「He's been there forever」つき
-        犬2（29.367〜34.300秒）：元の15.45〜18.20秒。だまって笑って見ている（0.8倍の速さで進んで、もどる）
-      作り方（犬.mp4 は 720×1280・60コマ）：
-        ffmpeg -ss 23   -t 2.8 -i 犬.mp4 -an -vf fps=30,crop=560:404:60:0 犬1.mkv
-        ffmpeg -ss 15.4 -t 2.9 -i 犬.mp4 -an -vf fps=60,crop=560:404:60:0 犬2.mkv
-        声.wav：犬の動画から曲を取りのぞいた物（torchaudio の HDEMUCS の vocals）の、23.667秒から2.1秒ぶん
-      ねらい：前の土台は、25〜35秒の10秒間、口を開けたままに見えた（じっとした所をのばしすぎた）。
 """
 import subprocess
 import sys
@@ -27,7 +20,6 @@ import cv2
 import numpy as np
 
 SRC, SND, DD, OUT = sys.argv[1:5]
-DOG1, DOG2, VOICE2 = sys.argv[5:8] if len(sys.argv) > 7 else (None, None, None)
 FPS, F0, NF = 30, 132, 1148                          # 本編は1280コマ。頭の132コマを切る
 LEN = NF / FPS
 GY, GH, PY = 374, 1172, 410                          # 本編のゲームの画（元の374〜1545行）を、410行から置く（上は題の黒い所）
@@ -45,23 +37,18 @@ PATH = [
     (11.90, 19.80), (13.40, 18.30),                  # 届かない → 目をそらす → 真顔
     (14.90, 19.80), (17.85, 22.75),                  # 猫をもう一度見る所 → 身を乗り出す
     (18.90, 25.20), (20.70, 24.95),                  # 17.93秒：猫を置いて飛ぶ → 口が開く
-    (23.70, 22.50), (25.00, 23.50),                  # 石をほる所を見る
-    (27.20, 25.55), (28.30, 26.30),                  # 橋がとどく → 27.27秒：猫と会えて、笑う
-    (30.60, 25.95), (32.60, 26.35), (34.40, 26.05),  # 笑ったまま見る
-    (36.20, 27.10), (LEN, 27.70),                    # 一緒に帰る → 大きな笑顔
+    (23.70, 22.50), (24.80, 22.60), (25.60, 23.30),  # 石をほる・橋をかける所を見る
+    (27.30, 26.05), (28.20, 26.88),                  # 赤いベッドが見える → 27.27秒：猫と会えて、笑う
+    (29.30, 27.25), (30.20, 26.88),                  # 笑って見る
+    (31.90, 23.60), (32.60, 22.50), (33.90, 22.10),  # 帰り道：まじめな顔にもどる（「ここで落ちたら笑えない」）
+    (34.40, 22.60), (36.10, 26.55),                  # 34.30秒：ポータルに着く → 笑い出す
+    (36.80, 27.00), (LEN, 27.72),                    # 一緒に帰る → 大きな笑顔
 ]
 SOFT = 0.6                                           # 折り返しの角を丸める秒
 LO, HI = 16.05, 27.74                                # ここから外へ出ない（前は口パクになる所・後ろは動画の終わり）
 # 曲の大きさ（この動画の秒, 何倍）と、全体に足す dB
 GAIN, UP = [(0.0, .30), (2.40, .30), (2.90, 1.0)], 5.8
 SR = 48000
-INS = (818, 881, 1029)                               # 犬1の始まり・犬2の始まり・元の顔にもどるコマ（どれも画面全体が切りかわる所）
-INS_UP = 8.0                                         # 本人の声に足す dB
-CROP2 = (34, 98, 456, 304)                           # 犬の顔の切り取り（頭の大きさと場所を、元の顔に合わせた）
-PATH2 = [(29.367, 15.47), (32.75, 18.18), (34.30, 16.94)]   # 犬2の道すじ
-if DOG1:
-    GAIN += [(27.30, 1.0), (27.50, .30), (29.12, .30), (29.42, 1.0)]
-    PATH = [q for q in PATH if q[0] <= 27.2] + [(34.20, 26.62), (36.20, 27.15), (LEN, 27.70)]   # もどった所は、はじめから笑顔
 
 
 def planes(raw, w, h):
@@ -70,8 +57,8 @@ def planes(raw, w, h):
     return a[:n].reshape(h, w), a[n:n + q].reshape(h // 2, w // 2), a[n + q:n + 2 * q].reshape(h // 2, w // 2)
 
 
-def straight(t, path=None):
-    x, y = np.array(path or PATH).T
+def straight(t):
+    x, y = np.array(PATH).T
     r = np.interp(t, x, y)
     r = np.where(t < x[0], y[0] + (t - x[0]) * (y[1] - y[0]) / (x[1] - x[0]), r)
     return np.where(t > x[-1], y[-1] + (t - x[-1]) * (y[-1] - y[-2]) / (x[-1] - x[-2]), r)
@@ -90,27 +77,8 @@ D = np.frombuffer(raw, np.uint8).reshape(-1, FB)
 speed = np.abs(np.gradient(pos)) * FPS
 
 
-def dog(f, fps):
-    x, y, a, b = CROP2
-    r = subprocess.run(['ffmpeg', '-v', 'error', '-i', f, '-vf', 'crop=%d:%d:%d:%d,scale=%d:%d:flags=area,format=yuv420p' % (a, b, x, y, FW, FH), '-fps_mode', 'passthrough',
-                        '-f', 'rawvideo', '-'], capture_output=True, check=True).stdout
-    return np.frombuffer(r, np.uint8).reshape(-1, FB)
-
-
-F2 = {}
-if DOG1:
-    d1, d2 = dog(DOG1, 30), dog(DOG2, 60)
-    for n in range(INS[0], INS[1]):
-        F2[n] = d1[n - INS[0] + 20]                  # 23.0 + 20/30 = 23.667秒から
-    for n in range(INS[1], INS[2]):
-        q = sum(float(straight(np.array([n / FPS + a]), PATH2)[0]) * b for a, b in zip(w / 2, k)) / k.sum()
-        F2[n] = d2[min(max(int(round((q - 15.4) * 60)), 0), len(d2) - 1)]
-
-
 def face(n):
     """この動画の n コマ目の顔。ゆっくりの所だけ、となりのコマと混ぜる（速い所で混ぜると二重に見える）"""
-    if n in F2:
-        return F2[n]
     s = pos[n] * FPS
     if speed[n] > .7:
         return D[min(int(round(s)), len(D) - 1)]
@@ -142,14 +110,10 @@ for (a, g), (b, h) in reversed(list(zip(GAIN, GAIN[1:]))):
 TAG = ['-pix_fmt', 'yuv420p', '-color_range', 'tv', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709']
 src = subprocess.Popen(['ffmpeg', '-v', 'error', '-i', SRC, '-vf', "trim=start_frame=%d:end_frame=%d,setpts=PTS-STARTPTS,crop=1080:%d:0:%d" % (F0, F0 + NF, GH, GY),
                         '-f', 'rawvideo', '-pix_fmt', 'yuv420p', '-'], stdout=subprocess.PIPE)
-music = ("[1:a]aresample=%d,atrim=start=%.4f:end=%.4f,asetpts=PTS-STARTPTS,afade=t=in:d=0.015,volume='%s':eval=frame,volume=%.2fdB,"
-         "alimiter=limit=0.89:attack=3:release=80:level=false" % (SR, F0 / FPS, F0 / FPS + LEN, vol, UP))
-if VOICE2:
-    ms = round(INS[0] / FPS * 1000)
-    music += ("[m];[2:a]aresample=%d,aformat=channel_layouts=stereo,afade=t=in:d=0.09,afade=t=out:st=1.90:d=0.18,volume=%.1fdB,adelay=%d|%d[v];"
-              "[m][v]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.89:attack=2:release=60:level=false:latency=1" % (SR, INS_UP, ms, ms))
-out = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-s', '1080x1920', '-r', str(FPS)] + TAG[:2] + ['-i', '-', '-i', SND] + (['-i', VOICE2] if VOICE2 else []) +
-                       ['-filter_complex', music + '[a]', '-map', '0:v', '-map', '[a]', '-t', '%.4f' % LEN, '-c:v', 'libx264', '-crf', '14', '-preset', 'medium'] + TAG +
+out = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-s', '1080x1920', '-r', str(FPS)] + TAG[:2] + ['-i', '-', '-i', SND, '-filter_complex',
+                        "[1:a]aresample=%d,atrim=start=%.4f:end=%.4f,asetpts=PTS-STARTPTS,afade=t=in:d=0.015,volume='%s':eval=frame,volume=%.2fdB,"
+                        "alimiter=limit=0.89:attack=3:release=80:level=false[a]" % (SR, F0 / FPS, F0 / FPS + LEN, vol, UP),
+                        '-map', '0:v', '-map', '[a]', '-t', '%.4f' % LEN, '-c:v', 'libx264', '-crf', '14', '-preset', 'medium'] + TAG +
                        ['-c:a', 'aac', '-b:a', '256k', '-ar', str(SR), '-movflags', '+faststart', OUT + '/cat_full.mp4'], stdin=subprocess.PIPE)
 wip = subprocess.Popen(['ffmpeg', '-v', 'error', '-y', '-f', 'rawvideo', '-s', '%dx%d' % (FW, FH), '-r', str(FPS)] + TAG[:2] + ['-i', '-', '-vf',
                         'scale=%d:%d:flags=lanczos,setsar=1' % (FW * 2, FH * 2), '-c:v', 'libx264', '-crf', '15', '-preset', 'fast'] + TAG +
