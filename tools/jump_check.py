@@ -2,7 +2,7 @@
 """顔のワイプ（または元の動画）の中に、急に飛ぶ所（カット・つなぎ目）が無いかを、1コマごとに全部測る。
 
 使い方: python3 -I tools/jump_check.py <動画.mp4> [切り取り 例 600:400:35:0]
-まわりの動きの何倍かを大きい順に出す。3倍より大きい所は、目で見て確かめる（はげしい笑いなども出る）。
+まわりの動きの何倍かを大きい順に出す。最後に、画が止まっている一番長い所も出す（0.5秒より長ければ、止まった画になっている合図）。3倍より大きい所は、目で見て確かめる（はげしい笑いなども出る）。
 """
 import subprocess
 import sys
@@ -21,3 +21,5 @@ w = max(3, int(fps * .2))
 r = m / (np.array([np.median(m[max(0, i - w):i + w + 1]) for i in range(len(m))]) + .25)
 for i in np.argsort(r)[::-1][:8]:
     print('%.3f秒 まわりの%.1f倍（動き %.1f）' % ((i + 1) / fps, r[i], m[i]))
+still = max(map(len, ''.join('0' if x < .12 else '1' for x in m).split('1'))) / fps
+print('止まっている一番長い所 %.2f秒%s' % (still, '  ← 顔が止まっている。必ず目で見る' if still > .5 else ''))
