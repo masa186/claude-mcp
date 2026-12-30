@@ -8,13 +8,16 @@ def frames(p,vf,h,w,ch): return np.frombuffer(run('ffmpeg','-v','error','-i',p,'
 ff,fb=fps(fin),fps(base); r=fb/ff
 F=frames(fin,'scale=270:480:flags=area',480,270,1); B=frames(base,'scale=270:480:flags=area',480,270,1)
 print('コマ 完成版 %d（%.2f秒） 土台 %d（%.2f秒）'%(len(F),len(F)/ff,len(B),len(B)/fb))
-for nm,ys,xs in (('ワイプ',slice(106,162),slice(4,88)),('ゲーム',slice(170,288),slice(4,266))):      # ワイプが左上、字が y=1200 から下の時の場所
+def cor(a,b): a=a.astype(np.float32); b=b.astype(np.float32); a=a-a.mean(); b=b-b.mean(); return float((a*b).sum()/np.sqrt((a*a).sum()*(b*b).sum()+1e-6))
+KS=[int(len(F)*q) for q in (.05,.2,.35,.5,.65,.8)]; SH=max((np.mean([cor(F[k,170:288,8:262],B[min(len(B)-1,int(round(k*r))),170-y:288-y,8-x:262-x]) for k in KS]),y,x) for y in range(-14,15) for x in range(-4,5)); DY,DX=SH[1:]
+print('画の置き場所のちがい：縦 %+d・横 %+d（480分の・270分の）'%(DY,DX))
+for nm,ys,xs in (('ワイプ',slice(114,160),slice(6,88)),('ゲーム',slice(170,288),slice(8,262))):      # ワイプが左上、字が y=1200 から下の時の場所
     o=[]
     for k in range(0,len(F),6):
         a=F[k,ys,xs].astype(np.float32); a-=a.mean(); c=[]
         for d in range(-10,11):
             j=int(round(k*r))+d
-            if 0<=j<len(B): b=B[j,ys,xs].astype(np.float32); b-=b.mean(); c.append((float((a*b).sum()/np.sqrt((a*a).sum()*(b*b).sum()+1e-6)),-abs(d),d,k/ff))
+            if 0<=j<len(B): b=B[j,ys.start-DY:ys.stop-DY,xs.start-DX:xs.stop-DX].astype(np.float32); b-=b.mean(); c.append((float((a*b).sum()/np.sqrt((a*a).sum()*(b*b).sum()+1e-6)),-abs(d),d,k/ff))
         if c: o.append(max(c))
     d=np.array([x[2] for x in o]); s=np.array([x[0] for x in o]); print('%s：ずれのまん中 %+.0f コマ（土台のコマ）・似かた まん中 %.3f'%(nm,np.median(d),np.median(s)),'／似ていない秒',[round(x[3],1) for x in o if x[0]<.9])
 C=frames(fin,'scale=540:960,crop=540:90:0:575',90,540,3).astype(np.int16); R,G,b=C[...,0],C[...,1],C[...,2]; bk=((R<25)&(G<25)&(b<25)).sum((1,2))
